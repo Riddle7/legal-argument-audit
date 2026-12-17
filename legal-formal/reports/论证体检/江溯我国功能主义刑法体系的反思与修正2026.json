@@ -1,0 +1,718 @@
+{
+ "status": "PROVED",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "P7",
+     "P3",
+     "P4"
+    ],
+    "conclusion": "A5"
+   },
+   {
+    "id": "S1001",
+    "rule": "mp",
+    "from": [
+     "P8",
+     "S1000",
+     "P5"
+    ],
+    "conclusion": "A8"
+   },
+   {
+    "id": "S1002",
+    "rule": "mp",
+    "from": [
+     "P9",
+     "S1001",
+     "P6"
+    ],
+    "conclusion": "A10"
+   }
+  ],
+  "verified": true,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": true,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "definitional",
+   "sort": "D",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "行为的应罚性本质上取决于两项条件:规范违反性与可归责性。",
+   "load_bearing": false
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "主流的犯罪判断阶层结构是应罚性构成条件的具体展开,需罚性所体现的目的理性在其中并无容身之所。",
+   "load_bearing": false
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "刑法应当发挥事前行为指引的功能,帮助公民回避那些对法益造成侵害或威胁的行为方式。",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "由于采取了裁判的刑事政策化模式,本土的功能主义刑法体系正面临着自主性的危机",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "E",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "系统功能主义无法被个人功能主义真正驯服。",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "换言之,量刑体系不仅是个人功能主义的,也应当是系统功能主义的。",
+   "load_bearing": true
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "如果社会认为有必要通过处罚行为人来强化或恢复规范的效力,归责便得以证立。",
+   "load_bearing": true
+  },
+  {
+   "id": "P8",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "事实上,本土功能主义的症结不在于认可两种功能主义方法,而在于令两种方法同时参与指导同一个概念或体系的建构。",
+   "load_bearing": true
+  },
+  {
+   "id": "P9",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "既然量刑预防在量刑概念中拥有不可否认的地位,体现预防因素的刑事政策自然在其中觅得了生存空间。",
+   "load_bearing": true
+  }
+ ],
+ "necessary_gaps": [],
+ "minimal_gap_sets": [],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P3",
+  "P6",
+  "P7",
+  "P8",
+  "P9"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "R1",
+   "R2"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "R1",
+    "R2"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R1",
+   "R2"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R1",
+   "R2"
+  ],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "O1": false,
+   "O2": false
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "事前行为指引（为公民提供可预见的行为指南）",
+    "quote": "刑法应当发挥事前行为指引的功能,帮助公民回避那些对法益造成侵害或威胁的行为方式。"
+   },
+   {
+    "id": "K2",
+    "label": "事后公正归责（个人行为责任，不得工具化）",
+    "quote": "犯罪行为人承担的是一种个人的行为责任,其仅仅对自身的错误行为负责,而无须为他人的行为或社会的需求“埋单”。"
+   },
+   {
+    "id": "K3",
+    "label": "体系自主（对刑事政策保持反思能力）",
+    "quote": "必须正视和警惕的是,应变性绝非刑法体系追求的唯一价值,在相对的另一端总是矗立着自主性的界碑。"
+   },
+   {
+    "id": "K4",
+    "label": "应罚先于需罚（需罚性不得前置到犯罪论）",
+    "quote": "只有当一个行为值得被处罚(应罚)时,才会出现是否有必要处罚(需罚)的问题。"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "体系的刑事政策化（罗克辛式贯通）",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "asserted",
+      "quote": "在罗克辛的刑法体系中,犯罪论的三个阶层被赋予了不同的刑事政策任务:构成要件阶层服务于罪刑法定原则的实现,违法性阶层旨在以适当方式解决社会利益冲突,责任阶层则致力于审查不法行为是否值得动用刑罚制裁。",
+      "reason": "构成要件阶层服务罪刑法定，指引未受损害"
+     },
+     "K2": {
+      "meets": true,
+      "support": "asserted",
+      "quote": "为了维持罪责原则在限制刑罚方面的功能,罗克辛式的折中功能责任论保留了混合经验性与规范性的罪责概念,并基于预防必要性的考量调节责任的幅度,获得了更多的支持。",
+      "reason": "保留罪责概念，归责仍以个人责任为限"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "在以罗克辛为代表的刑事政策化模式中,辅助性的法益保护等观念性刑事政策直接形塑了刑法体系及其内部诸要素,因此对于那些异质的实体性政策,刑法体系依然保有反思和纠偏的能力。",
+      "reason": "观念性政策形塑体系，仍能反思异质政策"
+     },
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "罗克辛的功能主义构想削弱了刑法体系抵抗需罚性的力量。伴随其折中功能责任论的提出,需罚性在责任阶层中占有了一席之地。",
+      "reason": "需罚性进入责任阶层，序位颠倒"
+     }
+    },
+    "thesis": "与其说刑法体系接纳了刑事政策,不如说刑事政策创造了刑法体系。"
+   },
+   {
+    "id": "C2",
+    "label": "裁判的刑事政策化（本土功能主义）",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "根据系统功能主义方法指导下的功能解释论,即使某一解释结论明显无法在事前为公民所预期,也仍然可能基于刑事政策的理由而得到支持,这完全偏离了刑法条文作为“公民行动指南”的本质。",
+      "reason": "系统优先，公民可预见性落空"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "这将导致公民个体的工具化:行为人不再是因自身的所作所为受到谴责,而只是被当作了规范效力的“补丁”。",
+      "reason": "归责诉诸社会需要，个体被工具化"
+     },
+     "K3": {
+      "meets": false,
+      "support": "argued",
+      "quote": "由于采取了裁判的刑事政策化模式,本土的功能主义刑法体系正面临着自主性的危机,这突出表现为刑法体系丧失了依据自身价值判断对刑事政策要求加以反思的基本能力。",
+      "reason": "丧失对政策的反思能力"
+     },
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "本土功能主义刑法体系在刑法解释与违法概念中都加入了需罚性的考虑,这就导致在判断犯罪是否成立时,不再遵循先应罚性后需罚性的顺序",
+      "reason": "需罚性全面融贯，序位颠倒"
+     }
+    },
+    "thesis": "本土功能主义刑法体系并非简单地并置个人功能主义和系统功能主义,而是为两者赋予了不同的权重。当系统功能和个人功能的实现产生冲突时,倾向于将前者置于优先位置。"
+   },
+   {
+    "id": "C3",
+    "label": "协作模式（作者）",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "在刑法解释的问题上,判断某个解释结论适当与否的标准并不在于其多大程度上满足了刑事政策的要求,而是其能否被现实生活中的个体所认知和把握。",
+      "reason": "解释以个体可认知为准，指引优先"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "在责任的问题上,个人功能主义要求,只有能够被个人感知为公正的责任归属,才能为公正的刑罚奠定正当性的基础。",
+      "reason": "责任归属须可感知为公正"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "这一界限必须有某种制度性结构作为保障,从而有力量防止系统功能主义对个人功能主义的侵蚀。",
+      "reason": "以制度界限防系统侵蚀，保体系自主"
+     },
+     "K4": {
+      "meets": true,
+      "support": "argued",
+      "quote": "刑法体系解决的是行为人是否构成犯罪的问题,理应遵循个人功能主义的方法,仅仅将个人的应罚性作为判断标的,刑事政策性的需罚性考量在此无用武之地;量刑体系是在应罚性已得确证的基础上,进一步判断是否有必要科处刑罚以及科处多少刑罚",
+      "reason": "需罚性限于量刑，序位分明"
+     }
+    },
+    "thesis": "由于这一构想并不要求将刑事政策融入刑法体系,而是通过区分犯罪成立与否的定罪判断和犯罪成立基础上的量刑判断,在刑法体系和刑事政策之间寻求一种有序协作,笔者称之为协作模式。"
+   }
+  ],
+  "winner": "C3",
+  "winner_unknown": false,
+  "unsupported": [],
+  "missing": [],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C3"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C3",
+   "rule": "能在定罪阶段只依个人功能主义、把系统功能主义的刑事政策限定在量刑阶段的方案，即为刑法体系与刑事政策的正确关系",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "GAP_UNUSED",
+    "where": "G1",
+    "msg": "缺口声明了但没有被证明或反驳引用（非承重缺口）"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R1",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R2",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O2",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   }
+  ],
+  "status": "PROVED",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P1",
+     "P2"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": false,
+    "conclusion": "A3",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P1",
+      "P2"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "subs",
+    "ok": true,
+    "roles": [
+     "P7",
+     "P3",
+     "P4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A5",
+    "sort": "N",
+    "rule_name": "涵摄",
+    "role_map": [
+     "P7",
+     [
+      "P3",
+      "P4"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "subs",
+    "ok": true,
+    "roles": [
+     "P8",
+     "S2",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A8",
+    "sort": "N",
+    "rule_name": "涵摄",
+    "role_map": [
+     "P8",
+     [
+      "S2",
+      "P5"
+     ]
+    ]
+   },
+   {
+    "id": "S4",
+    "rule": "subs",
+    "ok": true,
+    "roles": [
+     "P9",
+     "S3",
+     "P6"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A10",
+    "sort": "N",
+    "rule_name": "涵摄",
+    "role_map": [
+     "P9",
+     [
+      "S3",
+      "P6"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "premises": [
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9"
+   ],
+   "gaps": []
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "definitional",
+    "sort": "D",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "行为的应罚性本质上取决于两项条件:规范违反性与可归责性。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "主流的犯罪判断阶层结构是应罚性构成条件的具体展开,需罚性所体现的目的理性在其中并无容身之所。"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "刑法应当发挥事前行为指引的功能,帮助公民回避那些对法益造成侵害或威胁的行为方式。"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "由于采取了裁判的刑事政策化模式,本土的功能主义刑法体系正面临着自主性的危机"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "E",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "系统功能主义无法被个人功能主义真正驯服。"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "换言之,量刑体系不仅是个人功能主义的,也应当是系统功能主义的。"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "如果社会认为有必要通过处罚行为人来强化或恢复规范的效力,归责便得以证立。"
+   },
+   {
+    "id": "P8",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "事实上,本土功能主义的症结不在于认可两种功能主义方法,而在于令两种方法同时参与指导同一个概念或体系的建构。"
+   },
+   {
+    "id": "P9",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "既然量刑预防在量刑概念中拥有不可否认的地位,体现预防因素的刑事政策自然在其中觅得了生存空间。"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "asserted",
+    "conclusion": "~D1",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R2",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D2",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "裁判的刑事政策化（本土功能主义）",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "体系的刑事政策化（罗克辛式贯通）",
+    "premises": [
+     "D2"
+    ],
+    "conclusion": "C2",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 10,
+   "distinct": 10,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A10"
+   ],
+   "sort": "N"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P8",
+   "P9",
+   "G1",
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论由论文陈述或援引的 7 条承重前提与明示规则推出，无缺口。",
+    "evidence": "status=PROVED；closure.premises"
+   },
+   {
+    "claim": "结论压在 5 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "就已编码的 2 个对手而言：没有对手被击败，2 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "引文核验：35/35 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 2 个（已编码对手共 2 个）。"
+   },
+   {
+    "claim": "本论证已通过独立审计。",
+    "reason": "没有审计记录——未经独立审计。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

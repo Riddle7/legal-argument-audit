@@ -1,0 +1,996 @@
+{
+ "papers": [
+  {
+   "citekey": "WoErFuGangFuLiShiYingFaXing、XuFaXingFanZuiLunTiXi2025",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    14,
+    14
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {
+    "QUOTE_TRUNCATED": 1
+   },
+   "warnings": {
+    "ATOM_COMPOUND": 2,
+    "THEOREM_ATOM_COMPOUND": 1,
+    "GAP_UNUSED": 1
+   },
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [],
+   "load_bearing_normative": 4,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 0,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 3,
+   "gap_free_steps": 1,
+   "gap_dependent_steps": 2,
+   "gap_dependency_ratio": 0.6666666666666666,
+   "max_gap_free_chain": 1,
+   "rule_diversity": 2,
+   "rules_used": [
+    "mp",
+    "subs"
+   ]
+  },
+  {
+   "citekey": "刘荣“让他人为自己虚开”增值税专用发票犯罪典型案例的裁判思路：演变与反思2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    28,
+    28
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "RIVAL_SOURCE_WEAK": 1,
+    "OBJ_UNVERIFIED": 1
+   },
+   "gaps": 2,
+   "necessary_gaps": 2,
+   "top_gaps": [
+    "G3"
+   ],
+   "load_bearing_normative": 4,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 1,
+   "undefeated_rivals": 1,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 1,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-刘荣（未参与编码；2026-12-15 复审）",
+    "date": "2026-12-15",
+    "covered": 18,
+    "total": 18,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "刘荣“让他人为自己虚开”增值税专用发票犯罪典型案例的裁判思路：演变与反思2026.json"
+   },
+   "steps_total": 3,
+   "gap_free_steps": 1,
+   "gap_dependent_steps": 2,
+   "gap_dependency_ratio": 0.6666666666666666,
+   "max_gap_free_chain": 1,
+   "rule_diversity": 2,
+   "rules_used": [
+    "mp",
+    "systematic_consistency"
+   ]
+  },
+  {
+   "citekey": "卢勤忠民法的物债二分原理对财产犯罪厘定的指引2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    18,
+    18
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 1
+   },
+   "gaps": 2,
+   "necessary_gaps": 2,
+   "top_gaps": [
+    "G0"
+   ],
+   "load_bearing_normative": 4,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 2,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 1,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-卢勤忠（未参与编码；2026-12-15 复审）",
+    "date": "2026-12-15",
+    "covered": 20,
+    "total": 20,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "卢勤忠民法的物债二分原理对财产犯罪厘定的指引2026.json"
+   },
+   "steps_total": 3,
+   "gap_free_steps": 1,
+   "gap_dependent_steps": 2,
+   "gap_dependency_ratio": 0.6666666666666666,
+   "max_gap_free_chain": 1,
+   "rule_diversity": 2,
+   "rules_used": [
+    "category_membership",
+    "mp"
+   ]
+  },
+  {
+   "citekey": "张峰铭刑法是后置法吗2023",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    26,
+    26
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 3
+   },
+   "gaps": 2,
+   "necessary_gaps": 2,
+   "top_gaps": [
+    "G1",
+    "G2"
+   ],
+   "load_bearing_normative": 5,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 1,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-张峰铭（未参与编码）",
+    "date": "2026-12-12",
+    "covered": 24,
+    "total": 24,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "张峰铭刑法是后置法吗2023.json"
+   },
+   "steps_total": 4,
+   "gap_free_steps": 1,
+   "gap_dependent_steps": 3,
+   "gap_dependency_ratio": 0.75,
+   "max_gap_free_chain": 1,
+   "rule_diversity": 3,
+   "rules_used": [
+    "and_i",
+    "mp",
+    "mt"
+   ]
+  },
+  {
+   "citekey": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    19,
+    19
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {},
+   "gaps": 4,
+   "necessary_gaps": 4,
+   "top_gaps": [
+    "G2",
+    "G4"
+   ],
+   "load_bearing_normative": 8,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 1,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-彭文华（未参与编码）",
+    "date": "2026-12-12",
+    "covered": 22,
+    "total": 22,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026.json"
+   },
+   "steps_total": 5,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 5,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 2,
+   "rules_used": [
+    "and_i",
+    "mp"
+   ]
+  },
+  {
+   "citekey": "徐忠麟我国离子型稀土开发中环境问题的法律思考2013",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    9,
+    9
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {},
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "load_bearing_normative": 0,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 0,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "low",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理（未参与编码）",
+    "date": "2026-12-15",
+    "covered": 6,
+    "total": 6,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "徐忠麟我国离子型稀土开发中环境问题的法律思考2013.json"
+   },
+   "steps_total": 1,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 1,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "汉斯泰勒经济刑法的理性立法关于实体法的示例性思考2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    16,
+    16
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {},
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "load_bearing_normative": 4,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 0,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-汉斯泰勒（未参与编码；2026-12-15 复审）",
+    "date": "2026-12-15",
+    "covered": 16,
+    "total": 16,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "汉斯泰勒经济刑法的理性立法关于实体法的示例性思考2026.json"
+   },
+   "steps_total": 1,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 1,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "江溯我国功能主义刑法体系的反思与修正2026",
+   "status": "PROVED",
+   "quotes": [
+    35,
+    35
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {
+    "QUOTE_TRUNCATED": 1
+   },
+   "warnings": {
+    "GAP_UNUSED": 1,
+    "STEEL_MAN_MISSING": 2,
+    "OBJ_UNVERIFIED": 1
+   },
+   "gaps": 0,
+   "necessary_gaps": 0,
+   "top_gaps": [],
+   "load_bearing_normative": 5,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 2,
+   "undefeated_rivals": 2,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 2,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 3,
+   "gap_free_steps": 3,
+   "gap_dependent_steps": 0,
+   "gap_dependency_ratio": 0.0,
+   "max_gap_free_chain": 3,
+   "rule_diversity": 1,
+   "rules_used": [
+    "subs"
+   ]
+  },
+  {
+   "citekey": "熊波从社群主义到个体主义刑法法益类型的确立方法2022",
+   "status": "PROVED",
+   "quotes": [
+    27,
+    27
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "GAP_UNUSED": 1,
+    "STEEL_MAN_MISSING": 2,
+    "OBJ_UNVERIFIED": 2
+   },
+   "gaps": 0,
+   "necessary_gaps": 0,
+   "top_gaps": [],
+   "load_bearing_normative": 3,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 2,
+   "undefeated_rivals": 2,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 2,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "low",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 2,
+   "gap_free_steps": 2,
+   "gap_dependent_steps": 0,
+   "gap_dependency_ratio": 0.0,
+   "max_gap_free_chain": 2,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "王乐污染环境罪刑事治理的实践样态、适用困境与应对方案——基于对中国华东地区2013—2024年的刑事判决分析2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    21,
+    21
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 1
+   },
+   "gaps": 4,
+   "necessary_gaps": 4,
+   "top_gaps": [
+    "G1",
+    "G3",
+    "G4"
+   ],
+   "load_bearing_normative": 5,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 2,
+   "undefeated_rivals": 1,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 1,
+   "unverified_defeats": 1,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-王乐（未参与编码）",
+    "date": "2026-12-12",
+    "covered": 25,
+    "total": 25,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "王乐污染环境罪刑事治理的实践样态、适用困境与应对方案——基于对中国华东地区2013—2024年的刑事判决分析2026.json"
+   },
+   "steps_total": 6,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 6,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 2,
+   "rules_used": [
+    "and_i",
+    "mp"
+   ]
+  },
+  {
+   "citekey": "白洁环境监管渎职犯罪相关问题探讨2016",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    9,
+    9
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {},
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "load_bearing_normative": 2,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 0,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "low",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理（未参与编码）",
+    "date": "2026-12-15",
+    "covered": 6,
+    "total": 6,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "白洁环境监管渎职犯罪相关问题探讨2016.json"
+   },
+   "steps_total": 1,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 1,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "程睿论集体法益的具象化识别2026",
+   "status": "PROVED",
+   "quotes": [
+    34,
+    34
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "STEEL_MAN_MISSING": 3,
+    "OBJ_UNVERIFIED": 3
+   },
+   "gaps": 0,
+   "necessary_gaps": 0,
+   "top_gaps": [],
+   "load_bearing_normative": 5,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 3,
+   "undefeated_rivals": 3,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 3,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 4,
+   "gap_free_steps": 4,
+   "gap_dependent_steps": 0,
+   "gap_dependency_ratio": 0.0,
+   "max_gap_free_chain": 2,
+   "rule_diversity": 2,
+   "rules_used": [
+    "mp",
+    "subs"
+   ]
+  },
+  {
+   "citekey": "胡雅岚论数据犯罪的刑法分级规制2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    19,
+    19
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "RIVAL_SOURCE_WEAK": 1,
+    "OBJ_CONCLUSION_ONLY": 1
+   },
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "load_bearing_normative": 4,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 1,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 1,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理（未参与编码）",
+    "date": "2026-12-15",
+    "covered": 10,
+    "total": 10,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "胡雅岚论数据犯罪的刑法分级规制2026.json"
+   },
+   "steps_total": 1,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 1,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "蓝学友论法定犯的保护法益2024",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    29,
+    29
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 2
+   },
+   "gaps": 2,
+   "necessary_gaps": 2,
+   "top_gaps": [
+    "G1"
+   ],
+   "load_bearing_normative": 1,
+   "disproved": false,
+   "matrix_issues": 3,
+   "rivals": 3,
+   "undefeated_rivals": 1,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 1,
+   "unverified_defeats": 2,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-蓝学友（未参与编码）",
+    "date": "2026-12-12",
+    "covered": 22,
+    "total": 22,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "蓝学友论法定犯的保护法益2024.json"
+   },
+   "steps_total": 4,
+   "gap_free_steps": 2,
+   "gap_dependent_steps": 2,
+   "gap_dependency_ratio": 0.5,
+   "max_gap_free_chain": 1,
+   "rule_diversity": 2,
+   "rules_used": [
+    "def_sub",
+    "mp"
+   ]
+  },
+  {
+   "citekey": "车浩重构财产犯罪的法益与体系2023",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    30,
+    30
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "GAP_UNUSED": 1,
+    "STEEL_MAN_MISSING": 3,
+    "OBJ_UNVERIFIED": 3
+   },
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G2"
+   ],
+   "load_bearing_normative": 1,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 3,
+   "undefeated_rivals": 3,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 3,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "low",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 1,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 1,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "陈璇论受贿罪着手实行的认定标准2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    18,
+    18
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 2
+   },
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "load_bearing_normative": 3,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 3,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 2,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-陈璇（未参与编码；2026-12-15 复审）",
+    "date": "2026-12-15",
+    "covered": 18,
+    "total": 18,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "陈璇论受贿罪着手实行的认定标准2026.json"
+   },
+   "steps_total": 1,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 1,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 1,
+   "rules_used": [
+    "mp"
+   ]
+  },
+  {
+   "citekey": "雷磊法教义学之内的社会科学：意义与限度2023",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    19,
+    19
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 1
+   },
+   "gaps": 2,
+   "necessary_gaps": 2,
+   "top_gaps": [
+    "G1",
+    "G2"
+   ],
+   "load_bearing_normative": 10,
+   "disproved": false,
+   "matrix_issues": 0,
+   "rivals": 1,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 1,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-雷磊（未参与编码）",
+    "date": "2026-12-12",
+    "covered": 24,
+    "total": 24,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "雷磊法教义学之内的社会科学：意义与限度2023.json"
+   },
+   "steps_total": 3,
+   "gap_free_steps": 0,
+   "gap_dependent_steps": 3,
+   "gap_dependency_ratio": 1.0,
+   "max_gap_free_chain": 0,
+   "rule_diversity": 2,
+   "rules_used": [
+    "and_i",
+    "mp"
+   ]
+  },
+  {
+   "citekey": "马寅翔使用性盗窃的可罚性之否定——兼论法益与构成要件解释的关系2015",
+   "status": "PROVED",
+   "quotes": [
+    42,
+    42
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "OBJ_CONCLUSION_ONLY": 6
+   },
+   "gaps": 0,
+   "necessary_gaps": 0,
+   "top_gaps": [],
+   "load_bearing_normative": 2,
+   "disproved": false,
+   "matrix_issues": 3,
+   "rivals": 5,
+   "undefeated_rivals": 0,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 0,
+   "unverified_defeats": 4,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": {
+    "reviewer": "独立审计子代理-马寅翔（未参与编码）",
+    "date": "2026-12-12",
+    "covered": 31,
+    "total": 31,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "source": "马寅翔使用性盗窃的可罚性之否定——兼论法益与构成要件解释的关系2015.json"
+   },
+   "steps_total": 2,
+   "gap_free_steps": 2,
+   "gap_dependent_steps": 0,
+   "gap_dependency_ratio": 0.0,
+   "max_gap_free_chain": 2,
+   "rule_diversity": 2,
+   "rules_used": [
+    "mp",
+    "mt"
+   ]
+  },
+  {
+   "citekey": "马永强批判立法的法益概念2023",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    28,
+    28
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {
+    "QUOTE_TRUNCATED": 1
+   },
+   "warnings": {
+    "STEEL_MAN_MISSING": 3,
+    "OBJ_UNVERIFIED": 3
+   },
+   "gaps": 2,
+   "necessary_gaps": 2,
+   "top_gaps": [
+    "G2"
+   ],
+   "load_bearing_normative": 1,
+   "disproved": false,
+   "matrix_issues": 1,
+   "rivals": 3,
+   "undefeated_rivals": 3,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 3,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "low",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 5,
+   "gap_free_steps": 3,
+   "gap_dependent_steps": 2,
+   "gap_dependency_ratio": 0.4,
+   "max_gap_free_chain": 2,
+   "rule_diversity": 2,
+   "rules_used": [
+    "and_e",
+    "mp"
+   ]
+  },
+  {
+   "citekey": "黄明儒中国犯罪参与体系单一制的规范属性论证成2026",
+   "status": "PROVED_WITH_GAPS",
+   "quotes": [
+    39,
+    39
+   ],
+   "encoding_errors": 0,
+   "findings": 0,
+   "quote_warnings": {},
+   "warnings": {
+    "STEEL_MAN_MISSING": 3,
+    "OBJ_UNVERIFIED": 1
+   },
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [],
+   "load_bearing_normative": 3,
+   "disproved": false,
+   "matrix_issues": 2,
+   "rivals": 3,
+   "undefeated_rivals": 3,
+   "unanswered_rivals": 0,
+   "asserted_only_rivals": 3,
+   "unverified_defeats": 0,
+   "stability_failed": [],
+   "confidence": "medium",
+   "evaluable": true,
+   "audit": null,
+   "steps_total": 3,
+   "gap_free_steps": 1,
+   "gap_dependent_steps": 2,
+   "gap_dependency_ratio": 0.6666666666666666,
+   "max_gap_free_chain": 1,
+   "rule_diversity": 2,
+   "rules_used": [
+    "mp",
+    "subs"
+   ]
+  }
+ ],
+ "summary": {
+  "n": 20,
+  "n_evaluable": 20,
+  "status": {
+   "PROVED_WITH_GAPS": 16,
+   "PROVED": 4
+  },
+  "encoding_error_papers": 0,
+  "findings": 0,
+  "quotes": [
+   480,
+   480
+  ],
+  "gaps": 28,
+  "necessary_gaps": 28,
+  "top_gap_papers": 14,
+  "proof_steps": 56,
+  "gap_free_steps": 21,
+  "gap_dependent_steps": 35,
+  "gap_dependency_rate": 0.625,
+  "max_gap_free_chain": 3,
+  "rules_used_distinct": 8,
+  "rule_usage": {
+   "mp": 19,
+   "subs": 4,
+   "and_i": 4,
+   "mt": 2,
+   "systematic_consistency": 1,
+   "category_membership": 1,
+   "def_sub": 1,
+   "and_e": 1
+  },
+  "load_bearing_normative": 74,
+  "disproved": 0,
+  "rivals": 36,
+  "undefeated_rivals": 19,
+  "unanswered_rivals": 0,
+  "asserted_only_rivals": 19,
+  "unverified_defeats": 12,
+  "matrix_issues": 16,
+  "warnings": {
+   "ATOM_COMPOUND": 2,
+   "THEOREM_ATOM_COMPOUND": 1,
+   "GAP_UNUSED": 4,
+   "RIVAL_SOURCE_WEAK": 2,
+   "OBJ_UNVERIFIED": 14,
+   "OBJ_CONCLUSION_ONLY": 17,
+   "STEEL_MAN_MISSING": 16
+  },
+  "quote_warnings": {
+   "QUOTE_TRUNCATED": 3
+  },
+  "quote_warning_papers": 3,
+  "stability_failed_papers": 0,
+  "audit_done": 13,
+  "audit_none": 7,
+  "audit_empty": 0,
+  "audit_broken": 0,
+  "audit_items": 242,
+  "audit_unfaithful": 0,
+  "audit_coverage_gaps": 0,
+  "unaudited_papers": [
+   "WoErFuGangFuLiShiYingFaXing、XuFaXingFanZuiLunTiXi2025",
+   "江溯我国功能主义刑法体系的反思与修正2026",
+   "熊波从社群主义到个体主义刑法法益类型的确立方法2022",
+   "程睿论集体法益的具象化识别2026",
+   "车浩重构财产犯罪的法益与体系2023",
+   "马永强批判立法的法益概念2023",
+   "黄明儒中国犯罪参与体系单一制的规范属性论证成2026"
+  ]
+ }
+}

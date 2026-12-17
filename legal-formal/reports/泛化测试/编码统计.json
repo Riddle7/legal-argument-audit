@@ -1,0 +1,318 @@
+[
+ {
+  "citekey": "陈璇论受贿罪着手实行的认定标准2026",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   18,
+   18
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "A4 <-> A5",
+  "theorem_sort": "V",
+  "premises": 8,
+  "gaps": 1,
+  "gap_kinds": {
+   "rule": 1
+  },
+  "steps": 2,
+  "rivals": 3,
+  "objections": 3,
+  "necessary_gaps": [
+   "G1"
+  ],
+  "top_gaps": [
+   "G1"
+  ],
+  "load_bearing_normative": 3,
+  "warnings": {
+   "OBJ_CONCLUSION_ONLY": 2
+  },
+  "rule_use": {
+   "mp": 1,
+   "standard_application": 1
+  },
+  "unverified_defeats": [
+   "R1",
+   "R3"
+  ],
+  "undefeated_rivals": [],
+  "matrix_issues": 0,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 8
+ },
+ {
+  "citekey": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   19,
+   19
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "~C1 & A8",
+  "theorem_sort": "N",
+  "premises": 8,
+  "gaps": 4,
+  "gap_kinds": {
+   "rule": 4
+  },
+  "steps": 5,
+  "rivals": 1,
+  "objections": 1,
+  "necessary_gaps": [
+   "G1",
+   "G2",
+   "G3",
+   "G4"
+  ],
+  "top_gaps": [
+   "G2",
+   "G4"
+  ],
+  "load_bearing_normative": 8,
+  "warnings": {},
+  "rule_use": {
+   "mp": 4,
+   "and_i": 1
+  },
+  "unverified_defeats": [],
+  "undefeated_rivals": [],
+  "matrix_issues": 0,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 11
+ },
+ {
+  "citekey": "刘荣“让他人为自己虚开”增值税专用发票犯罪典型案例的裁判思路：演变与反思2026",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   28,
+   28
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "A5",
+  "theorem_sort": "V",
+  "premises": 8,
+  "gaps": 2,
+  "gap_kinds": {
+   "rule": 2
+  },
+  "steps": 3,
+  "rivals": 1,
+  "objections": 1,
+  "necessary_gaps": [
+   "G1",
+   "G3"
+  ],
+  "top_gaps": [
+   "G3"
+  ],
+  "load_bearing_normative": 4,
+  "warnings": {
+   "RIVAL_SOURCE_WEAK": 1,
+   "OBJ_UNVERIFIED": 1
+  },
+  "rule_use": {
+   "mp": 2,
+   "systematic_consistency": 1
+  },
+  "unverified_defeats": [],
+  "undefeated_rivals": [
+   "R1"
+  ],
+  "matrix_issues": 1,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 11
+ },
+ {
+  "citekey": "卢勤忠民法的物债二分原理对财产犯罪厘定的指引2026",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   18,
+   18
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "A0",
+  "theorem_sort": "V",
+  "premises": 7,
+  "gaps": 2,
+  "gap_kinds": {
+   "rule": 2
+  },
+  "steps": 3,
+  "rivals": 2,
+  "objections": 2,
+  "necessary_gaps": [
+   "G0",
+   "G1"
+  ],
+  "top_gaps": [
+   "G0"
+  ],
+  "load_bearing_normative": 4,
+  "warnings": {
+   "OBJ_CONCLUSION_ONLY": 1
+  },
+  "rule_use": {
+   "mp": 2,
+   "category_membership": 1
+  },
+  "unverified_defeats": [
+   "R1"
+  ],
+  "undefeated_rivals": [],
+  "matrix_issues": 0,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 10
+ },
+ {
+  "citekey": "雷磊法教义学之内的社会科学：意义与限度2023",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   19,
+   19
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "A9 & A10",
+  "theorem_sort": "V",
+  "premises": 12,
+  "gaps": 2,
+  "gap_kinds": {
+   "rule": 2
+  },
+  "steps": 3,
+  "rivals": 1,
+  "objections": 1,
+  "necessary_gaps": [
+   "G1",
+   "G2"
+  ],
+  "top_gaps": [
+   "G1",
+   "G2"
+  ],
+  "load_bearing_normative": 10,
+  "warnings": {
+   "OBJ_CONCLUSION_ONLY": 1
+  },
+  "rule_use": {
+   "mp": 2,
+   "and_i": 1
+  },
+  "unverified_defeats": [
+   "R1"
+  ],
+  "undefeated_rivals": [],
+  "matrix_issues": 0,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 10
+ },
+ {
+  "citekey": "汉斯泰勒经济刑法的理性立法关于实体法的示例性思考2026",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   16,
+   16
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "A6",
+  "theorem_sort": "V",
+  "premises": 5,
+  "gaps": 1,
+  "gap_kinds": {
+   "rule": 1
+  },
+  "steps": 1,
+  "rivals": 0,
+  "objections": 0,
+  "necessary_gaps": [
+   "G1"
+  ],
+  "top_gaps": [
+   "G1"
+  ],
+  "load_bearing_normative": 4,
+  "warnings": {},
+  "rule_use": {
+   "mp": 1
+  },
+  "unverified_defeats": [],
+  "undefeated_rivals": [],
+  "matrix_issues": 0,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 12
+ },
+ {
+  "citekey": "王乐污染环境罪刑事治理的实践样态、适用困境与应对方案——基于对中国华东地区2013—2024年的刑事判决分析2026",
+  "status": "PROVED_WITH_GAPS",
+  "exit": 0,
+  "quotes": [
+   21,
+   21
+  ],
+  "issues": [],
+  "encoding_errors": [],
+  "evaluable": true,
+  "theorem": "A11 & A12 & A8",
+  "theorem_sort": "V",
+  "premises": 9,
+  "gaps": 4,
+  "gap_kinds": {
+   "rule": 4
+  },
+  "steps": 6,
+  "rivals": 2,
+  "objections": 2,
+  "necessary_gaps": [
+   "G1",
+   "G2",
+   "G3",
+   "G4"
+  ],
+  "top_gaps": [
+   "G1",
+   "G3",
+   "G4"
+  ],
+  "load_bearing_normative": 5,
+  "warnings": {
+   "OBJ_CONCLUSION_ONLY": 1
+  },
+  "rule_use": {
+   "mp": 4,
+   "and_i": 2
+  },
+  "unverified_defeats": [
+   "R1"
+  ],
+  "undefeated_rivals": [
+   "R2"
+  ],
+  "matrix_issues": 0,
+  "stability_failed": [],
+  "confidence": "medium",
+  "not_encoded": 9
+ }
+]

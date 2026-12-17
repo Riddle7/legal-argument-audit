@@ -1,0 +1,645 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "G1",
+     "P1",
+     "P2"
+    ],
+    "conclusion": "A1"
+   },
+   {
+    "id": "S1001",
+    "rule": "mp",
+    "from": [
+     "G2",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "conclusion": "A2"
+   },
+   {
+    "id": "S1002",
+    "rule": "mp",
+    "from": [
+     "G3",
+     "S1000",
+     "S1001",
+     "P5",
+     "P6"
+    ],
+    "conclusion": "A5"
+   }
+  ],
+  "verified": true,
+  "gaps_used": [
+   "G1",
+   "G2",
+   "G3"
+  ]
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "若该制度信赖一旦落空，即纳税人用以抵扣的增值税专用发票不具有支付进项税的真实基础，则会导致无对价的财政支出，产生国家财产反向流入纳税人的结果。",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "formal",
+   "quote": "两高案例六、两高案例七以抵扣是否有进项税基础作为判定骗税的标准。",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "具有真实前端税款基础的属于有对价抵退，造成收入侧损失，构成逃税罪；缺乏真实前端税款基础的属于无对价抵退，造成财政支出侧损失，构成骗取出口退税罪或虚开增值税专用发票罪。",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "虚开增值税专用发票行为的定性，要与《刑法》第二百零四条第二款有关骗取出口退税罪与逃税罪的区分保持一致（滕伟等，2024）。",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "“进项税标准”可以从主犯与从犯的认定、量刑情节、刑罚执行等方面体现对实体企业与空壳公司的宽严相济，而不必从定性上改变整个虚开链条的支出侧风险属性。",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "在刑法共同犯罪和因果关系的基本逻辑下，这种客观性质的反转并不会止于受票企业一端，而会波及整个虚开链条的客观评价基础。",
+   "load_bearing": true
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "一旦采纳该标准，刑事司法面临的就不再是此罪与彼罪的解释难题，而是在刑法从抵扣防线局部撤退后，财政支出侧防御体系结构性失衡所引致的司法困境。",
+   "load_bearing": false
+  },
+  {
+   "id": "P8",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "“销项税标准”以牺牲立法既定的保护法益为代价，最大限度地回应政策诉求。",
+   "load_bearing": false
+  }
+ ],
+ "necessary_gaps": [
+  "G1",
+  "G2",
+  "G3"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G1",
+   "G2",
+   "G3"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P3",
+  "P4",
+  "P5",
+  "P6"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "R1"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "R1"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "R1",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R1"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R1"
+  ],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "O1": false
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "符合增值税“上征—下退”运行机理",
+    "quote": "该标准符合增值税“上征—下退”的运行机理"
+   },
+   {
+    "id": "K2",
+    "label": "保持与支出侧法益犯罪的体系一致性",
+    "quote": "也更能保持虚开增值税专用发票罪与其他侵犯支出侧法益犯罪的体系一致性"
+   },
+   {
+    "id": "K3",
+    "label": "回应“保市场主体”政策诉求",
+    "quote": "“销项税标准”的优点在于能够精准便捷识别实体企业，实现“保市场主体”的政策目标"
+   },
+   {
+    "id": "K4",
+    "label": "罪名认定稳定、可预期",
+    "quote": "其罪名认定的边界也会因后续销项税额变化而处于不稳定状态"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "销项税标准",
+    "thesis": "以年度销项税额能否覆盖抵扣额判断损失属于收入侧还是支出侧，并据此认定逃税",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "“销项税标准”不再从增值税“上征—下退”的征纳原理出发，考察抵扣是否具有真实前端税款基础，而是转向企业年度销项税额与进项税额的整体结算关系。",
+      "reason": "论文指出它不再从征纳原理出发，而以年度销项与进项整体结算判断。"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "但若虚开增值税专用发票罪采取“销项税标准”，而骗取出口退税罪仍维持“进项税标准”，两罪的定性逻辑则发生结构性冲突。",
+      "reason": "采销项标准将与维持进项标准的骗取出口退税罪发生结构性冲突。"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "“销项税标准”的优点在于能够精准便捷识别实体企业，实现“保市场主体”的政策目标",
+      "reason": "论文承认它能精准识别实体企业、实现保市场主体。"
+     },
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "即便虚开增值税专用发票罪在留抵场景中仍有适用可能，其罪名认定的边界也会因后续销项税额变化而处于不稳定状态。",
+      "reason": "留抵场景下罪名边界随后续销项税额变化而不稳定。"
+     }
+    }
+   },
+   {
+    "id": "C2",
+    "label": "进项税标准",
+    "thesis": "以单个受票抵扣行为是否具有真实前端税款基础判断损失属于收入侧还是支出侧，并据此认定逃税或骗税",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "该标准符合增值税“上征—下退”的运行机理",
+      "reason": "论文以该句断言进项标准符合运行机理，其税理依据见第二部分（一）。"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "也更能保持虚开增值税专用发票罪与其他侵犯支出侧法益犯罪的体系一致性",
+      "reason": "论文以该句断言进项标准更能保持体系一致性。"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "“进项税标准”的裁判思路是在不背离立法既定保护法益的前提下，仅能有限回应对实体企业刑事解绑的政策诉求。",
+      "reason": "论文承认只能有限回应，但主张通过量刑等实现宽严相济。"
+     }
+    }
+   }
+  ],
+  "winner": "C2",
+  "winner_unknown": false,
+  "unsupported": [],
+  "missing": [
+   "C2×K4"
+  ],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [
+   "K4"
+  ],
+  "underdetermined": false,
+  "full": [],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C2",
+   "rule": "进项税标准符合增值税运行机理、与第204条第2款的区分标准一致；销项税标准牺牲立法既定保护法益、使罪名认定不稳定；且进项税标准可通过量刑等实现宽严相济",
+   "quote": "在此意义上，笔者倾向于适用“进项税标准”。",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [
+  "G3"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "RIVAL_SOURCE_WEAK",
+    "where": "R1",
+    "msg": "对手来自作者重构/作者让步，不是论文对该理论的转述——steel_man 与 D 是否最强版本须重点审计"
+   }
+  ],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P1",
+     "P2"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A1",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P1",
+      "P2"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G2",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A2",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G2",
+     [
+      "P2",
+      "P3",
+      "P4"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G3",
+     "S1",
+     "S2",
+     "P5",
+     "P6"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A5",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G3",
+     [
+      "S1",
+      "S2",
+      "P5",
+      "P6"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+   ],
+   "gaps": [
+    "G1",
+    "G2",
+    "G3"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "若该制度信赖一旦落空，即纳税人用以抵扣的增值税专用发票不具有支付进项税的真实基础，则会导致无对价的财政支出，产生国家财产反向流入纳税人的结果。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "formal",
+    "quote": "两高案例六、两高案例七以抵扣是否有进项税基础作为判定骗税的标准。"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "具有真实前端税款基础的属于有对价抵退，造成收入侧损失，构成逃税罪；缺乏真实前端税款基础的属于无对价抵退，造成财政支出侧损失，构成骗取出口退税罪或虚开增值税专用发票罪。"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "虚开增值税专用发票行为的定性，要与《刑法》第二百零四条第二款有关骗取出口退税罪与逃税罪的区分保持一致（滕伟等，2024）。"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "“进项税标准”可以从主犯与从犯的认定、量刑情节、刑罚执行等方面体现对实体企业与空壳公司的宽严相济，而不必从定性上改变整个虚开链条的支出侧风险属性。"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "在刑法共同犯罪和因果关系的基本逻辑下，这种客观性质的反转并不会止于受票企业一端，而会波及整个虚开链条的客观评价基础。"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "一旦采纳该标准，刑事司法面临的就不再是此罪与彼罪的解释难题，而是在刑法从抵扣防线局部撤退后，财政支出侧防御体系结构性失衡所引致的司法困境。"
+   },
+   {
+    "id": "P8",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "“销项税标准”以牺牲立法既定的保护法益为代价，最大限度地回应政策诉求。"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "rebut",
+    "support": "asserted",
+    "conclusion": "~C1",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "销项税标准（最高法案例一的裁判路径）",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "最强版本：增值税按纳税期间整体结算，抵扣只是年度应纳税额的扣减项目；只要年度销项税额足以覆盖虚假抵扣额，国家应收税款并未减少，损失只能落在收入侧。以销项税额识别真实经营的市场主体，既与行政法不区分形式与实质纳税义务的偷税认定逻辑一致、便利行刑衔接，又能实现“保市场主体”的政策目标，且“算总账”比逐笔核查进项更简洁高效。",
+    "kind": "judicial_path",
+    "source": "author_reconstruction"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 11,
+   "distinct": 11,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A5"
+   ],
+   "sort": "V"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P8",
+   "G1",
+   "G2",
+   "G3",
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 3 处论文未写出的桥接（其中 3 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 4 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 3 处缺口，其中 3 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（1 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "就已编码的 1 个对手而言：没有对手被击败，1 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "独立审计覆盖 19/19 项，1 项判为不忠实。",
+    "evidence": "audits/刘荣“让他人为自己虚开”增值税专用发票犯罪典型案例的裁判思路：演变与反思2026.json"
+   },
+   {
+    "claim": "引文核验：27/27 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 3 处缺口（3 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 3 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 1 处。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 1 个（已编码对手共 1 个）。"
+   },
+   {
+    "claim": "独立审计未发现问题。",
+    "reason": "1 项判为不忠实。"
+   },
+   {
+    "claim": "本报告的编码已可引用为已核。",
+    "reason": "审计发现未修正前不得引用为已核。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

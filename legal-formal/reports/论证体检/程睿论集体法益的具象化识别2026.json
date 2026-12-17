@@ -1,0 +1,776 @@
+{
+ "status": "PROVED",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "P3",
+     "P1"
+    ],
+    "conclusion": "A2"
+   },
+   {
+    "id": "S1001",
+    "rule": "mp",
+    "from": [
+     "P4",
+     "P2"
+    ],
+    "conclusion": "A4"
+   },
+   {
+    "id": "S1002",
+    "rule": "mp",
+    "from": [
+     "P6",
+     "P5"
+    ],
+    "conclusion": "A6"
+   },
+   {
+    "id": "S1003",
+    "rule": "mp",
+    "from": [
+     "P7",
+     "S1000",
+     "S1001",
+     "S1002"
+    ],
+    "conclusion": "A7"
+   }
+  ],
+  "verified": true,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": true,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "definitional",
+   "sort": "D",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "集体法益是指由刑法保障的国家和社会平稳运行的过程中不可缺少且不可分割给个体的法益。",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "因此，刑法保护集体法益的最终目的，也只能是朝向有利于个体的自由发展进行解释。",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "formal",
+   "quote": "因此，反过来说，如果某一个法益具有可分割性，即法益内容可以明确归属于具体的个人，那这种法益肯定就不属于集体法益。",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "因此，刑法对某种法益的保护如若识别为个人法益即已充足，那就不需要引入集体法益的属性。",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "因而，只以制度或秩序来界定集体法益，实际上并没有反映出集体法益保护内容的真正内涵，反而使其沦为一种形式化的概念。",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "这些犯罪表面上体现为对秩序的破坏或对制度的违反，但实质是通过实现制度或秩序中理想的有序状态来进一步维护更为实质化的利益。",
+   "load_bearing": true
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "总结而言，法益概念是围绕着保障公民的自由权利而建构的，即使刑法保护集体法益与个人法益的基础不同，对集体法益的保护也应当以个体的自由发展为目的。",
+   "load_bearing": true
+  }
+ ],
+ "necessary_gaps": [],
+ "minimal_gap_sets": [],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P2",
+  "P3",
+  "P4",
+  "P6",
+  "P7"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "O3",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "O3",
+    "R1",
+    "R2",
+    "R3"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ],
+   [
+    "R3",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "O1": false,
+   "O2": false,
+   "O3": false
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "概念须有独立价值：不与以主体划分的法益类型重合",
+    "quote": "我国刑法理论已经习惯以主体划分法益的不同种类，除累积犯说外的其他学说总会得出相近的结论，如此集体法益是否具有独立存在的概念价值就存在疑问。"
+   },
+   {
+    "id": "K2",
+    "label": "概念界定不得循环：不以被定义项或所欲说明的现象自证",
+    "quote": "而累积犯说在论证上又陷入了累积犯与集体法益之间的循环"
+   },
+   {
+    "id": "K3",
+    "label": "须能说明集体法益的具体内容，而非仅描述秩序／制度状态",
+    "quote": "因而，只以制度或秩序来界定集体法益，实际上并没有反映出集体法益保护内容的真正内涵，反而使其沦为一种形式化的概念。"
+   },
+   {
+    "id": "K4",
+    "label": "违法性须归于法益侵害，而非规范违反",
+    "quote": "这使得刑事违法性的判断不归于法益的侵害而是规范的违反。"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "超个人法益说",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "我国刑法理论已经习惯以主体划分法益的不同种类，除累积犯说外的其他学说总会得出相近的结论，如此集体法益是否具有独立存在的概念价值就存在疑问。",
+      "reason": "与超个人法益同义，概念无独立价值"
+     }
+    },
+    "thesis": "该说认为集体法益与超个人法益虽然表述不同，但实际上应视为同一概念。"
+   },
+   {
+    "id": "C2",
+    "label": "社会法益说",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "从范围上看，此处的集体法益与依照主体对法益进行分类中的社会法益两者一致。",
+      "reason": "范围等同于按主体划分的社会法益"
+     }
+    },
+    "thesis": "该说将法益区分为国家法益、集体法益与个人法益。"
+   },
+   {
+    "id": "C3",
+    "label": "二分说",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "二分说虽然承认了集体法益作为概念的独立性，但结论上集体法益的概念范围也与超个人法益说的范畴相一致",
+      "reason": "虽承认独立，范围仍与超个人法益说一致"
+     }
+    },
+    "thesis": "持该说的观点均认为，集体法益是区分于个人法益的独立性概念。"
+   },
+   {
+    "id": "C4",
+    "label": "累积犯说",
+    "cells": {
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "而累积犯说在论证上又陷入了累积犯与集体法益之间的循环",
+      "reason": "以累积犯界定集体法益，循环论证"
+     }
+    },
+    "thesis": "集体法益只是公共法益中被累积犯所侵犯的法益。"
+   },
+   {
+    "id": "C5",
+    "label": "秩序／制度说（通说）",
+    "cells": {
+     "K3": {
+      "meets": false,
+      "support": "argued",
+      "quote": "但这种有序状态本身究竟表现为什么内容，无法作出进一步的有效说明。",
+      "reason": "只描述有序状态，未说明具体内容"
+     },
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "将秩序或制度作为集体法益的内容，表面上是维护了集体法益概念以及将法益侵害说作为刑事违法性的本质，但实际上是对后者的破坏",
+      "reason": "违法性滑向规范违反"
+     }
+    },
+    "thesis": "我国刑法通说习惯于遵照刑法立法规定的分则章节名，以某种秩序或某种制度作为集体法益的内容，然而这更加淡化了法益概念的价值和意义。"
+   },
+   {
+    "id": "C6",
+    "label": "规范违反说（雅各布斯）",
+    "cells": {
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "如果这个规范仅仅意味着法律规范，那等于是在说刑法保护的是刑法规范，犯罪违反的是刑法规范所设定的行为，但这是必然的结论，对于明确刑法的保护目的或者违法性的本质都没有意义。",
+      "reason": "以规范说明规范，未提供保护目的与违法性本质"
+     }
+    },
+    "thesis": "刑法真正的法益可能仅限于规范。准确地说，是有效的规范，亦即某种稳定的、真实的、可以指明方向的制度。"
+   },
+   {
+    "id": "C7",
+    "label": "具象化识别说（作者：不可分割性＋规范保护目的下的实质利益）",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "从原理上说，集体法益与公民的个人法益之间是截然分立的关系，这样消弭了以主体划分法益不同类型可能存在的范围竞合问题。",
+      "reason": "与个人法益截然分立，消弭主体划分的范围竞合"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "在这些特性中，不可分割性是最为核心的要素，其余的性质可以由不可分割性推导出来。",
+      "reason": "以不可分割性为独立界定基础"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "集体法益的具体内容不宜仅以秩序或制度予以解释，需要结合规范保护目的对秩序或制度背后保护的实质性利益进行识别。",
+      "reason": "结合规范保护目的识别背后实质利益"
+     },
+     "K4": {
+      "meets": true,
+      "support": "argued",
+      "quote": "这些犯罪表面上体现为对秩序的破坏或对制度的违反，但实质是通过实现制度或秩序中理想的有序状态来进一步维护更为实质化的利益。",
+      "reason": "违法性落在实质利益而非规范本身"
+     }
+    },
+    "thesis": "集体法益是指由刑法保障的国家和社会平稳运行的过程中不可缺少且不可分割给个体的法益。"
+   }
+  ],
+  "winner": "C7",
+  "winner_unknown": false,
+  "unsupported": [],
+  "missing": [
+   "C1×K2",
+   "C1×K3",
+   "C1×K4",
+   "C2×K2",
+   "C2×K3",
+   "C2×K4",
+   "C3×K2",
+   "C3×K3",
+   "C3×K4",
+   "C4×K1",
+   "C4×K3",
+   "C4×K4",
+   "C5×K1",
+   "C5×K2",
+   "C6×K1",
+   "C6×K2",
+   "C6×K3"
+  ],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C7"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C7",
+   "rule": "概念上须独立于按主体划分的法益类型且界定不循环，内容上须能以规范保护目的还原为可辨识的实质利益（而非秩序／制度状态或规范本身）",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [
+  "C1",
+  "C2",
+  "C3"
+ ],
+ "top_gaps": [],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R1",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R2",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R3",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O1",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O2",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O3",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   }
+  ],
+  "status": "PROVED",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P3",
+     "P1"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A2",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P3",
+     [
+      "P1"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P4",
+     "P2"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A4",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P4",
+     [
+      "P2"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P6",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A6",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P6",
+     [
+      "P5"
+     ]
+    ]
+   },
+   {
+    "id": "S4",
+    "rule": "subs",
+    "ok": true,
+    "roles": [
+     "P7",
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A7",
+    "sort": "N",
+    "rule_name": "涵摄",
+    "role_map": [
+     "P7",
+     [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7"
+   ],
+   "gaps": []
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "definitional",
+    "sort": "D",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "集体法益是指由刑法保障的国家和社会平稳运行的过程中不可缺少且不可分割给个体的法益。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "因此，刑法保护集体法益的最终目的，也只能是朝向有利于个体的自由发展进行解释。"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "formal",
+    "quote": "因此，反过来说，如果某一个法益具有可分割性，即法益内容可以明确归属于具体的个人，那这种法益肯定就不属于集体法益。"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "因此，刑法对某种法益的保护如若识别为个人法益即已充足，那就不需要引入集体法益的属性。"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "因而，只以制度或秩序来界定集体法益，实际上并没有反映出集体法益保护内容的真正内涵，反而使其沦为一种形式化的概念。"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "这些犯罪表面上体现为对秩序的破坏或对制度的违反，但实质是通过实现制度或秩序中理想的有序状态来进一步维护更为实质化的利益。"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "总结而言，法益概念是围绕着保障公民的自由权利而建构的，即使刑法保护集体法益与个人法益的基础不同，对集体法益的保护也应当以个体的自由发展为目的。"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D5",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R2",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D6",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O3",
+    "target": "R3",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D4",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "秩序／制度说（通说）",
+    "premises": [
+     "D5"
+    ],
+    "conclusion": "C5",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "规范违反说（雅各布斯）",
+    "premises": [
+     "D6"
+    ],
+    "conclusion": "C6",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R3",
+    "label": "累积犯说",
+    "premises": [
+     "D4"
+    ],
+    "conclusion": "C4",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 7,
+   "distinct": 7,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A7"
+   ],
+   "sort": "N"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论由论文陈述或援引的 7 条承重前提与明示规则推出，无缺口。",
+    "evidence": "status=PROVED；closure.premises"
+   },
+   {
+    "claim": "结论压在 5 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "就已编码的 3 个对手而言：没有对手被击败，3 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "引文核验：34/34 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 3 个（已编码对手共 3 个）。"
+   },
+   {
+    "claim": "本论证已通过独立审计。",
+    "reason": "没有审计记录——未经独立审计。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   },
+   {
+    "claim": "矩阵候选与论辩对手一一对应。",
+    "reason": "候选与攻击作者结论的对手不一致。"
+   }
+  ]
+ }
+}

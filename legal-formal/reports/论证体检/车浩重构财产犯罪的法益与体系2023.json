@@ -1,0 +1,686 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "G2",
+     "P4",
+     "P5"
+    ],
+    "conclusion": "A3"
+   }
+  ],
+  "verified": true,
+  "gaps_used": [
+   "G2"
+  ]
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "就此而言，财产犯罪的侵害对象与所有权之间不能画等号，甚至可以说，所有权本身就不会被犯罪行为侵害。",
+   "load_bearing": false
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "所有权不是一个可以在内部分出层级或者程度的概念。作为一种物权法律关系，所有权本身不能用“量”来决定或权衡。",
+   "load_bearing": false
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "formal",
+   "quote": "在我国刑法中绝大部分财产犯罪（除了抢劫罪因为同时危及人身法益）均以“数额较大”作为定罪起点和入罪门槛",
+   "load_bearing": false
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "在财产犯罪的构成要件中所保护的法益，本身不包含个人的支配意愿，主体的支配意愿应当与财产法益相分离（反对一体模式）。",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "财产法益的功能性，表现为它是在抽象和一般意义上由立法或社会观念确立下来的个人行动机会的存储器，是个人发展潜能的蓄水池。",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "从关系角度去定义法益概念，最大的问题是难以协调无法量化的关系与现行法入罪的量化要求",
+   "load_bearing": false
+  }
+ ],
+ "necessary_gaps": [
+  "G2"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G2"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P5"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "O3",
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "O3",
+    "R1",
+    "R2",
+    "R3"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ],
+   [
+    "R3",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R1",
+   "R2",
+   "R3"
+  ],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "O1": false,
+   "O2": false,
+   "O3": false
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "法益须能被犯罪行为侵害（非观念物）",
+    "quote": "一个不会被侵害的东西，还能成为刑法上的法益吗？"
+   },
+   {
+    "id": "K2",
+    "label": "法益须可量化/分层以容纳罪量",
+    "quote": "从关系角度去定义法益概念，最大的问题是难以协调无法量化的关系与现行法入罪的量化要求"
+   },
+   {
+    "id": "K3",
+    "label": "法益须与支配意愿分离（避免脆弱化/扩大化）",
+    "quote": "主观要素的加入，使法益变得脆弱和易受损害"
+   },
+   {
+    "id": "K4",
+    "label": "法益须以人为中心、功能主义（服务于个人自由发展）",
+    "quote": "一个理想的财产法益的概念，应该是一个人本主义的法益概念，而不是物本主义或利本主义的法益概念"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "所有权说（通说）",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "所有权本身就不会被犯罪行为侵害",
+      "reason": "所有权是观念物，不受犯罪影响"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "所有权不是一个可以在内部分出层级或者程度的概念。作为一种物权法律关系，所有权本身不能用“量”来决定或权衡。",
+      "reason": "无法量化、分层，难以容纳数额较大"
+     }
+    },
+    "thesis": "通说认为侵犯财产罪的法益是公私财产的所有权"
+   },
+   {
+    "id": "C2",
+    "label": "一体模式（关系模式）",
+    "cells": {
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "从关系角度去定义法益概念，最大的问题是难以协调无法量化的关系与现行法入罪的量化要求",
+      "reason": "关系难以量化，无法容纳罪量"
+     },
+     "K3": {
+      "meets": false,
+      "support": "argued",
+      "quote": "主观要素的加入，使法益变得脆弱和易受损害",
+      "reason": "纳入支配意愿致法益脆弱化、保护扩大化"
+     }
+    },
+    "thesis": "正是在一种支配关系中，支配对象和支配意愿共同构成了那个在构成要件中被保护的法益"
+   },
+   {
+    "id": "C3",
+    "label": "传统分离模式",
+    "cells": {
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "以往的分离模式的法益概念，只强调法益的社会价值或内部价值，是对作为主体的人的忽略和冷漠",
+      "reason": "以物或利益为出发点，忽略人"
+     }
+    },
+    "thesis": "构成要件所保护的个人法益独立于个人的支配自由"
+   },
+   {
+    "id": "C4",
+    "label": "功能主义分离模式（作者）",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "刑法上对财产的保护，是在保护人对财产的一种事实上的、内容丰富的支配，而不是法律上的权利性",
+      "reason": "保护事实支配，可被犯罪行为侵害"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "“数额较大”就成为内在于“财物”标明其工具性的一个属性",
+      "reason": "行动机会可量化，数额内在于财物"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "在财产犯罪的构成要件中所保护的法益，本身不包含个人的支配意愿，主体的支配意愿应当与财产法益相分离（反对一体模式）",
+      "reason": "支配意愿外在于法益"
+     },
+     "K4": {
+      "meets": true,
+      "support": "argued",
+      "quote": "财产是个人自我发展的一种最重要的工具，其中储存着法益持有者自由发展的行动机会和潜能",
+      "reason": "以个人自由发展为目的"
+     }
+    },
+    "thesis": "作为财产法益的支配可能性，不是蕴含在主观的支配意愿里，而是客观地栖身在支配对象中"
+   }
+  ],
+  "winner": "C4",
+  "winner_unknown": false,
+  "unsupported": [],
+  "missing": [
+   "C1×K3",
+   "C1×K4",
+   "C2×K1",
+   "C2×K4",
+   "C3×K1",
+   "C3×K2",
+   "C3×K3"
+  ],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C4"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C4",
+   "rule": "能同时被侵害、可量化以容纳罪量、与支配意愿分离且以个人自由发展为目的的法益概念，才是财产犯罪的适格法益",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [
+  "G2"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "GAP_UNUSED",
+    "where": "G1",
+    "msg": "缺口声明了但没有被证明或反驳引用（非承重缺口）"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R1",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R2",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R3",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O1",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O2",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O3",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   }
+  ],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P1"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": false,
+    "conclusion": "~A1",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P1"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "subs",
+    "ok": true,
+    "roles": [
+     "P6",
+     "P2",
+     "P3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": false,
+    "conclusion": "~A2",
+    "sort": "N",
+    "rule_name": "涵摄",
+    "role_map": [
+     "P6",
+     [
+      "P2",
+      "P3"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G2",
+     "P4",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A3",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G2",
+     [
+      "P4",
+      "P5"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S3"
+   ],
+   "premises": [
+    "P4",
+    "P5"
+   ],
+   "gaps": [
+    "G2"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "就此而言，财产犯罪的侵害对象与所有权之间不能画等号，甚至可以说，所有权本身就不会被犯罪行为侵害。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "所有权不是一个可以在内部分出层级或者程度的概念。作为一种物权法律关系，所有权本身不能用“量”来决定或权衡。"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "formal",
+    "quote": "在我国刑法中绝大部分财产犯罪（除了抢劫罪因为同时危及人身法益）均以“数额较大”作为定罪起点和入罪门槛"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "在财产犯罪的构成要件中所保护的法益，本身不包含个人的支配意愿，主体的支配意愿应当与财产法益相分离（反对一体模式）。"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "财产法益的功能性，表现为它是在抽象和一般意义上由立法或社会观念确立下来的个人行动机会的存储器，是个人发展潜能的蓄水池。"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "从关系角度去定义法益概念，最大的问题是难以协调无法量化的关系与现行法入罪的量化要求"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D1",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R2",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D2",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O3",
+    "target": "R3",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D3",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "所有权说",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "一体模式",
+    "premises": [
+     "D2"
+    ],
+    "conclusion": "C2",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R3",
+    "label": "传统分离模式",
+    "premises": [
+     "D3"
+    ],
+    "conclusion": "C3",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 8,
+   "distinct": 8,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A3"
+   ],
+   "sort": "N"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "G1",
+   "G2",
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 1 处论文未写出的桥接（其中 1 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 1 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 1 处缺口，其中 1 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（1 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "就已编码的 3 个对手而言：没有对手被击败，3 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "引文核验：30/30 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 1 处缺口（1 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 1 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 1 处。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 3 个（已编码对手共 3 个）。"
+   },
+   {
+    "claim": "本论证已通过独立审计。",
+    "reason": "没有审计记录——未经独立审计。"
+   },
+   {
+    "claim": "本报告可作定论。",
+    "reason": "编码置信度为低，只能当假设。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

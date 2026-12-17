@@ -1,0 +1,16 @@
+{
+  "model_slug": "glm-5.3-flash",
+  "model_id": "6695602f-4fdb-42ee-bf76-99371b191d7e/glm-5.3-flash",
+  "provider": "opencode",
+  "reasoning_level": "default (max)",
+  "date": "2026-12-16",
+  "session_started_local": "2026-12-15T23:43:00+08:00",
+  "protocol": "lfa/2",
+  "protocol_sha256": "e7e1fcb5b13613573e84cafd7328fb72dd83a3c1390d46cdb737bf646de4a9a5",
+  "skill_sha256": "80bf2c55ce8e34de56d12cb2c3704256123e1302477e99ab4d97bfe750c00d8b",
+  "rules_sha256": "ccafe73f96b5260ea945156cdbc34f930534d9c9a3a2d08589452d7dec6d5e35",
+  "blind": true,
+  "blind_check": "逐会话核对工具调用日志：每篇仅 Read 了 encoding-protocol.md、rule-library.md 与对应 fulltext.md；Bash 仅用于在该全文内核对引文命中；写临时自检脚本到 .scratch/（qcheck_lan.py / qcheck_hyl.py），未读 legal-formal/ 下任何文件、未读 SKILL.md。",
+  "prompt_template": "../PROMPT.md",
+  "notes": "每篇一个独立新会话（三篇并行）。未运行 legal-formal 校验脚本自检；落盘后由实验脚本原样跑 audit_validate/argument_audit。"
+}

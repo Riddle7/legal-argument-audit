@@ -1,0 +1,1640 @@
+[
+  {
+    "label": "papers_vs_glm-5.3-flash",
+    "n_papers": 3,
+    "all_same": 0,
+    "overall": {
+      "kappa": 0.13,
+      "n": 12,
+      "po": 0.167,
+      "agree": 2,
+      "ci95": [
+        0.047,
+        0.448
+      ]
+    },
+    "pooled": {
+      "proved": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      },
+      "undefeated_rivals": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.667,
+        "agree": 2,
+        "ci95": [
+          0.208,
+          0.939
+        ]
+      },
+      "load_bearing_normative": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      },
+      "necessary_gaps": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      }
+    },
+    "papers": [
+      {
+        "title": "蓝学友论法定犯的保护法益2024",
+        "conclusion_all_same": false,
+        "invalid": [
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 2,
+            "a": 7,
+            "b": 12,
+            "p": 0.167,
+            "r": 0.286,
+            "f1": 0.211,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 4,
+            "b": 5,
+            "p": 0.2,
+            "r": 0.25,
+            "f1": 0.222,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "objection": {
+            "matched": 1,
+            "a": 3,
+            "b": 3,
+            "p": 0.333,
+            "r": 0.333,
+            "f1": 0.333,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 2,
+            "a": 3,
+            "b": 2,
+            "p": 1.0,
+            "r": 0.667,
+            "f1": 0.8
+          },
+          "candidate": {
+            "matched": 2,
+            "a": 4,
+            "b": 3,
+            "p": 0.667,
+            "r": 0.5,
+            "f1": 0.571
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 2,
+            "b": 2,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_sort": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_bin": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_boundary": {
+            "agree": 1,
+            "comparable": 2
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "objection_type": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "objection_support": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "rival_attacks": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "PROVED_WITH_GAPS",
+            "b": "INVALID",
+            "same": false
+          },
+          "proved": {
+            "a": "已证",
+            "b": "未证",
+            "same": false
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "否",
+            "b": "是",
+            "same": false
+          },
+          "undefeated_rivals": {
+            "a": "仅甲·法益阙如说",
+            "b": "无",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "1–2",
+            "b": "0",
+            "same": false
+          },
+          "necessary_gaps": {
+            "a": "1–2",
+            "b": "0",
+            "same": false
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "未声明",
+            "same": true
+          }
+        },
+        "unmatched_count": {
+          "a": 11,
+          "b": 16
+        }
+      },
+      {
+        "title": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+        "conclusion_all_same": false,
+        "invalid": [
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 5,
+            "a": 8,
+            "b": 11,
+            "p": 0.455,
+            "r": 0.625,
+            "f1": 0.526,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 2,
+            "a": 5,
+            "b": 4,
+            "p": 0.5,
+            "r": 0.4,
+            "f1": 0.444,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "objection": {
+            "matched": 0,
+            "a": 1,
+            "b": 4,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0,
+            "noquote": [
+              0,
+              2
+            ]
+          },
+          "rival": {
+            "matched": 1,
+            "a": 1,
+            "b": 4,
+            "p": 0.25,
+            "r": 1.0,
+            "f1": 0.4
+          },
+          "candidate": {
+            "matched": 0,
+            "a": 0,
+            "b": 5,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 0,
+            "b": 2,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 5,
+            "comparable": 5
+          },
+          "premise_sort": {
+            "agree": 4,
+            "comparable": 5
+          },
+          "premise_bin": {
+            "agree": 4,
+            "comparable": 5
+          },
+          "premise_boundary": {
+            "agree": 4,
+            "comparable": 5
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 2
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "objection_support": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "rival_attacks": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "PROVED_WITH_GAPS",
+            "b": "INVALID",
+            "same": false
+          },
+          "proved": {
+            "a": "已证",
+            "b": "未证",
+            "same": false
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "是",
+            "same": true
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "3+",
+            "b": "0",
+            "same": false
+          },
+          "necessary_gaps": {
+            "a": "3+",
+            "b": "0",
+            "same": false
+          },
+          "selection_declared": {
+            "a": "无矩阵",
+            "b": "未声明",
+            "same": false
+          }
+        },
+        "unmatched_count": {
+          "a": 7,
+          "b": 15
+        }
+      },
+      {
+        "title": "胡雅岚论数据犯罪的刑法分级规制2026",
+        "conclusion_all_same": false,
+        "invalid": [
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 1,
+            "a": 5,
+            "b": 12,
+            "p": 0.083,
+            "r": 0.2,
+            "f1": 0.118,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 1,
+            "b": 4,
+            "p": 0.25,
+            "r": 1.0,
+            "f1": 0.4,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "objection": {
+            "matched": 1,
+            "a": 1,
+            "b": 2,
+            "p": 0.5,
+            "r": 1.0,
+            "f1": 0.667,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 1,
+            "a": 1,
+            "b": 2,
+            "p": 0.5,
+            "r": 1.0,
+            "f1": 0.667
+          },
+          "candidate": {
+            "matched": 1,
+            "a": 2,
+            "b": 3,
+            "p": 0.333,
+            "r": 0.5,
+            "f1": 0.4
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 2,
+            "b": 4,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "premise_sort": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "premise_bin": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "premise_boundary": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "step_rule": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_support": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "rival_attacks": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "PROVED_WITH_GAPS",
+            "b": "INVALID",
+            "same": false
+          },
+          "proved": {
+            "a": "已证",
+            "b": "未证",
+            "same": false
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "是",
+            "same": true
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "3+",
+            "b": "0",
+            "same": false
+          },
+          "necessary_gaps": {
+            "a": "1–2",
+            "b": "0",
+            "same": false
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "未声明",
+            "same": true
+          }
+        },
+        "unmatched_count": {
+          "a": 4,
+          "b": 16
+        }
+      }
+    ]
+  },
+  {
+    "label": "papers_vs_mimo-v2.6-flash",
+    "n_papers": 3,
+    "all_same": 0,
+    "overall": {
+      "kappa": 0.0,
+      "n": 12,
+      "po": 0.0,
+      "agree": 0,
+      "ci95": [
+        0.0,
+        0.243
+      ]
+    },
+    "pooled": {
+      "proved": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      },
+      "undefeated_rivals": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      },
+      "load_bearing_normative": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      },
+      "necessary_gaps": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      }
+    },
+    "papers": [
+      {
+        "title": "蓝学友论法定犯的保护法益2024",
+        "conclusion_all_same": false,
+        "invalid": [
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 4,
+            "a": 7,
+            "b": 8,
+            "p": 0.5,
+            "r": 0.571,
+            "f1": 0.533,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 4,
+            "b": 9,
+            "p": 0.111,
+            "r": 0.25,
+            "f1": 0.154,
+            "noquote": [
+              0,
+              1
+            ]
+          },
+          "objection": {
+            "matched": 1,
+            "a": 3,
+            "b": 4,
+            "p": 0.25,
+            "r": 0.333,
+            "f1": 0.286,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 3,
+            "a": 3,
+            "b": 3,
+            "p": 1.0,
+            "r": 1.0,
+            "f1": 1.0
+          },
+          "candidate": {
+            "matched": 3,
+            "a": 4,
+            "b": 4,
+            "p": 0.75,
+            "r": 0.75,
+            "f1": 0.75
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 2,
+            "b": 2,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 3,
+            "comparable": 3
+          },
+          "premise_sort": {
+            "agree": 3,
+            "comparable": 4
+          },
+          "premise_bin": {
+            "agree": 4,
+            "comparable": 4
+          },
+          "premise_boundary": {
+            "agree": 0,
+            "comparable": 4
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "objection_support": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "rival_attacks": {
+            "agree": 3,
+            "comparable": 3
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "PROVED_WITH_GAPS",
+            "b": "INVALID",
+            "same": false
+          },
+          "proved": {
+            "a": "已证",
+            "b": "未证",
+            "same": false
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "undefeated_rivals": {
+            "a": "M2",
+            "b": "M0、M1、M2",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "1–2",
+            "b": "0",
+            "same": false
+          },
+          "necessary_gaps": {
+            "a": "1–2",
+            "b": "0",
+            "same": false
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "未声明",
+            "same": true
+          }
+        },
+        "unmatched_count": {
+          "a": 8,
+          "b": 15
+        }
+      },
+      {
+        "title": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+        "conclusion_all_same": false,
+        "invalid": [
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 2,
+            "a": 8,
+            "b": 14,
+            "p": 0.143,
+            "r": 0.25,
+            "f1": 0.182,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 5,
+            "b": 8,
+            "p": 0.125,
+            "r": 0.2,
+            "f1": 0.154,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "objection": {
+            "matched": 0,
+            "a": 1,
+            "b": 3,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 0,
+            "a": 1,
+            "b": 3,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "candidate": {
+            "matched": 0,
+            "a": 0,
+            "b": 4,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 0,
+            "b": 2,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_sort": {
+            "agree": 0,
+            "comparable": 2
+          },
+          "premise_bin": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_boundary": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "objection_support": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "rival_attacks": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "PROVED_WITH_GAPS",
+            "b": "INVALID",
+            "same": false
+          },
+          "proved": {
+            "a": "已证",
+            "b": "未证",
+            "same": false
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "否",
+            "same": false
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "仅乙·体系协调论、仅乙·平等保护论、仅乙·腐败一体惩治论",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "3+",
+            "b": "0",
+            "same": false
+          },
+          "necessary_gaps": {
+            "a": "3+",
+            "b": "0",
+            "same": false
+          },
+          "selection_declared": {
+            "a": "无矩阵",
+            "b": "未声明",
+            "same": false
+          }
+        },
+        "unmatched_count": {
+          "a": 12,
+          "b": 25
+        }
+      },
+      {
+        "title": "胡雅岚论数据犯罪的刑法分级规制2026",
+        "conclusion_all_same": false,
+        "invalid": [
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 2,
+            "a": 5,
+            "b": 9,
+            "p": 0.222,
+            "r": 0.4,
+            "f1": 0.286,
+            "noquote": [
+              0,
+              1
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 1,
+            "b": 7,
+            "p": 0.143,
+            "r": 1.0,
+            "f1": 0.25,
+            "noquote": [
+              0,
+              1
+            ]
+          },
+          "objection": {
+            "matched": 1,
+            "a": 1,
+            "b": 1,
+            "p": 1.0,
+            "r": 1.0,
+            "f1": 1.0,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 0,
+            "a": 1,
+            "b": 1,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "candidate": {
+            "matched": 0,
+            "a": 2,
+            "b": 0,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 2,
+            "b": 0,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "premise_sort": {
+            "agree": 1,
+            "comparable": 2
+          },
+          "premise_bin": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_boundary": {
+            "agree": 0,
+            "comparable": 2
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_support": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "rival_attacks": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "PROVED_WITH_GAPS",
+            "b": "INVALID",
+            "same": false
+          },
+          "proved": {
+            "a": "已证",
+            "b": "未证",
+            "same": false
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "否",
+            "same": false
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "仅乙·以单个数据类罪名概括保护数据安全",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "3+",
+            "b": "0",
+            "same": false
+          },
+          "necessary_gaps": {
+            "a": "1–2",
+            "b": "0",
+            "same": false
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "无矩阵",
+            "same": false
+          }
+        },
+        "unmatched_count": {
+          "a": 4,
+          "b": 14
+        }
+      }
+    ]
+  },
+  {
+    "label": "glm-5.3-flash_vs_mimo-v2.6-flash",
+    "n_papers": 3,
+    "all_same": 0,
+    "overall": {
+      "kappa": 0.636,
+      "n": 12,
+      "po": 0.75,
+      "agree": 9,
+      "ci95": [
+        0.468,
+        0.911
+      ]
+    },
+    "pooled": {
+      "proved": {
+        "kappa": 1.0,
+        "n": 3,
+        "po": 1.0,
+        "agree": 3,
+        "ci95": [
+          0.438,
+          1.0
+        ]
+      },
+      "undefeated_rivals": {
+        "kappa": 0.0,
+        "n": 3,
+        "po": 0.0,
+        "agree": 0,
+        "ci95": [
+          0.0,
+          0.562
+        ]
+      },
+      "load_bearing_normative": {
+        "kappa": 1.0,
+        "n": 3,
+        "po": 1.0,
+        "agree": 3,
+        "ci95": [
+          0.438,
+          1.0
+        ]
+      },
+      "necessary_gaps": {
+        "kappa": 1.0,
+        "n": 3,
+        "po": 1.0,
+        "agree": 3,
+        "ci95": [
+          0.438,
+          1.0
+        ]
+      }
+    },
+    "papers": [
+      {
+        "title": "蓝学友论法定犯的保护法益2024",
+        "conclusion_all_same": false,
+        "invalid": [
+          "a",
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 4,
+            "a": 12,
+            "b": 8,
+            "p": 0.5,
+            "r": 0.333,
+            "f1": 0.4,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 5,
+            "b": 9,
+            "p": 0.111,
+            "r": 0.2,
+            "f1": 0.143,
+            "noquote": [
+              0,
+              1
+            ]
+          },
+          "objection": {
+            "matched": 1,
+            "a": 3,
+            "b": 4,
+            "p": 0.25,
+            "r": 0.333,
+            "f1": 0.286,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 2,
+            "a": 2,
+            "b": 3,
+            "p": 0.667,
+            "r": 1.0,
+            "f1": 0.8
+          },
+          "candidate": {
+            "matched": 2,
+            "a": 3,
+            "b": 4,
+            "p": 0.5,
+            "r": 0.667,
+            "f1": 0.571
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 2,
+            "b": 2,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 4,
+            "comparable": 4
+          },
+          "premise_sort": {
+            "agree": 4,
+            "comparable": 4
+          },
+          "premise_bin": {
+            "agree": 4,
+            "comparable": 4
+          },
+          "premise_boundary": {
+            "agree": 3,
+            "comparable": 4
+          },
+          "step_rule": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "objection_support": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "rival_attacks": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "INVALID",
+            "b": "INVALID",
+            "same": true
+          },
+          "proved": {
+            "a": "未证",
+            "b": "未证",
+            "same": true
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "否",
+            "same": false
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "M0、M1、仅乙·法益阙如说",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "0",
+            "b": "0",
+            "same": true
+          },
+          "necessary_gaps": {
+            "a": "0",
+            "b": "0",
+            "same": true
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "未声明",
+            "same": true
+          }
+        },
+        "unmatched_count": {
+          "a": 14,
+          "b": 16
+        }
+      },
+      {
+        "title": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+        "conclusion_all_same": false,
+        "invalid": [
+          "a",
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 2,
+            "a": 11,
+            "b": 14,
+            "p": 0.143,
+            "r": 0.182,
+            "f1": 0.16,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 4,
+            "b": 8,
+            "p": 0.125,
+            "r": 0.25,
+            "f1": 0.167,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "objection": {
+            "matched": 0,
+            "a": 4,
+            "b": 3,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0,
+            "noquote": [
+              2,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 3,
+            "a": 4,
+            "b": 3,
+            "p": 1.0,
+            "r": 0.75,
+            "f1": 0.857
+          },
+          "candidate": {
+            "matched": 0,
+            "a": 5,
+            "b": 4,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 2,
+            "b": 2,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "premise_sort": {
+            "agree": 1,
+            "comparable": 2
+          },
+          "premise_bin": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_boundary": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "objection_support": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "rival_attacks": {
+            "agree": 3,
+            "comparable": 3
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "INVALID",
+            "b": "INVALID",
+            "same": true
+          },
+          "proved": {
+            "a": "未证",
+            "b": "未证",
+            "same": true
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "否",
+            "same": false
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "M0、M1、M2",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "0",
+            "b": "0",
+            "same": true
+          },
+          "necessary_gaps": {
+            "a": "0",
+            "b": "0",
+            "same": true
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "未声明",
+            "same": true
+          }
+        },
+        "unmatched_count": {
+          "a": 17,
+          "b": 22
+        }
+      },
+      {
+        "title": "胡雅岚论数据犯罪的刑法分级规制2026",
+        "conclusion_all_same": false,
+        "invalid": [
+          "a",
+          "b"
+        ],
+        "units": {
+          "premise": {
+            "matched": 2,
+            "a": 12,
+            "b": 9,
+            "p": 0.222,
+            "r": 0.167,
+            "f1": 0.19,
+            "noquote": [
+              0,
+              1
+            ]
+          },
+          "step": {
+            "matched": 1,
+            "a": 4,
+            "b": 7,
+            "p": 0.143,
+            "r": 0.25,
+            "f1": 0.182,
+            "noquote": [
+              0,
+              1
+            ]
+          },
+          "objection": {
+            "matched": 1,
+            "a": 2,
+            "b": 1,
+            "p": 1.0,
+            "r": 0.5,
+            "f1": 0.667,
+            "noquote": [
+              0,
+              0
+            ]
+          },
+          "rival": {
+            "matched": 0,
+            "a": 2,
+            "b": 1,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "candidate": {
+            "matched": 0,
+            "a": 3,
+            "b": 0,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          },
+          "criterion": {
+            "matched": 0,
+            "a": 4,
+            "b": 0,
+            "p": 0.0,
+            "r": 0.0,
+            "f1": 0.0
+          }
+        },
+        "attrs": {
+          "premise_formula": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_sort": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_bin": {
+            "agree": 2,
+            "comparable": 2
+          },
+          "premise_boundary": {
+            "agree": 0,
+            "comparable": 2
+          },
+          "step_rule": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "step_conclusion": {
+            "agree": 0,
+            "comparable": 1
+          },
+          "objection_type": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "objection_support": {
+            "agree": 1,
+            "comparable": 1
+          },
+          "rival_attacks": {
+            "agree": 0,
+            "comparable": 0
+          },
+          "matrix_meets": {
+            "agree": 0,
+            "comparable": 0
+          }
+        },
+        "conclusion": {
+          "status": {
+            "a": "INVALID",
+            "b": "INVALID",
+            "same": true
+          },
+          "proved": {
+            "a": "未证",
+            "b": "未证",
+            "same": true
+          },
+          "disproved": {
+            "a": "否",
+            "b": "否",
+            "same": true
+          },
+          "author_accepted": {
+            "a": "是",
+            "b": "否",
+            "same": false
+          },
+          "undefeated_rivals": {
+            "a": "无",
+            "b": "仅乙·以单个数据类罪名概括保护数据安全",
+            "same": false
+          },
+          "unanswered_rivals": {
+            "a": "无",
+            "b": "无",
+            "same": true
+          },
+          "load_bearing_normative": {
+            "a": "0",
+            "b": "0",
+            "same": true
+          },
+          "necessary_gaps": {
+            "a": "0",
+            "b": "0",
+            "same": true
+          },
+          "selection_declared": {
+            "a": "未声明",
+            "b": "无矩阵",
+            "same": false
+          }
+        },
+        "unmatched_count": {
+          "a": 16,
+          "b": 14
+        }
+      }
+    ]
+  }
+]

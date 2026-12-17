@@ -1,0 +1,905 @@
+{
+ "status": "PROVED",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mt",
+    "from": [
+     "P2",
+     "P3"
+    ],
+    "conclusion": "~A1"
+   },
+   {
+    "id": "S1001",
+    "rule": "mp",
+    "from": [
+     "P1",
+     "S1000"
+    ],
+    "conclusion": "~A3"
+   }
+  ],
+  "verified": true,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": true,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "如果物的价值本身并不能被占有，则对于使用性盗窃行为而言，由于无法满足“破坏占有，建立新的占有”这一盗窃罪的规范构造，就不应作为盗窃处理",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "即便是根据规范性的占有概念，也必须要求占有对象有事实控制的可能性",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "人们无法不借助实体物而对蕴含于其内部的物的价值单独加以事实上的管理支配",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "在非法获取财产性利益的场合，并不必然导致行为对象的客观损害，而只是请求权的灭失",
+   "load_bearing": false
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "既然盗用行为导致的只能是财物的客观损耗而非被害人请求权的灭失",
+   "load_bearing": false
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "鉴于上述理由，价值取得论的主张应予以坚决否定",
+   "load_bearing": false
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "在实体法层面，侵害刑法所保护的利益与行为具有可罚性之间并不天然画等号，二者之间尚需要刑法规定作为桥梁",
+   "load_bearing": false
+  },
+  {
+   "id": "P8",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "法益入罪化的功能只能在立法时才允许发挥作用，否则势必混淆立法与司法的界限，而扩张解释也就随之变质为类推适用",
+   "load_bearing": false
+  },
+  {
+   "id": "P9",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "如此一来，管理可能性说的主张就缺乏法律规范的支撑",
+   "load_bearing": false
+  },
+  {
+   "id": "P10",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "但是由于管理可能性说对财物的概念不加限制，其界限并不明确，因而有违罪刑法定原则之嫌",
+   "load_bearing": false
+  },
+  {
+   "id": "P12",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "因此，这种观点实际上避实就虚，绕过了关于物的价值为何可以单独成为盜窃对象的论证",
+   "load_bearing": false
+  }
+ ],
+ "necessary_gaps": [],
+ "minimal_gap_sets": [],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P1",
+  "P2"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "O6",
+   "O7",
+   "O8",
+   "T"
+  ],
+  "preferred": [],
+  "cycles": [],
+  "attacks": [
+   [
+    "O1",
+    "R1"
+   ],
+   [
+    "O3",
+    "R2"
+   ],
+   [
+    "O4",
+    "R5"
+   ],
+   [
+    "O5",
+    "R3"
+   ],
+   [
+    "O6",
+    "R3"
+   ],
+   [
+    "O7",
+    "R4"
+   ],
+   [
+    "O8",
+    "R4"
+   ],
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ],
+   [
+    "R3",
+    "T"
+   ],
+   [
+    "R4",
+    "T"
+   ],
+   [
+    "R5",
+    "T"
+   ]
+  ],
+  "author_accepted": true,
+  "undefeated_rivals": [],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [],
+  "unverified_defeats": [
+   "R1",
+   "R3",
+   "R4",
+   "R5"
+  ],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "R4": true,
+   "R5": true,
+   "O1": true,
+   "O2": false,
+   "O3": true,
+   "O4": true,
+   "O5": true,
+   "O6": true,
+   "O7": true,
+   "O8": true
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "整个财产犯罪体系的自洽性",
+    "quote": "无论是从整个财产犯罪体系的自洽性考虑"
+   },
+   {
+    "id": "K2",
+    "label": "罪刑法定原则的要求",
+    "quote": "还是从罪刑法定原则的要求出发"
+   },
+   {
+    "id": "K3",
+    "label": "刑法与民法规定的协调一致",
+    "quote": "从刑法与民法规定的协调一致着手"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "相当利用可能性妨害说",
+    "thesis": "造成相当利用可能性妨害或较大折损消耗的使用性盗窃应作为盗窃罪处理",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "asserted",
+      "quote": "而且强调的是对权利人相当利用可能性的妨害，这实际上是一种间接损失，与我国财产罪所主张的直接经济损失相龃龉",
+      "reason": "以间接损失为基准，与财产罪的直接经济损失要求不一致；原文仅一句断言，未展开"
+     }
+    }
+   },
+   {
+    "id": "C2",
+    "label": "利益盗窃说",
+    "thesis": "使用盗窃是利益盗窃（取得财产性利益），应作为盗窃罪处理",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "照此理解，既然盗用行为导致的只能是财物的客观损耗而非被害人请求权的灭失，则认定为盗窃无体物的情形更为合适，由此出现自相矛盾的局面，令人难以信服",
+      "reason": "§一：把使用盗窃界定为利益盗窃会导致「认定为盗窃无体物更合适」的自相矛盾"
+     }
+    }
+   },
+   {
+    "id": "C3",
+    "label": "法益的入罪化解释功能说（实质解释论）",
+    "thesis": "以保护法益为指导对构成要件作入罪方向的扩张解释，将使用性盗窃解释为盗窃",
+    "cells": {
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "这种暗度陈仓式的实质解释的做法在本质上是一种法外人罪，它明显违背了罪刑法定的限制机能和保障人权的诉求",
+      "reason": "§四：以法益为指导的入罪化扩张解释是法外入罪，违背罪刑法定"
+     }
+    }
+   },
+   {
+    "id": "C4",
+    "label": "管理可能性说",
+    "thesis": "凡具有管理可能性的物品均可成为刑法意义上的财物，物的价值亦然",
+    "cells": {
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "但是由于管理可能性说对财物的概念不加限制，其界限并不明确，因而有违罪刑法定原则之嫌",
+      "reason": "§三：对财物概念不加限制、界限不明，有违罪刑法定之嫌"
+     }
+    }
+   },
+   {
+    "id": "C5",
+    "label": "否定说（作者）",
+    "thesis": "物的价值不能成为占有的适格对象，使用性盗窃原则上不能以盗窃罪论处",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "因此，不顾体系性思考的问题性思考是不可取的。由此，我们应当明确拒绝物的价值可以成为占有的对象",
+      "reason": "§三：承认物的价值可为占有对象会破坏体系的明确性与安定性，作者以体系性思考为据得出自己的结论"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "按照罪刑法定原则的要求，只有那些明确为刑法分则条文予以类型化的构成要件所涵括的行为，才具有加以刑事处罚的可能性",
+      "reason": "§四、§五：只有为类型化构成要件涵括的行为才可罚，解释不得突破立法者的法定用语"
+     },
+     "K3": {
+      "meets": true,
+      "support": "asserted",
+      "quote": "如果对所有权的保护并不依赖于财物的价值，则取得也不应破坏体系地涉及财物的经济价值",
+      "reason": "§五：作者引述并赞同德国学者的论断（所有权不建立在物的价值上，取得不应涉及财物的经济价值），未自己展开；论文没有把三条标准正面逐条用于自己的方案"
+     }
+    }
+   },
+   {
+    "id": "C6",
+    "label": "价值取得论",
+    "thesis": "财物的价值可独立成为盗窃对象，使用性盗窃取得的是财物价值，应作为盗窃罪处理",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "正是因为价值取得论和与其密切相关的综合取得论存在着如此模糊不清之处，使其难以满足追求精确的刑法教义学的要求",
+      "reason": "§二（五）：模糊不清，难以满足精确教义学与解决司法难题的要求"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "有德国学者指出，对于那种将取得对象视为财物的内在“价值”或者“利益”的观点，可能违反了《德国基本法》第１〇３条第２款关于禁止类推的规定",
+      "reason": "§五：将取得对象视为财物的价值或利益，可能违反禁止类推"
+     },
+     "K3": {
+      "meets": false,
+      "support": "argued",
+      "quote": "这一例子表明，价值取得论并非是在刑法的取得概念与民法的规定协调一致的状态下发展而来",
+      "reason": "§五：以储蓄存折案说明其与民法所有权规定不协调"
+     }
+    }
+   }
+  ],
+  "winner": "C5",
+  "winner_unknown": false,
+  "unsupported": [
+   "C1×K1"
+  ],
+  "missing": [
+   "C1×K2",
+   "C1×K3",
+   "C2×K2",
+   "C2×K3",
+   "C3×K1",
+   "C3×K3",
+   "C4×K1",
+   "C4×K3"
+  ],
+  "winner_fails": [],
+  "winner_unargued": [
+   "K3"
+  ],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C5"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C5",
+   "rule": "在体系自洽、罪刑法定、与民法协调三方面都站不住的价值取得论应予否定；否定价值取得论之后，使用性盗窃原则上不能以盗窃罪论处",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O1",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P12）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O4",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P6）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O5",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P7）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O6",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P8）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O7",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P9）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O8",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P10）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   }
+  ],
+  "status": "PROVED",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mt",
+    "ok": true,
+    "roles": [
+     "P2",
+     "P3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "~A1",
+    "sort": "V",
+    "rule_name": "否定后件",
+    "role_map": [
+     "P2",
+     "P3"
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P1",
+     "S1"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "~A3",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P1",
+     [
+      "S1"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "immanent",
+    "ok": true,
+    "roles": [
+     "P4",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {
+     "own_commitment": "answered",
+     "rival_rejects": "answered"
+    },
+    "load_bearing": false,
+    "conclusion": "~D2",
+    "sort": "V",
+    "rule_name": "内在批判",
+    "role_map": [
+     "P4",
+     "P5"
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "gaps": []
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "如果物的价值本身并不能被占有，则对于使用性盗窃行为而言，由于无法满足“破坏占有，建立新的占有”这一盗窃罪的规范构造，就不应作为盗窃处理"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "即便是根据规范性的占有概念，也必须要求占有对象有事实控制的可能性"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "人们无法不借助实体物而对蕴含于其内部的物的价值单独加以事实上的管理支配"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "在非法获取财产性利益的场合，并不必然导致行为对象的客观损害，而只是请求权的灭失"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "既然盗用行为导致的只能是财物的客观损耗而非被害人请求权的灭失"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "鉴于上述理由，价值取得论的主张应予以坚决否定"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "在实体法层面，侵害刑法所保护的利益与行为具有可罚性之间并不天然画等号，二者之间尚需要刑法规定作为桥梁"
+   },
+   {
+    "id": "P8",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "法益入罪化的功能只能在立法时才允许发挥作用，否则势必混淆立法与司法的界限，而扩张解释也就随之变质为类推适用"
+   },
+   {
+    "id": "P9",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "如此一来，管理可能性说的主张就缺乏法律规范的支撑"
+   },
+   {
+    "id": "P10",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "但是由于管理可能性说对财物的概念不加限制，其界限并不明确，因而有违罪刑法定原则之嫌"
+   },
+   {
+    "id": "P12",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "因此，这种观点实际上避实就虚，绕过了关于物的价值为何可以单独成为盜窃对象的论证"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undercut",
+    "support": "argued",
+    "conclusion": "~(D1 -> C1)",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P12"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R1",
+    "type": "undermine",
+    "support": "asserted",
+    "conclusion": "~D1",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O3",
+    "target": "R2",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D2",
+    "verified": true,
+    "basis": "rule",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "S3"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O4",
+    "target": "R5",
+    "type": "rebut",
+    "support": "argued",
+    "conclusion": "~C6",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P6"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O5",
+    "target": "R3",
+    "type": "undercut",
+    "support": "argued",
+    "conclusion": "~(D3 -> C3)",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P7"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O6",
+    "target": "R3",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D4",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P8"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O7",
+    "target": "R4",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D5",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P9"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O8",
+    "target": "R4",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D6",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P10"
+    ],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "相当利用可能性妨害说（肯定说之一）",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "最强版本：使用性盗窃的可罚性应以行为造成的客观实质损害为基准；盗用造成对权利人相当利用可能性的妨害或较大折损消耗时，法益侵害已与取得型盗窃相当，即使行为人具有返还意思也不影响非法占有目的的认定，应作为盗窃罪处理。",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "利益盗窃说（肯定说之二）",
+    "premises": [
+     "D2"
+    ],
+    "conclusion": "C2",
+    "steel_man": "最强版本：使用盗窃实质上是以隐蔽方式取得财物使用价值所带来的财产性利益；该利益可以用金钱衡量、一经享有便不能挽回，行为人对此已非法占有；财产性利益可以成为盗窃（占有）对象，故应认定为盗窃，无需证明物的实体被取得。",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R3",
+    "label": "法益的入罪化解释功能说（实质解释论）",
+    "premises": [
+     "D3",
+     "D4"
+    ],
+    "conclusion": "C3",
+    "steel_man": "最强版本：解释构成要件应以法条的保护法益为指导，而不能停留在字面含义；行为侵害法益越重、处罚必要性越高，对刑法用语核心含义的距离要求就越缓和，扩大解释的空间越大；使用性盗窃造成实质损害（作者也承认这一点），故可在「财物」的可能文义内将其解释为盗窃。",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R4",
+    "label": "管理可能性说",
+    "premises": [
+     "D5",
+     "D6"
+    ],
+    "conclusion": "C4",
+    "steel_man": "最强版本：刑法上的财物不以有体物为限，凡具有可移动性与管理可能性的对象均可成为财物；物的价值并非绝无可能被管理控制，故可成为占有（盗窃）的对象。作者自己也以「在事实上可以管理控制」为占有对象的标准，管理可能性说只是把同一标准贯彻到物的价值，并因不拘泥于有体性而更能回应财产形式的多元化。",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R5",
+    "label": "价值取得论（肯定说之三）",
+    "premises": [
+     "D7"
+    ],
+    "conclusion": "C6",
+    "steel_man": "最强版本：财物的价值可以独立于物的实体成为取得（盗窃）的对象；使用盗窃取得的是财物中蕴含的经济价值，行为人具有取得意思并已将价值纳入自己的财产，故应作为盗窃罪处理。",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 11,
+   "distinct": 11,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "not",
+    [
+     "atom",
+     "A3"
+    ]
+   ],
+   "sort": "N"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P8",
+   "P9",
+   "P10",
+   "P12",
+   "S1",
+   "S2",
+   "S3"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论由论文陈述或援引的 3 条承重前提与明示规则推出，无缺口。",
+    "evidence": "status=PROVED；closure.premises"
+   },
+   {
+    "claim": "结论压在 2 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "就已编码的 5 个对手而言：5 个被击败（其中 1 个的击败经内核核验、4 个未经核验）。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "独立审计覆盖 31/31 项，0 项判为不忠实。",
+    "evidence": "audits/马寅翔使用性盗窃的可罚性之否定——兼论法益与构成要件解释的关系2015.json"
+   },
+   {
+    "claim": "引文核验：42/42 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "所有被击败的对手都经过了内核核验。",
+    "reason": "4 个击败只核了结论句，未经内核核验。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "对自己方案是否合规，有些地方只是断言；对个别对手的排除只有断言；靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

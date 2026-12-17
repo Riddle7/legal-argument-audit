@@ -1,0 +1,989 @@
+{
+ "rows": [
+  {
+   "id": "synthetic_affirming_consequent",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "形式谬误",
+   "note": "由 A→B 与 B 推 A（肯定后件）",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "RULE_MISMATCH"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "RULE_MISMATCH"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_denying_antecedent",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "形式谬误",
+   "note": "由 A→B 与 ¬A 推 ¬B（否定前件）",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "RULE_MISMATCH"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "RULE_MISMATCH"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_is_ought_gap",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "是—应当",
+   "note": "纯事实/经验前提（含条件句）推出规范结论",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "IS_OUGHT_GAP"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "IS_OUGHT_GAP"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_term_mismatch",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "术语层",
+   "note": "def_sub 谓词对不上（把「有性质P」写成「有性质Q」）",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "TERM_MISMATCH"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "TERM_MISMATCH"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_category_mismatch",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "术语层",
+   "note": "category_membership 的类别与述谓主词对不上（物 / 物权）",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "TERM_MISMATCH"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "TERM_MISMATCH"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_hard_cq_open",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "可废止图式",
+   "note": "systematic_consistency 的强制问题 same_standard 标 open",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "HARD_CQ_OPEN"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "HARD_CQ_OPEN"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_unknown_rule",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "规则名写错（modus_ponens 不在规则库）",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "UNKNOWN_RULE"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "UNKNOWN_RULE"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_sort_mismatch",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "前提排序（F）与原子排序（N）不一致",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "SORT_MISMATCH"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "SORT_MISMATCH"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_bin_missing",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "前提缺来源档 bin",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "BIN_MISSING"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "BIN_MISSING",
+     "BAD_REF"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_gap_premise_has_quote",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "bin=gap 的前提带引文（把没写出来的东西伪装成有出处）",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "GAP_HAS_QUOTE"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "GAP_HAS_QUOTE"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_gap_object_has_quote",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "缺口对象 gap 带引文",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "GAP_HAS_QUOTE"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "GAP_HAS_QUOTE"
+    ],
+    "warnings": [
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_bad_ref",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "步骤引用了不存在的 P9",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "BAD_REF"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "BAD_REF"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_unknown_source_type",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "编码层",
+   "note": "source.type 不在枚举之内",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "SOURCE_TYPE"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "SOURCE_TYPE"
+    ],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_unproved",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "未证",
+   "note": "前提推不出结论、没有证明步骤",
+   "expect": {
+    "status": "UNPROVED"
+   },
+   "actual": {
+    "status": "UNPROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_disproved",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "否证",
+   "note": "自述前提能推出结论的否定",
+   "expect": {
+    "status": "PROVED",
+    "disproved": true
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": true
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_petitio",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "循环论证",
+   "note": "结论本身被列为前提",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "PETITIO"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "BOUNDARY_REASON",
+     "PETITIO"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_atom_compound",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "原子合并",
+   "note": "原子标签把两个可分别否定的主张合并（并且）",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "ATOM_COMPOUND"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "ATOM_COMPOUND"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_strawman_rival",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "稻草人对手",
+   "note": "对手缺 steel_man（弱化对手）",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "STEEL_MAN_MISSING"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "STEEL_MAN_MISSING"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_rival_source_weak",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "稻草人对手",
+   "note": "对手来源是作者自己的让步（author_concession）",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "RIVAL_SOURCE_WEAK"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "RIVAL_SOURCE_WEAK"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_objection_unverified",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "反驳未核验",
+   "note": "反驳标 argued 但既无 rule 也无同式前提",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "OBJ_UNVERIFIED"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "OBJ_UNVERIFIED"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "synthetic_objection_conclusion_only",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "反驳未核验",
+   "note": "反驳没给 rule，只靠同式明述前提「~D1」核了结论句",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "OBJ_CONCLUSION_ONLY"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "mutation_blue_wrong_conclusion",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "真实编码变异",
+   "note": "蓝学友 S4 把结论换成 A1（mp 不接受）",
+   "expect": {
+    "status": "REJECTED",
+    "errors": [
+     "RULE_MISMATCH"
+    ]
+   },
+   "actual": {
+    "status": "REJECTED",
+    "errors": [
+     "RULE_MISMATCH"
+    ],
+    "warnings": [
+     "GAP_UNUSED",
+     "GAP_UNUSED",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "mutation_blue_theorem_unreachable",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "真实编码变异",
+   "note": "蓝学友定理改成未推导的 D1（且被 P6 的 ~D1 否证）",
+   "expect": {
+    "status": "UNPROVED",
+    "disproved": true
+   },
+   "actual": {
+    "status": "UNPROVED",
+    "errors": [],
+    "warnings": [
+     "GAP_UNUSED",
+     "GAP_UNUSED",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": true
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "mutation_zhang_strawman",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "真实编码变异",
+   "note": "张峰铭 R1 删掉 steel_man",
+   "expect": {
+    "status": "PROVED_WITH_GAPS",
+    "warnings": [
+     "STEEL_MAN_MISSING"
+    ]
+   },
+   "actual": {
+    "status": "PROVED_WITH_GAPS",
+    "errors": [],
+    "warnings": [
+     "STEEL_MAN_MISSING",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "mutation_ma_compound_atom",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "真实编码变异",
+   "note": "马寅翔加入一个合并两个主张的原子",
+   "expect": {
+    "status": "PROVED",
+    "warnings": [
+     "ATOM_COMPOUND"
+    ]
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [
+     "ATOM_COMPOUND",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "mutation_chen_bad_ref",
+   "kind": "negative",
+   "stage": "kernel",
+   "category": "真实编码变异",
+   "note": "陈璇 S2 引用不存在的 P99",
+   "expect": {
+    "status": "INVALID",
+    "errors": [
+     "BAD_REF"
+    ]
+   },
+   "actual": {
+    "status": "INVALID",
+    "errors": [
+     "BAD_REF"
+    ],
+    "warnings": [
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "validate_forged_stated_quote",
+   "kind": "negative",
+   "stage": "validate",
+   "category": "引文校验",
+   "note": "蓝学友把 G1 改写成 stated 前提并配假引文——内核单独会放行，引文校验必须拒绝",
+   "expect": {
+    "status": "PROVED_WITH_GAPS",
+    "exit": 1,
+    "quote_misses": [
+     "P8"
+    ]
+   },
+   "actual": {
+    "status": "PROVED_WITH_GAPS",
+    "exit": 1,
+    "errors": [],
+    "findings": [],
+    "warnings": [
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "quote_warnings": [],
+    "quote_misses": [
+     "P8"
+    ]
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "validate_truncated_theorem_quote",
+   "kind": "negative",
+   "stage": "validate",
+   "category": "引文校验",
+   "note": "蓝学友定理引文截掉句号（引文命中但格式提示）",
+   "expect": {
+    "status": "PROVED_WITH_GAPS",
+    "exit": 0,
+    "quote_warnings": [
+     "QUOTE_TRUNCATED"
+    ]
+   },
+   "actual": {
+    "status": "PROVED_WITH_GAPS",
+    "exit": 0,
+    "errors": [],
+    "findings": [],
+    "warnings": [
+     "OBJ_CONCLUSION_ONLY",
+     "OBJ_CONCLUSION_ONLY"
+    ],
+    "quote_warnings": [
+     "QUOTE_TRUNCATED"
+    ],
+    "quote_misses": []
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_subs",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "标准 subs 涵摄：证明成立、无缺口",
+   "expect": {
+    "status": "PROVED"
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_mp",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "mp 假言推理：证明成立、无缺口",
+   "expect": {
+    "status": "PROVED"
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_gap",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "带一处缺口的前提链：PROVED_WITH_GAPS",
+   "expect": {
+    "status": "PROVED_WITH_GAPS"
+   },
+   "actual": {
+    "status": "PROVED_WITH_GAPS",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_defeasible",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "subs_emp + 批判性问题已回应：DEFENSIBLE",
+   "expect": {
+    "status": "DEFENSIBLE"
+   },
+   "actual": {
+    "status": "DEFENSIBLE",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_standard",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "standard_application + 批判性问题已回应：DEFENSIBLE",
+   "expect": {
+    "status": "DEFENSIBLE"
+   },
+   "actual": {
+    "status": "DEFENSIBLE",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_term",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "def_sub 术语层等值替代：PROVED",
+   "expect": {
+    "status": "PROVED"
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_category",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "category_membership 类别归属：PROVED",
+   "expect": {
+    "status": "PROVED"
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  },
+  {
+   "id": "positive_objection_verified",
+   "kind": "positive",
+   "stage": "kernel",
+   "category": "正对照",
+   "note": "反驳带 rule 经内核核验，对手被击败且无警告",
+   "expect": {
+    "status": "PROVED"
+   },
+   "actual": {
+    "status": "PROVED",
+    "errors": [],
+    "warnings": [],
+    "disproved": false
+   },
+   "ok": true,
+   "mismatches": []
+  }
+ ],
+ "real_weak": [
+  {
+   "citekey": "白洁环境监管渎职犯罪相关问题探讨2016",
+   "s4": 5.2,
+   "note": "检察实务问题—对策文；教义论证缺席、无具名对手",
+   "audit": {
+    "covered": 6,
+    "total": 6,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "reviewer": "独立审计子代理（未参与编码）",
+    "date": "2026-12-15"
+   },
+   "ok": true,
+   "mismatches": [],
+   "status": "PROVED_WITH_GAPS",
+   "exit": 0,
+   "quotes": [
+    9,
+    9
+   ],
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "rivals": 0,
+   "undefeated_rivals": 0,
+   "unverified_defeats": 0,
+   "matrix_issues": 0,
+   "warnings": [],
+   "confidence": "low"
+  },
+  {
+   "citekey": "徐忠麟我国离子型稀土开发中环境问题的法律思考2013",
+   "s4": 5.3,
+   "note": "环境资源法问题—对策文；立法论替代教义论证、无具名对手",
+   "audit": {
+    "covered": 6,
+    "total": 6,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "reviewer": "独立审计子代理（未参与编码）",
+    "date": "2026-12-15"
+   },
+   "ok": true,
+   "mismatches": [],
+   "status": "PROVED_WITH_GAPS",
+   "exit": 0,
+   "quotes": [
+    9,
+    9
+   ],
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "rivals": 0,
+   "undefeated_rivals": 0,
+   "unverified_defeats": 0,
+   "matrix_issues": 0,
+   "warnings": [],
+   "confidence": "low"
+  },
+  {
+   "citekey": "胡雅岚论数据犯罪的刑法分级规制2026",
+   "s4": 5.4,
+   "note": "数据犯罪立法论；教义推演浅、对手回应蜻蜓点水",
+   "audit": {
+    "covered": 10,
+    "total": 10,
+    "unfaithful": 0,
+    "coverage_gaps": 0,
+    "reviewer": "独立审计子代理（未参与编码）",
+    "date": "2026-12-15"
+   },
+   "ok": true,
+   "mismatches": [],
+   "status": "PROVED_WITH_GAPS",
+   "exit": 0,
+   "quotes": [
+    19,
+    19
+   ],
+   "gaps": 1,
+   "necessary_gaps": 1,
+   "top_gaps": [
+    "G1"
+   ],
+   "rivals": 1,
+   "undefeated_rivals": 0,
+   "unverified_defeats": 1,
+   "matrix_issues": 1,
+   "warnings": [
+    "OBJ_CONCLUSION_ONLY",
+    "RIVAL_SOURCE_WEAK"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "summary": {
+  "negative_total": 28,
+  "negative_detected": 28,
+  "detection_rate": 1.0,
+  "positive_total": 8,
+  "positive_passed": 8,
+  "false_positive_rate": 0.0,
+  "real_weak_total": 3,
+  "real_weak_ok": 3,
+  "by_category": {
+   "形式谬误": {
+    "total": 2,
+    "ok": 2
+   },
+   "是—应当": {
+    "total": 1,
+    "ok": 1
+   },
+   "术语层": {
+    "total": 2,
+    "ok": 2
+   },
+   "可废止图式": {
+    "total": 1,
+    "ok": 1
+   },
+   "编码层": {
+    "total": 7,
+    "ok": 7
+   },
+   "未证": {
+    "total": 1,
+    "ok": 1
+   },
+   "否证": {
+    "total": 1,
+    "ok": 1
+   },
+   "循环论证": {
+    "total": 1,
+    "ok": 1
+   },
+   "原子合并": {
+    "total": 1,
+    "ok": 1
+   },
+   "稻草人对手": {
+    "total": 2,
+    "ok": 2
+   },
+   "反驳未核验": {
+    "total": 2,
+    "ok": 2
+   },
+   "真实编码变异": {
+    "total": 5,
+    "ok": 5
+   },
+   "引文校验": {
+    "total": 2,
+    "ok": 2
+   },
+   "正对照": {
+    "total": 8,
+    "ok": 8
+   }
+  }
+ }
+}

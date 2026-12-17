@@ -1,0 +1,642 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": false,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [],
+  "verified": null,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "污染环境罪的不法本质在于对生态环境法益的侵害",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "standing",
+   "sort": "F",
+   "source_type": "statute",
+   "ref": "《刑法》第338条",
+   "boundary": "formal",
+   "quote": "刑法第338条规定了污染环境罪的成立需满足“严重污染环境”的入罪标准",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "在立法并无漏洞的场景中,不能违背“指导法律适用”的自身定位,更不能脱离出既有刑法规定,创设出新的入罪标准",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "应将污染环境罪认定为抽象危险犯",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "对于中国污染物鉴定制度和技术所存在的鉴定主体混乱、种类属性歧义大、鉴定程序不规范等问题",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "差异化的鉴定水平将会直接影响司法判决结果,继而对环境犯罪的司法正义与公正产生冲击。",
+   "load_bearing": true
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "E",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "环境犯罪具有隐蔽性、贪利性、累积性等诸多特质",
+   "load_bearing": true
+  },
+  {
+   "id": "P8",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "刑法的目的在于预防而非惩罚",
+   "load_bearing": true
+  },
+  {
+   "id": "P9",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "对生态环境的损害认定显然不必等到产生确切的危害后果才能认为满足刑法的入罪标准",
+   "load_bearing": false
+  }
+ ],
+ "necessary_gaps": [
+  "G1",
+  "G2",
+  "G3",
+  "G4"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G1",
+   "G2",
+   "G3",
+   "G4"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P1",
+  "P3",
+  "P4",
+  "P6",
+  "P8"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "R2"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "R2"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "O1",
+    "R1"
+   ],
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R2"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R2"
+  ],
+  "unverified_defeats": [
+   "R1"
+  ],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "O1": true,
+   "O2": false
+  }
+ },
+ "matrix": null,
+ "top_gaps": [
+  "G1",
+  "G3",
+  "G4"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O1",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P9）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   }
+  ],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G2",
+     "P1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A5",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G2",
+     [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G3",
+     "S1"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A12",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G3",
+     [
+      "S1"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G4",
+     "P5",
+     "P6"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A8",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G4",
+     [
+      "P5",
+      "P6"
+     ]
+    ]
+   },
+   {
+    "id": "S4",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P8",
+     "P7"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A11",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P8",
+      "P7"
+     ]
+    ]
+   },
+   {
+    "id": "S5",
+    "rule": "and_i",
+    "ok": true,
+    "roles": [
+     "S2",
+     "S3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A12 & A8",
+    "sort": "V",
+    "rule_name": "联言合成",
+    "role_map": [
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "id": "S6",
+    "rule": "and_i",
+    "ok": true,
+    "roles": [
+     "S4",
+     "S5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A11 & A12 & A8",
+    "sort": "V",
+    "rule_name": "联言合成",
+    "role_map": [
+     "S4",
+     "S5"
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8"
+   ],
+   "gaps": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "污染环境罪的不法本质在于对生态环境法益的侵害"
+   },
+   {
+    "id": "P2",
+    "bin": "standing",
+    "sort": "F",
+    "source_type": "statute",
+    "ref": "《刑法》第338条",
+    "boundary": "formal",
+    "quote": "刑法第338条规定了污染环境罪的成立需满足“严重污染环境”的入罪标准"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "在立法并无漏洞的场景中,不能违背“指导法律适用”的自身定位,更不能脱离出既有刑法规定,创设出新的入罪标准"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "应将污染环境罪认定为抽象危险犯"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "对于中国污染物鉴定制度和技术所存在的鉴定主体混乱、种类属性歧义大、鉴定程序不规范等问题"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "差异化的鉴定水平将会直接影响司法判决结果,继而对环境犯罪的司法正义与公正产生冲击。"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "E",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "环境犯罪具有隐蔽性、贪利性、累积性等诸多特质"
+   },
+   {
+    "id": "P8",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "刑法的目的在于预防而非惩罚"
+   },
+   {
+    "id": "P9",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "对生态环境的损害认定显然不必等到产生确切的危害后果才能认为满足刑法的入罪标准"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D1",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P9"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R2",
+    "type": "rebut",
+    "support": "asserted",
+    "conclusion": "~C2",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "实害犯说",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "最强版本：污染环境罪以生态法益的实际损害为处罚根据；只有发生可测量、可归因的实害后果，才能证明“严重污染环境”，抽象危险标准会使刑罚过度前置、违背罪刑法定。",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "具体危险犯说",
+    "premises": [
+     "D2"
+    ],
+    "conclusion": "C2",
+    "steel_man": "最强版本：污染环境罪要求行为在具体情形下对生态法益造成紧迫（高度）危险；只有具体危险才能把可罚的污染与日常排放区分开，避免抽象危险标准的过度扩张。",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 13,
+   "distinct": 13,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "and",
+    [
+     "atom",
+     "A11"
+    ],
+    [
+     "and",
+     [
+      "atom",
+      "A12"
+     ],
+     [
+      "atom",
+      "A8"
+     ]
+    ]
+   ],
+   "sort": "V"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P8",
+   "P9",
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5",
+   "S6"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 4 处论文未写出的桥接（其中 4 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 5 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 4 处缺口，其中 4 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（3 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "就已编码的 2 个对手而言：1 个被击败（其中 0 个的击败经内核核验、1 个未经核验），1 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "独立审计覆盖 25/25 项，0 项判为不忠实。",
+    "evidence": "audits/王乐污染环境罪刑事治理的实践样态、适用困境与应对方案——基于对中国华东地区2013—2024年的刑事判决分析2026.json"
+   },
+   {
+    "claim": "引文核验：21/21 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 4 处缺口（4 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 4 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 3 处。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 1 个（已编码对手共 2 个）。"
+   },
+   {
+    "claim": "所有被击败的对手都经过了内核核验。",
+    "reason": "1 个击败只核了结论句，未经内核核验。"
+   }
+  ]
+ }
+}

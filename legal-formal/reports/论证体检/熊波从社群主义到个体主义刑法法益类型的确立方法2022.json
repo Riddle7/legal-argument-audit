@@ -1,0 +1,626 @@
+{
+ "status": "PROVED",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "P7",
+     "P5"
+    ],
+    "conclusion": "A7"
+   },
+   {
+    "id": "S1001",
+    "rule": "mp",
+    "from": [
+     "P8",
+     "P4",
+     "S1000"
+    ],
+    "conclusion": "A8"
+   }
+  ],
+  "verified": true,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": true,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "正是在上述背景下，社群主义的整体性思想逐渐侵入刑法体系，促使集体法益的产生，最终集体法益成为刑法法益观的一种典型类型。",
+   "load_bearing": false
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "但是在集体法益独立论的学说指引下，我国学界和实务界始终无法较好地化解，与人身财产权利无关的社会秩序法益或者纯粹行政主体法益侵入刑法法益的入罪扩张化风险，这严重混淆了刑法和行政法之间的保护界限。",
+   "load_bearing": false
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "F",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "个人主义法益观始终无法解答个人自我中心化法益保护、有限度和并存性自由的抽象自我概念，所导致的个人自由和他人自由平衡以及个人自由与国家和社会运行机制的关系等问题。",
+   "load_bearing": false
+  },
+  {
+   "id": "P4",
+   "bin": "definitional",
+   "sort": "D",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "总体而言，个体主义是指阐述个人自由与社会、国家等社群体的内外在关系，以及个人自由利益和他人或多数个人自由利益的协调平衡关系的一种学说或理论。",
+   "load_bearing": false
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "按照个体主义刑法法益观的理解，刑法规范中的“社会主义市场经济秩序”“社会管理秩序”以及“公共安全秩序”等均属于个体法益所依附的一种关系、结构、外在条件或空间。",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "但其实，我们并不能将自由主义或者个人主义原则的弊端直接移植到个体主义。",
+   "load_bearing": false
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "因此，刑法规范并不指代法益类型，否则刑法规范判断所带来的复杂问题将应接不暇。",
+   "load_bearing": true
+  },
+  {
+   "id": "P8",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "因此，单个或多数特定个体法益，以及不特定多数个体法益的区分标准不在于法益性质的本质差异，而在于法益数量和特定性区别。",
+   "load_bearing": true
+  }
+ ],
+ "necessary_gaps": [],
+ "minimal_gap_sets": [],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P5",
+  "P7",
+  "P8"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "R1",
+   "R2"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "R1",
+    "R2"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R1",
+   "R2"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R1",
+   "R2"
+  ],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "O1": false,
+   "O2": false
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "个体自由的实质保障：不得以整体秩序或推定的集体利益戕害个体法益",
+    "quote": "在行为人没有对他人利益造成任何实质性严重损害及其重大风险时，我们没有任何理由仅凭整体性的市场经济管理秩序被推定包含有多数的个人利益集合，就借用刑罚戕害实质性个体法益。"
+   },
+   {
+    "id": "K2",
+    "label": "刑行界限：不将纯粹的行政管制秩序纳入刑法规制",
+    "quote": "第三，社群主义刑法法益观具有抽象性和流变性，容易将纯粹的经济行政管制秩序纳入刑事司法之中。"
+   },
+   {
+    "id": "K3",
+    "label": "能说明个人自由与他人自由、个人自由与国家和社会运行机制的关系",
+    "quote": "个人主义法益观始终无法解答个人自我中心化法益保护、有限度和并存性自由的抽象自我概念，所导致的个人自由和他人自由平衡以及个人自由与国家和社会运行机制的关系等问题。"
+   },
+   {
+    "id": "K4",
+    "label": "能融合预防导向刑事政策、论证利益分配特定性、确立法益类型化区分功能",
+    "quote": "在个人主义刑法法益遭受质疑下，我们需要思考个体主义刑法法益观指引的路径构建，如何融合预防导向的刑事政策、论证个体法益的分配特定性、确立法益类型化区分功能。"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "社群主义刑法法益观（一元主义／实质二元主义／形式二元主义集体法益论）",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "按照社群主义刑法法益观的观点，刑事司法者需要优先选择市场经济管理秩序，要求公民个人或个体优先服从公共利益的实现。",
+      "reason": "公共利益优先于个体，压制个体法益"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "因此，社群主义刑法法益观有混淆行政法和刑法的保护界限之嫌疑。",
+      "reason": "抽象流变的行政管制秩序被纳入刑法"
+     }
+    },
+    "thesis": "社群主义刑法法益观将社群体视为一种独特利益类型予以保护。"
+   },
+   {
+    "id": "C2",
+    "label": "个人主义刑法法益观（纯粹一元主义／形式二元主义个人法益论）",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "虽然个人主义法益观能够契合现代人权自由保障的总体发展趋势，但是刑法的任务是双重的，惩罚犯罪和保护人民应当是同步进行的。",
+      "reason": "契合人权自由保障（但刑法任务双重）"
+     },
+     "K3": {
+      "meets": false,
+      "support": "argued",
+      "quote": "首先，个人主义刑法法益观存在个人主义指导方法自我中心化的问题。",
+      "reason": "自我中心化，无法说明与他人及国家社会的关系"
+     },
+     "K4": {
+      "meets": false,
+      "support": "argued",
+      "quote": "其次，个人主义刑法法益观无法契合预防导向刑事政策和体系自洽。",
+      "reason": "难评价危险犯、利益不可分配、无类型化功能"
+     }
+    },
+    "thesis": "个人主义刑法法益观直接以个人法益观的概念运行在刑法体系当中。"
+   },
+   {
+    "id": "C3",
+    "label": "个体主义刑法法益观（作者）",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "其保护的是单个和多数集合的个体自由利益，其属于实质性个体法益。",
+      "reason": "以个体自由利益为实质内容"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "其无法和个体法益的严重侵害建立直接联系，其更不属于个体法益的内容，因而该种秩序利益就理应由行政法予以保护。",
+      "reason": "无个体法益关联的秩序利益归行政法"
+     },
+     "K3": {
+      "meets": true,
+      "support": "argued",
+      "quote": "不同于个人主义，个体主义不仅关注个人利益在社会发展中的重要性，其还特别关注个人和社会以及个人利益和多数个人利益的关系。",
+      "reason": "明确肯定个体与社群体、他人的互动"
+     },
+     "K4": {
+      "meets": true,
+      "support": "argued",
+      "quote": "因为个体主义刑法法益观尤为注重个人自由和他人自由平衡以及个人自由与国家和社会运行机制的关系等问题，因此，个人主义刑法法益观面临的疑难，其实在个体主义刑法法益观中都可以迎刃而解。",
+      "reason": "四（三）逐项化解预防政策／分配／类型化"
+     }
+    },
+    "thesis": "这也就意味着个体主义刑法法益观是以刑法保护个体在社群体中的内外在自由利益，以及个人自由和他人或多数个人自由的协调平衡利益为主要内容的一种法益理念。"
+   }
+  ],
+  "winner": "C3",
+  "winner_unknown": false,
+  "unsupported": [],
+  "missing": [
+   "C1×K3",
+   "C1×K4",
+   "C2×K2"
+  ],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C3"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C3",
+   "rule": "能同时满足个体自由实质保障、刑行界限、个体与社群体关系说明、预防政策与类型化功能四项要求的方法，即为刑法法益类型确立的适格方法",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "GAP_UNUSED",
+    "where": "G1",
+    "msg": "缺口声明了但没有被证明或反驳引用（非承重缺口）"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R1",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "STEEL_MAN_MISSING",
+    "where": "R2",
+    "msg": "对手缺 steel_man（最强版本的表述）——不按最强版本处理就是稻草人"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O1",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   },
+   {
+    "code": "OBJ_UNVERIFIED",
+    "where": "O2",
+    "msg": "反驳标为「有展开」但未提供 premises（+ rule），内核无法核验其自身论证"
+   }
+  ],
+  "status": "PROVED",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P7",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A7",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P7",
+     [
+      "P5"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P8",
+     "P4",
+     "S1"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A8",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P8",
+     [
+      "P4",
+      "S1"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2"
+   ],
+   "premises": [
+    "P4",
+    "P5",
+    "P7",
+    "P8"
+   ],
+   "gaps": []
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "正是在上述背景下，社群主义的整体性思想逐渐侵入刑法体系，促使集体法益的产生，最终集体法益成为刑法法益观的一种典型类型。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "但是在集体法益独立论的学说指引下，我国学界和实务界始终无法较好地化解，与人身财产权利无关的社会秩序法益或者纯粹行政主体法益侵入刑法法益的入罪扩张化风险，这严重混淆了刑法和行政法之间的保护界限。"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "F",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "个人主义法益观始终无法解答个人自我中心化法益保护、有限度和并存性自由的抽象自我概念，所导致的个人自由和他人自由平衡以及个人自由与国家和社会运行机制的关系等问题。"
+   },
+   {
+    "id": "P4",
+    "bin": "definitional",
+    "sort": "D",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "总体而言，个体主义是指阐述个人自由与社会、国家等社群体的内外在关系，以及个人自由利益和他人或多数个人自由利益的协调平衡关系的一种学说或理论。"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "按照个体主义刑法法益观的理解，刑法规范中的“社会主义市场经济秩序”“社会管理秩序”以及“公共安全秩序”等均属于个体法益所依附的一种关系、结构、外在条件或空间。"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "但其实，我们并不能将自由主义或者个人主义原则的弊端直接移植到个体主义。"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "因此，刑法规范并不指代法益类型，否则刑法规范判断所带来的复杂问题将应接不暇。"
+   },
+   {
+    "id": "P8",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "因此，单个或多数特定个体法益，以及不特定多数个体法益的区分标准不在于法益性质的本质差异，而在于法益数量和特定性区别。"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D1",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R2",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D2",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "社群主义刑法法益观（集体法益独立论）",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "个人主义刑法法益观（纯粹一元论）",
+    "premises": [
+     "D2"
+    ],
+    "conclusion": "C2",
+    "steel_man": "",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 9,
+   "distinct": 9,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A8"
+   ],
+   "sort": "N"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P8",
+   "G1",
+   "S1",
+   "S2"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论由论文陈述或援引的 3 条承重前提与明示规则推出，无缺口。",
+    "evidence": "status=PROVED；closure.premises"
+   },
+   {
+    "claim": "结论压在 3 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "就已编码的 2 个对手而言：没有对手被击败，2 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "引文核验：27/27 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 2 个（已编码对手共 2 个）。"
+   },
+   {
+    "claim": "本论证已通过独立审计。",
+    "reason": "没有审计记录——未经独立审计。"
+   },
+   {
+    "claim": "本报告可作定论。",
+    "reason": "编码置信度为低，只能当假设。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

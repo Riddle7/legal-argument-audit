@@ -1,0 +1,298 @@
+{
+  "citekey": "张峰铭刑法是后置法吗2023",
+  "title": "刑法是后置法吗?——法域冲突问题之体系反思",
+  "source_file": "Obsidian-Vault/03-Sources/张峰铭刑法是后置法吗2023.fulltext.md",
+  "declared_stance": {
+    "label": "平行关系论",
+    "quote": "与刑法后置论相对,本文的观点可以被称为平行关系论。",
+    "section": "六、结论"
+  },
+  "atoms": [
+    {
+      "id": "A1",
+      "label": "刑法后置论成立（刑法在内容上单向从属于民法和行政法）"
+    },
+    {
+      "id": "A2",
+      "label": "基于犯罪概念的说明性辩护失败"
+    },
+    {
+      "id": "A3",
+      "label": "基于刑罚概念的说明性辩护失败"
+    },
+    {
+      "id": "A4",
+      "label": "道德性辩护失败"
+    },
+    {
+      "id": "A5",
+      "label": "犯罪是公民不法，与前置违法是质的区别而非量的区别"
+    },
+    {
+      "id": "A6",
+      "label": "刑罚的内在目的是报应性公共谴责"
+    },
+    {
+      "id": "A7",
+      "label": "对公民不法的报应性谴责属国家强制力正当行使"
+    },
+    {
+      "id": "A8",
+      "label": "平行关系论成立（民行刑平行，各有固有调整领域）"
+    },
+    {
+      "id": "D1",
+      "label": "后置论前提：犯罪只是严重的前置违法行为，与前置违法仅有量的差异"
+    },
+    {
+      "id": "C1",
+      "label": "刑法后置论：刑法在内容上单向从属于民法和行政法"
+    }
+  ],
+  "premises": [
+    {
+      "id": "P1",
+      "formula": "A1",
+      "quote": "相对于民法和行政法,刑法具有规范上的、目的上的和手段上的从属性",
+      "section": "一、刑法后置论的基本立场（二）刑法后置论的核心观点",
+      "kind": "立场",
+      "boundary": "boundary",
+      "boundary_reason": "理论/价值立场，逻辑与数据不能单独裁定",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P2",
+      "formula": "(A2 & A3 & A4) -> A8",
+      "quote": "对刑法后置论的辩护也可以分为说明性辩护和道德性辩护",
+      "section": "一（三）刑法后置论的辩护理由",
+      "kind": "定义",
+      "boundary": "mixed",
+      "boundary_reason": "辩护二分法的穷尽性本身需论证",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P3",
+      "formula": "A5",
+      "quote": "刑事犯罪是公民对其所属的政治共同体的基本公民义务的违反,属于公民不法",
+      "section": "二（二）程度差异命题之反思",
+      "kind": "定义",
+      "boundary": "boundary",
+      "boundary_reason": "概念界定取决于理论立场",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P4",
+      "formula": "A6",
+      "quote": "刑罚的内在目的是对某些公共恶行施加严酷谴责",
+      "section": "三（一）刑罚的内在目的: 谴责而非预防",
+      "kind": "立场",
+      "boundary": "boundary",
+      "boundary_reason": "理论/价值立场，逻辑与数据不能单独裁定",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P5",
+      "formula": "A7",
+      "quote": "动用强制力对公民不法施加公共谴责是国家强制力行使的正当理由",
+      "section": "四、理想国家是否需要刑法?",
+      "kind": "立场",
+      "boundary": "boundary",
+      "boundary_reason": "理论/价值立场，逻辑与数据不能单独裁定",
+      "boundary_authority": "学说"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "from": [
+        "P3"
+      ],
+      "conclusion": "A2",
+      "warrant": "学理",
+      "quote": "民事侵权、行政违法与刑事犯罪之间不是量的区别,而是质的区别",
+      "section": "二（二）程度差异命题之反思",
+      "warrant_formula": "A5 -> A2",
+      "warrant_quote": "既然不同违法类型之间是质的区别而非量的区别",
+      "warrant_declared": true,
+      "camp": "公民不法论（表达主义）",
+      "boundary": "boundary",
+      "boundary_reason": "规则本身是理论/价值判断",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "S2",
+      "from": [
+        "P4"
+      ],
+      "conclusion": "A3",
+      "warrant": "目的",
+      "quote": "刑罚与其他调整手段之间的区别也不仅仅是强制力严酷程度上的区别,刑罚具有独特的公共谴责功能",
+      "section": "三（一）刑罚的内在目的: 谴责而非预防",
+      "warrant_formula": "A6 -> A3",
+      "warrant_quote": "只有当两种手段均服务于同一目的时,手段的严酷程度才可能成为排序的主要依据",
+      "warrant_declared": true,
+      "camp": "表达主义报应论",
+      "boundary": "boundary",
+      "boundary_reason": "规则本身是理论/价值判断",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "S3",
+      "from": [
+        "P5"
+      ],
+      "conclusion": "A4",
+      "warrant": "学理",
+      "quote": "刑罚谴责本身体现了国家对公民的平等尊重",
+      "section": "四、理想国家是否需要刑法?",
+      "warrant_formula": "A7 -> A4",
+      "warrant_quote": "当公民违反基本公民义务、实施公民不法之时,国家就有资格对其施以公共谴责",
+      "warrant_declared": true,
+      "camp": "公民不法论（平等尊重的政治自由主义）",
+      "boundary": "boundary",
+      "boundary_reason": "规则本身是理论/价值判断",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "S4",
+      "from": [
+        "P2",
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "conclusion": "A8",
+      "warrant": "体系",
+      "quote": "刑法与民法和行政法虽然在内容上有所交叉,但在功能上是平行关系,没有逻辑先后之分",
+      "section": "五、平行关系论的司法实践意义",
+      "warrant_formula": "(A2 & A3 & A4) -> A8",
+      "warrant_quote": "对刑法后置论的辩护也可以分为说明性辩护和道德性辩护",
+      "warrant_declared": false,
+      "camp": "平行关系论",
+      "boundary": "mixed",
+      "boundary_reason": "规则混合了可核前提与裁量判断",
+      "boundary_authority": "学说/法院"
+    }
+  ],
+  "conclusion": {
+    "formula": "A8",
+    "quote": "无论是从实然的角度看,还是从应然的角度看,刑法都不是民法和行政法的后置法",
+    "section": "六、结论"
+  },
+  "confidence": "medium",
+  "notes": "中心论证是否定式的排除法：刑法后置论只有说明性与道德性两条辩护路径（说明性内又分犯罪概念、刑罚概念两支），逐一驳倒后转以公民不法与报应性公共谴责正面支持平行关系论。各支论证是'最佳说明'式的学理评估而非严格演绎，故按最强可重建版本编码，confidence 记 medium。矩阵把后置论的三种辩护（犯罪概念说明、刑罚概念说明、道德性）作为同一候选 C1 的三条失败路径，分别对应 K1–K3；平行关系论 C2 在三项上均成立。论文未把「穷尽辩护并逐一驳倒」写成一般选择规则，declared=false。",
+  "criteria": [
+    {
+      "id": "K1",
+      "label": "犯罪概念说明力：须说明犯罪与前置违法的质的区别",
+      "quote": "民事侵权、行政违法与刑事犯罪之间不是量的区别,而是质的区别"
+    },
+    {
+      "id": "K2",
+      "label": "刑罚概念说明力：须说明刑罚的独特内在目的",
+      "quote": "刑罚与其他调整手段之间的区别也不仅仅是强制力严酷程度上的区别,刑罚具有独特的公共谴责功能"
+    },
+    {
+      "id": "K3",
+      "label": "道德正当性：须符合国家强制力正当行使的范围",
+      "quote": "将谴责公民不法作为刑法的内在目的并不与平等、自由等现代政治价值相矛盾"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C1",
+      "label": "刑法后置论",
+      "thesis_quote": "相对于民法和行政法,刑法具有规范上的、目的上的和手段上的从属性",
+      "cells": {
+        "K1": {
+          "meets": false,
+          "support": "argued",
+          "quote": "仅凭量的区别,我们仍然无法充分解释实在法中犯罪区别于其他违法行为的主要特征",
+          "reason": "犯罪不是严重的前置违法，而是公民不法"
+        },
+        "K2": {
+          "meets": false,
+          "support": "argued",
+          "quote": "严酷性并不是刑罚区别于其他法律调整手段的唯一重要特征",
+          "reason": "刑罚有报应性公共谴责的独特目的"
+        },
+        "K3": {
+          "meets": false,
+          "support": "argued",
+          "quote": "将谴责公民不法作为刑法的内在目的并不与平等、自由等现代政治价值相矛盾,并没有超越国家强制力的正当行使范围",
+          "reason": "报应性谴责是国家平等尊重的正当行使"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "平行关系论（作者）",
+      "thesis_quote": "刑法与民法和行政法虽然在内容上有所交叉,但在功能上是平行关系,没有逻辑先后之分",
+      "cells": {
+        "K1": {
+          "meets": true,
+          "support": "argued",
+          "quote": "刑事犯罪是公民对其所属的政治共同体的基本公民义务的违反,属于公民不法",
+          "reason": "以公民不法说明犯罪的质"
+        },
+        "K2": {
+          "meets": true,
+          "support": "argued",
+          "quote": "刑罚的内在目的是对某些公共恶行施加严酷谴责",
+          "reason": "以报应性公共谴责说明刑罚"
+        },
+        "K3": {
+          "meets": true,
+          "support": "argued",
+          "quote": "动用强制力对公民不法施加公共谴责是国家强制力行使的正当理由",
+          "reason": "报应性谴责属国家强制力正当行使"
+        }
+      }
+    }
+  ],
+  "selection": {
+    "winner": "C2",
+    "rule": "刑法后置论在犯罪概念、刑罚概念与道德正当性三条辩护路径上均失败，而平行关系论在三者上均能成立，故采平行关系论",
+    "quote": "",
+    "declared": false
+  },
+  "debate": {
+    "author": {
+      "id": "A",
+      "label": "作者方案（平行关系论）",
+      "conclusion": "A8",
+      "premises": [],
+      "attacks": []
+    },
+    "rivals": [
+      {
+        "id": "R1",
+        "label": "刑法后置论",
+        "conclusion": "C1",
+        "premises": [
+          "D1"
+        ],
+        "attacks": [
+          "A"
+        ],
+        "quote": "相对于民法和行政法,刑法具有规范上的、目的上的和手段上的从属性"
+      }
+    ],
+    "objections": [
+      {
+        "id": "O1",
+        "label": "犯罪是公民不法，与前置违法有质的区别",
+        "conclusion": "~D1",
+        "premises": [],
+        "attacks": [],
+        "quote": "民事侵权、行政违法与刑事犯罪之间不是量的区别,而是质的区别",
+        "support": "argued"
+      }
+    ]
+  },
+  "not_encoded": [
+    "§二（一）犯罪概念说明性辩护的正面展开（编码只收了对其的反驳）",
+    "§三（二）刑罚概念说明性辩护的正面展开",
+    "民行刑交叉的具体类型与案例（法域冲突的教义学展开）"
+  ]
+}

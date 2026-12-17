@@ -1,0 +1,95 @@
+=== legal-formal/eval/model-swap/glm-5.3-flash/彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026.json ===
+文件                                      状态                        引文  问题
+彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定  INVALID                38/40  引文未命中 2/40：O1,O2；STRUCT@declared_stance；发现 RULE_MISMATCH@S1
+
+1 篇：可评估 0，有错误 1，无法评估 0
+audit_validate_exit=1
+[编码/引文有错，不出报告] 彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026
+  - 引文未命中 2/40：O1,O2
+  - STRUCT@declared_stance：缺 declared_stance
+argument_audit_exit=1
+report_files=
+=== legal-formal/eval/model-swap/glm-5.3-flash/胡雅岚论数据犯罪的刑法分级规制2026.json ===
+文件                                      状态                        引文  问题
+胡雅岚论数据犯罪的刑法分级规制2026.json                INVALID                37/37  STRUCT@declared_stance
+
+1 篇：可评估 0，有错误 1，无法评估 0
+audit_validate_exit=1
+[编码/引文有错，不出报告] 胡雅岚论数据犯罪的刑法分级规制2026
+  - STRUCT@declared_stance：缺 declared_stance
+argument_audit_exit=1
+report_files=
+=== legal-formal/eval/model-swap/glm-5.3-flash/蓝学友论法定犯的保护法益2024.json ===
+文件                                      状态                        引文  问题
+蓝学友论法定犯的保护法益2024.json                   INVALID                33/33  BOUNDARY_MISSING@P12；BOUNDARY_MISSING@P14
+
+1 篇：可评估 0，有错误 1，无法评估 0
+audit_validate_exit=1
+[编码/引文有错，不出报告] 蓝学友论法定犯的保护法益2024
+  - BOUNDARY_MISSING@P12：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P14：boundary 须为 formal / boundary / mixed
+argument_audit_exit=1
+report_files=
+=== legal-formal/eval/model-swap/mimo-v2.6-flash/彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026.json ===
+文件                                      状态                        引文  问题
+彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定  INVALID                53/53  ATOM_ID@K1；ATOM_ID@K2；SORT_MISMATCH@P6；UNKNOWN_RULE@S1
+
+1 篇：可评估 0，有错误 1，无法评估 0
+audit_validate_exit=1
+[编码/引文有错，不出报告] 彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026
+  - ATOM_ID@K1：原子 ID 只能是 A编号（作者方）/ D编号（对手前提）/ C编号（对手主张）
+  - ATOM_ID@K2：原子 ID 只能是 A编号（作者方）/ D编号（对手前提）/ C编号（对手主张）
+  - SORT_MISMATCH@P6：前提排序标为 规范，但公式里的原子排序是 价值
+  - UNKNOWN_RULE@S1：规则 'G1' 不在规则库中
+  - UNKNOWN_RULE@S2：规则 'P14' 不在规则库中
+  - UNKNOWN_RULE@S3：规则 'G3' 不在规则库中
+  - BAD_REF@S4：from 引用了不存在的或更晚的节点 'S2'（只能引用前提 P、缺口 G 或更早的步骤 S）
+  - BAD_REF@S5：from 引用了不存在的或更晚的节点 'S1'（只能引用前提 P、缺口 G 或更早的步骤 S）
+  - OBJECTION_INVALID@O1：反驳自带的论证过不了内核：规则「mt」不接受由「P1（两类贪污贿赂犯罪的定罪量刑标准应有所不同）」推出「不（平等保护论需要定罪量刑尺度统一）」——要么改正规则/前提，要么去掉 rule 并给出与结论同公式的明述前提，要么把 support 降为 asserted
+  - OBJECTION_INVALID@O2：反驳自带的论证过不了内核：规则「mt」不接受由「P1（两类贪污贿赂犯罪的定罪量刑标准应有所不同）」推出「不（体系协调论需要定罪量刑标准等同）」——要么改正规则/前提，要么去掉 rule 并给出与结论同公式的明述前提，要么把 support 降为 asserted
+  - OBJECTION_INVALID@O3：反驳自带的论证过不了内核：规则「mt」不接受由「P1（两类贪污贿赂犯罪的定罪量刑标准应有所不同）」推出「不（腐败一体惩治论要求消除公私领域腐败成本差异）」——要么改正规则/前提，要么去掉 rule 并给出与结论同公式的明述前提，要么把 support 降为 asserted
+argument_audit_exit=1
+report_files=
+=== legal-formal/eval/model-swap/mimo-v2.6-flash/胡雅岚论数据犯罪的刑法分级规制2026.json ===
+文件                                      状态                        引文  问题
+胡雅岚论数据犯罪的刑法分级规制2026.json                INVALID                23/27  引文未命中 4/27：secondary:2,P5,S6,R1；BOUNDARY_MISSING@P1；BOUNDARY_MISSING@P2；BOUNDARY_MISSING@P3
+
+1 篇：可评估 0，有错误 1，无法评估 0
+audit_validate_exit=1
+[编码/引文有错，不出报告] 胡雅岚论数据犯罪的刑法分级规制2026
+  - 引文未命中 4/27：secondary:2,P5,S6,R1
+  - BOUNDARY_MISSING@P1：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P2：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P3：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P4：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P5：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P6：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P7：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P8：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P9：boundary 须为 formal / boundary / mixed
+  - BAD_REF@S4：from 引用了不存在的或更晚的节点 'A12'（只能引用前提 P、缺口 G 或更早的步骤 S）
+  - BAD_REF@S7：from 引用了不存在的或更晚的节点 'A1'（只能引用前提 P、缺口 G 或更早的步骤 S）
+  - ATOM_UNDECLARED@R1：公式用到未声明的原子 C1
+  - ATOM_UNDECLARED@R1：对手前提 'D1' 须是已声明的 D编号原子
+  - BAD_REF@O1：反驳的 premises 引用了不存在的节点 ['D1']——只能引用前提 P 或更早的步骤 S
+argument_audit_exit=1
+report_files=
+=== legal-formal/eval/model-swap/mimo-v2.6-flash/蓝学友论法定犯的保护法益2024.json ===
+文件                                      状态                        引文  问题
+蓝学友论法定犯的保护法益2024.json                   INVALID                38/39  引文未命中 1/39：S2；TERM_STRUCTURE@A9；BOUNDARY_MISSING@P1；BOUNDARY_MISSING@P5
+
+1 篇：可评估 0，有错误 1，无法评估 0
+audit_validate_exit=1
+[编码/引文有错，不出报告] 蓝学友论法定犯的保护法益2024
+  - 引文未命中 1/39：S2
+  - TERM_STRUCTURE@A9：带 identity 的原子排序必须是 D
+  - BOUNDARY_MISSING@P1：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P5：boundary 须为 formal / boundary / mixed
+  - BOUNDARY_MISSING@P6：boundary 须为 formal / boundary / mixed
+  - BAD_REF@S9：from 引用了不存在的或更晚的节点 'A10'（只能引用前提 P、缺口 G 或更早的步骤 S）
+  - BAD_REF@O1：反驳的 premises 引用了不存在的节点 ['A10', 'A11']——只能引用前提 P 或更早的步骤 S
+  - BAD_REF@O2：反驳的 premises 引用了不存在的节点 ['A12']——只能引用前提 P 或更早的步骤 S
+  - BAD_REF@O3：反驳的 premises 引用了不存在的节点 ['A13']——只能引用前提 P 或更早的步骤 S
+  - OBJECTION_INVALID@O4：反驳自带的论证过不了内核：规则「mt」不接受由「P1（发动刑罚须解释处罚正当性）」推出「不（法益阙如说）」——要么改正规则/前提，要么去掉 rule 并给出与结论同公式的明述前提，要么把 support 降为 asserted
+argument_audit_exit=1
+report_files=

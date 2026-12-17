@@ -1,0 +1,683 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": false,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [],
+  "verified": null,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "犯罪并非严重的前置违法行为,而是具有公民不法的独特道德意义",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "如果刑罚的严酷性是唯一的区分性特征,这就意味着所有调整手段都共享了相同的目的",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "综上可知,民事救济、行政处罚与刑罚分别有着不同的内在目的",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "仍然存在一个独立于前置法秩序的、在道德上应得严厉谴责的并由国家予以规制的公民不法领域",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "动用强制力对公民不法施加公共谴责是国家强制力行使的正当理由",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "只有在目的相同的前提下,谈论手段之间的可替代性才有意义",
+   "load_bearing": false
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "刑罚谴责与其他类型的谴责并不是可替代的手段关系",
+   "load_bearing": false
+  }
+ ],
+ "necessary_gaps": [
+  "G1",
+  "G2"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G1",
+   "G2"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "O3",
+   "O4",
+   "O5",
+   "T"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "T"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "O1",
+    "R1"
+   ],
+   [
+    "O2",
+    "R1"
+   ],
+   [
+    "O3",
+    "R1"
+   ],
+   [
+    "O4",
+    "R1"
+   ],
+   [
+    "O5",
+    "R1"
+   ],
+   [
+    "R1",
+    "T"
+   ]
+  ],
+  "author_accepted": true,
+  "undefeated_rivals": [],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "O1": true,
+   "O2": true,
+   "O3": true,
+   "O4": true,
+   "O5": true
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "说明力：能融贯地解释我国实在法秩序的核心特征（对民行刑关系的最佳说明）",
+    "quote": "说明性辩护试图论证刑法后置论能够融贯地解释我国法秩序的某些核心特征,因此是对我国民行刑关系的最佳说明"
+   },
+   {
+    "id": "K2",
+    "label": "道德正当性：符合现代政治道德的要求（以平等、自由为价值基石的现代国家观）",
+    "quote": "道德性辩护试图基于某些现代政治道德的要求,论证刑法后置论是值得追求的法秩序理想状态"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "刑法后置论",
+    "thesis": "民行刑之间是前置—后置关系，刑法在内容上单向从属于民法和行政法",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "在我国实在法框架内,犯罪与其他违法行为并不仅仅是量上的区别,犯罪具有公民不法的独特道德意义。同样,刑罚与其他调整手段之间的区别也不仅仅是强制力严酷程度上的区别,刑罚具有独特的公共谴责功能",
+      "reason": "两类说明性辩护都不匹配我国的实在法实践"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "将谴责公民不法作为刑法的内在目的并不与平等、自由等现代政治价值相矛盾,并没有超越国家强制力的正当行使范围",
+      "reason": "道德性辩护所依赖的反应得命题不成立"
+     }
+    }
+   },
+   {
+    "id": "C2",
+    "label": "平行关系论（作者）",
+    "thesis": "刑法有自身独立的调整领域，民行刑在功能上是平行关系，没有逻辑先后之分",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "犯罪认定中对主观意图和利益损害程度的考虑都可以被纳入公民不法的框架内并得到解释",
+      "reason": "§二、§三 以犯罪与刑罚的实在法特征正面支撑（公民不法、报应性公共谴责）"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "简言之,理想国家仍然需要刑法,民行刑平行关系论具有道德正当性基础",
+      "reason": "§四 有专门展开（作者自认其中「刑法才是真正的前置法」是有争议、未完整辩护的主张）"
+     }
+    }
+   }
+  ],
+  "winner": "C2",
+  "winner_unknown": false,
+  "unsupported": [],
+  "missing": [],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C2"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C2",
+   "rule": "一种关于民行刑关系的理论，须在实然上是对我国实在法秩序的最佳说明、在应然上符合现代政治道德；两类辩护都失败的理论不成立，其对立理论成立",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [
+  "G1",
+  "G2"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O1",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P1）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O4",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P4）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O5",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P7）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   }
+  ],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mt",
+    "ok": true,
+    "roles": [
+     "P2",
+     "P3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "~D2",
+    "sort": "V",
+    "rule_name": "否定后件",
+    "role_map": [
+     "P2",
+     "P3"
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mt",
+    "ok": true,
+    "roles": [
+     "P6",
+     "P3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": false,
+    "conclusion": "~D4",
+    "sort": "V",
+    "rule_name": "否定后件",
+    "role_map": [
+     "P6",
+     "P3"
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P1",
+     "S1"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A1",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P1",
+      "S1"
+     ]
+    ]
+   },
+   {
+    "id": "S4",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G2",
+     "P4",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A2",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G2",
+     [
+      "P4",
+      "P5"
+     ]
+    ]
+   },
+   {
+    "id": "S5",
+    "rule": "and_i",
+    "ok": true,
+    "roles": [
+     "S3",
+     "S4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A1 & A2",
+    "sort": "V",
+    "rule_name": "联言合成",
+    "role_map": [
+     "S3",
+     "S4"
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "gaps": [
+    "G1",
+    "G2"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "犯罪并非严重的前置违法行为,而是具有公民不法的独特道德意义"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "如果刑罚的严酷性是唯一的区分性特征,这就意味着所有调整手段都共享了相同的目的"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "综上可知,民事救济、行政处罚与刑罚分别有着不同的内在目的"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "仍然存在一个独立于前置法秩序的、在道德上应得严厉谴责的并由国家予以规制的公民不法领域"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "动用强制力对公民不法施加公共谴责是国家强制力行使的正当理由"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "只有在目的相同的前提下,谈论手段之间的可替代性才有意义"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "刑罚谴责与其他类型的谴责并不是可替代的手段关系"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D1",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P1"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D2",
+    "verified": true,
+    "basis": "rule",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P2",
+     "P3"
+    ],
+    "rule": "mt"
+   },
+   {
+    "id": "O3",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D4",
+    "verified": true,
+    "basis": "rule",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P6",
+     "P3"
+    ],
+    "rule": "mt"
+   },
+   {
+    "id": "O4",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D3",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P4"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O5",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D7",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P7"
+    ],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "刑法后置论",
+    "premises": [
+     "D1",
+     "D2",
+     "D3",
+     "D4",
+     "D7",
+     "D8"
+    ],
+    "conclusion": "C1",
+    "steel_man": "最强版本：刑法没有专属自身的行为规范与固有调整对象，犯罪在实在法上就是严重的前置违法行为，刑罚只是最严酷、因而应最后动用的调整手段；民行刑之间是前置—后置关系，这既是对我国实在法秩序的最佳说明，也以「自由的优先性」为价值基础。更强版本还包括：即便引入谴责功能，最后手段原则反而被强化——国家施加谴责的方式很多，刑罚只是其中最严酷的一种，只有需要最高程度谴责的行为才应以刑罚回应（谴责层面仍有可替代性）；且犯罪化还须通过分配正义原则检验（罗尔斯式的反应得命题＋分配正义命题）。",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 9,
+   "distinct": 9,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "and",
+    [
+     "atom",
+     "A1"
+    ],
+    [
+     "atom",
+     "A2"
+    ]
+   ],
+   "sort": "V"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "G1",
+   "G2",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 2 处论文未写出的桥接（其中 2 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 5 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 2 处缺口，其中 2 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（2 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "就已编码的 1 个对手而言：1 个被击败（其中 1 个的击败经内核核验、0 个未经核验）。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "独立审计覆盖 24/24 项，0 项判为不忠实。",
+    "evidence": "audits/张峰铭刑法是后置法吗2023.json"
+   },
+   {
+    "claim": "引文核验：26/26 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 2 处缺口（2 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 2 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 2 处。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

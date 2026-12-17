@@ -1,0 +1,742 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "P2",
+     "G2"
+    ],
+    "conclusion": "A2"
+   },
+   {
+    "id": "S1001",
+    "rule": "def_sub",
+    "from": [
+     "P3",
+     "P4"
+    ],
+    "conclusion": "A6"
+   },
+   {
+    "id": "S1002",
+    "rule": "def_sub",
+    "from": [
+     "P3",
+     "P5"
+    ],
+    "conclusion": "A7"
+   },
+   {
+    "id": "S1003",
+    "rule": "mp",
+    "from": [
+     "G1",
+     "S1000",
+     "S1001",
+     "S1002"
+    ],
+    "conclusion": "A8"
+   }
+  ],
+  "verified": true,
+  "gaps_used": [
+   "G1",
+   "G2"
+  ]
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": false,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": [
+   "刑罚发动须解释处罚正当性=真",
+   "法定犯保护法益须同时满足两项条件（化解两对矛盾）=真",
+   "法定犯保护法益=社会诸领域可持续展开的主体间互动=真",
+   "主体间互动兼具地方性与普世性=真",
+   "主体间互动兼具先在性与后设性=真",
+   "主体间互动说是法定犯的适格保护法益=假",
+   "发动刑罚的正当性基础是保护某种法益=真",
+   "复杂客体观能澄清秩序法益与个人法益的关系并据以指导解释与批判=假",
+   "个人法益还原论有可操作的还原标准=假"
+  ]
+ },
+ "countermodel": [
+  "刑罚发动须解释处罚正当性=真",
+  "法定犯保护法益须同时满足两项条件（化解两对矛盾）=真",
+  "法定犯保护法益=社会诸领域可持续展开的主体间互动=真",
+  "主体间互动兼具地方性与普世性=真",
+  "主体间互动兼具先在性与后设性=真",
+  "主体间互动说是法定犯的适格保护法益=假",
+  "发动刑罚的正当性基础是保护某种法益=真",
+  "复杂客体观能澄清秩序法益与个人法益的关系并据以指导解释与批判=假",
+  "个人法益还原论有可操作的还原标准=假"
+ ],
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "而要发动刑罚，就必须解释处罚正当性。",
+   "load_bearing": false
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "如果说发动刑罚的正当性基础是保护某种法益，那么我们就需要为法定犯找到同时满足以下两项条件的法益内容",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "definitional",
+   "sort": "D",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "法定犯的保护法益有且只有一项，即主体间性秩序法益，具体指社会诸领域可持续展开的主体间互动",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "E",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "由于主体间互动兼具地方性与普世性",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "E",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "主体间互动其实是一个兼具先在性与后设性的过程",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "复杂客体观本身又无法澄清这两种法益之间的关系",
+   "load_bearing": false
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "mixed",
+   "quote": "还原论者始终没有提供具体的还原标准",
+   "load_bearing": false
+  }
+ ],
+ "necessary_gaps": [
+  "G1",
+  "G2"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G1",
+   "G2"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P2"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "O2",
+   "O3",
+   "R3"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "O2",
+    "O3",
+    "R3"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "O1",
+    "R1"
+   ],
+   [
+    "O2",
+    "R2"
+   ],
+   [
+    "R1",
+    "T"
+   ],
+   [
+    "R2",
+    "T"
+   ],
+   [
+    "R3",
+    "T"
+   ]
+  ],
+  "author_accepted": false,
+  "undefeated_rivals": [
+   "R3"
+  ],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [
+   "R3"
+  ],
+  "unverified_defeats": [
+   "R1",
+   "R2"
+  ],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "R2": true,
+   "R3": true,
+   "O1": true,
+   "O2": true,
+   "O3": false
+  }
+ },
+ "matrix": {
+  "criteria": [
+   {
+    "id": "K1",
+    "label": "解释地方性/普世性，且区分标准统一",
+    "quote": "其一，就个罪解释而言，法定犯的保护法益要有助于化解法定犯地方性与刑罚普世性之间的矛盾。在该法益指导下，司法者既要能够解释特定行为在此时此地当罚，又要能够解释同一行为在彼时彼地不当罚，同时还要确保当罚与不当罚的区分标准具有统一性。"
+   },
+   {
+    "id": "K2",
+    "label": "兼顾后设性/谦抑性，既留空间又限扩张",
+    "quote": "其二，就立法批判而言，法定犯的保护法益应当兼顾法定犯后设性与刑罚谦抑性，既要为法定犯立法预留必要的后设空间，同时还要能够限制法定犯立法，避免处罚范围不当扩张。"
+   }
+  ],
+  "candidates": [
+   {
+    "id": "C1",
+    "label": "复杂客体观",
+    "thesis": "法定犯同时保护秩序法益和个人法益",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "复杂客体观虽然发现了法定犯保护“秩序法益+个人法益”的复数客体结构，但是没能澄清这两种法益之间的内在关联，以致于无法有效指导法定犯个罪解释和立法批判",
+      "reason": "无法澄清秩序/个人法益关系"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "此举只是把矛盾转化成了秩序法益与个人法益的关系问题，而复杂客体观本身又无法澄清这两种法益之间的关系，以致于既无法指导法定犯个罪解释，也无力限制法定犯的处罚范围。",
+      "reason": "无力限制处罚范围"
+     }
+    }
+   },
+   {
+    "id": "C2",
+    "label": "个人法益还原论",
+    "thesis": "秩序法益应被还原为或关联到个人法益",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "argued",
+      "quote": "个人法益还原论虽然在价值论层面澄清了秩序法益与个人法益之间的关联，但始终无法将这种价值关联实证化，以致于只能作出偏颇的个罪解释和立法批判",
+      "reason": "价值关联无法实证化"
+     },
+     "K2": {
+      "meets": false,
+      "support": "argued",
+      "quote": "在还原标准阙如的个人法益还原论指导下，无论是对法定犯个罪的解释还是对法定犯立法的批判，都呈现出“价值立场宣誓有余而逻辑论证不足”的偏颇状态。",
+      "reason": "立法批判偏颇"
+     }
+    }
+   },
+   {
+    "id": "C3",
+    "label": "法益阙如说",
+    "thesis": "法定犯没有保护法益",
+    "cells": {
+     "K1": {
+      "meets": false,
+      "support": "asserted",
+      "quote": "法益阙如说只不过是以一种更加激进的方式重新表述法定犯的处罚正当性问题罢了。",
+      "reason": "只是重述问题"
+     },
+     "K2": {
+      "meets": false,
+      "support": "asserted",
+      "quote": "法益阙如说只不过是以一种更加激进的方式重新表述法定犯的处罚正当性问题罢了。",
+      "reason": "未提供立法边界"
+     }
+    }
+   },
+   {
+    "id": "C4",
+    "label": "主体间互动说（作者）",
+    "thesis": "法定犯的保护法益是社会诸领域可持续展开的主体间互动",
+    "cells": {
+     "K1": {
+      "meets": true,
+      "support": "argued",
+      "quote": "由于主体间互动兼具地方性与普世性，所以仅凭“主体间性秩序法益”这一项就可以同时解释法定犯地方性与刑罚普世性",
+      "reason": "§四（三）1 有专门展开（含金融犯罪例）"
+     },
+     "K2": {
+      "meets": true,
+      "support": "argued",
+      "quote": "而如果把法定犯的保护法益界定为社会诸领域的主体间互动，就不难兼顾法定犯后设性与刑罚谦抑性",
+      "reason": "§四（三）2 有专门展开"
+     }
+    }
+   }
+  ],
+  "winner": "C4",
+  "winner_unknown": false,
+  "unsupported": [
+   "C3×K1",
+   "C3×K2"
+  ],
+  "missing": [],
+  "winner_fails": [],
+  "winner_unargued": [],
+  "winner_missing": [],
+  "underdetermined": false,
+  "full": [
+   "C4"
+  ],
+  "rule_missing": true,
+  "selection": {
+   "winner": "C4",
+   "rule": "能同时满足 K1 与 K2 的候选即为法定犯的适格法益",
+   "quote": "",
+   "declared": false
+  },
+  "double_standard": []
+ },
+ "candidate_rival_mismatch": [],
+ "top_gaps": [
+  "G1"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O1",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P6）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   },
+   {
+    "code": "OBJ_CONCLUSION_ONLY",
+    "where": "O2",
+    "msg": "反驳标为「有展开」，但只给出了与结论同公式的明述前提（P7）、没有 rule——内核只核了这句话出自论文，其展开的论证未编码，无法核验"
+   }
+  ],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "P2",
+     "G2"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A2",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "P2",
+     [
+      "G2"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "def_sub",
+    "ok": true,
+    "roles": [
+     "P3",
+     "P4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A6",
+    "sort": "E",
+    "rule_name": "定义置换",
+    "role_map": [
+     "P3",
+     "P4"
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "def_sub",
+    "ok": true,
+    "roles": [
+     "P3",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A7",
+    "sort": "E",
+    "rule_name": "定义置换",
+    "role_map": [
+     "P3",
+     "P5"
+    ]
+   },
+   {
+    "id": "S4",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "S1",
+     "S2",
+     "S3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A8",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+   ],
+   "premises": [
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "gaps": [
+    "G1",
+    "G2"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "而要发动刑罚，就必须解释处罚正当性。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "如果说发动刑罚的正当性基础是保护某种法益，那么我们就需要为法定犯找到同时满足以下两项条件的法益内容"
+   },
+   {
+    "id": "P3",
+    "bin": "definitional",
+    "sort": "D",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "法定犯的保护法益有且只有一项，即主体间性秩序法益，具体指社会诸领域可持续展开的主体间互动"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "E",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "由于主体间互动兼具地方性与普世性"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "E",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "主体间互动其实是一个兼具先在性与后设性的过程"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "复杂客体观本身又无法澄清这两种法益之间的关系"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "mixed",
+    "quote": "还原论者始终没有提供具体的还原标准"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D1",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P6"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O2",
+    "target": "R2",
+    "type": "undermine",
+    "support": "argued",
+    "conclusion": "~D2",
+    "verified": true,
+    "basis": "stated",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "P7"
+    ],
+    "rule": null
+   },
+   {
+    "id": "O3",
+    "target": "R3",
+    "type": "undermine",
+    "support": "asserted",
+    "conclusion": "~D3",
+    "verified": null,
+    "basis": null,
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "复杂客体观",
+    "premises": [
+     "D1"
+    ],
+    "conclusion": "C1",
+    "steel_man": "最强版本：法定犯同时保护秩序法益与个人法益，并能借主要/次要客体之分澄清二者的内在关联，从而指导个罪解释与立法批判",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R2",
+    "label": "个人法益还原论",
+    "premises": [
+     "D2"
+    ],
+    "conclusion": "C2",
+    "steel_man": "最强版本：法定犯的秩序法益在价值论上应被还原为或关联到个人法益，且存在可操作的还原标准，可据此统一指导个罪解释与立法批判",
+    "kind": "theory",
+    "source": "paper_description"
+   },
+   {
+    "id": "R3",
+    "label": "法益阙如说",
+    "premises": [
+     "D3"
+    ],
+    "conclusion": "C3",
+    "steel_man": "最强版本：法定犯没有独立的保护法益，继续寻找法益只是以另一种方式重述处罚正当性问题；正当性只能在不服从国家行政管理之外另行说明",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 9,
+   "distinct": 9,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A8"
+   ],
+   "sort": "V"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "G1",
+   "G2",
+   "S1",
+   "S2",
+   "S3",
+   "S4"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 2 处论文未写出的桥接（其中 2 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 1 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 2 处缺口，其中 2 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（1 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "就已编码的 3 个对手而言：2 个被击败（其中 0 个的击败经内核核验、2 个未经核验），1 个仅有断言回应。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "独立审计覆盖 22/22 项，0 项判为不忠实。",
+    "evidence": "audits/蓝学友论法定犯的保护法益2024.json"
+   },
+   {
+    "claim": "引文核验：29/29 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 2 处缺口（2 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 2 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 1 处。"
+   },
+   {
+    "claim": "论文的结论在论辩层已被接受。",
+    "reason": "接地扩展没有接受作者结论——仍有未被击败的对手或攻击。"
+   },
+   {
+    "claim": "论文回应并击败了全部对手。",
+    "reason": "未回应 0 个、仅断言回应 1 个（已编码对手共 3 个）。"
+   },
+   {
+    "claim": "所有被击败的对手都经过了内核核验。",
+    "reason": "2 个击败只核了结论句，未经内核核验。"
+   },
+   {
+    "claim": "候选比较足以支持该结论。",
+    "reason": "对个别对手的排除只有断言；靠排除对手得出结论，却没有把「为什么剩下的这个就是答案」写成规则。"
+   }
+  ]
+ }
+}

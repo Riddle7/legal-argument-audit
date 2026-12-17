@@ -1,0 +1,1183 @@
+{
+ "papers": [
+  {
+   "title": "张峰铭刑法是后置法吗2023",
+   "citekey_a": "张峰铭刑法是后置法吗2023",
+   "citekey_b": "张峰铭刑法是后置法吗2023",
+   "invalid": [],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 6,
+     "a": 7,
+     "b": 6,
+     "p": 1.0,
+     "r": 0.857,
+     "f1": 0.923,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 4,
+     "a": 5,
+     "b": 5,
+     "p": 0.8,
+     "r": 0.8,
+     "f1": 0.8,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 4,
+     "a": 5,
+     "b": 4,
+     "p": 1.0,
+     "r": 0.8,
+     "f1": 0.889,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 1,
+     "a": 1,
+     "b": 1,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0
+    },
+    "candidate": {
+     "matched": 2,
+     "a": 2,
+     "b": 2,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0
+    },
+    "criterion": {
+     "matched": 2,
+     "a": 2,
+     "b": 2,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 4,
+     "comparable": 4
+    },
+    "premise_sort": {
+     "agree": 6,
+     "comparable": 6
+    },
+    "premise_bin": {
+     "agree": 6,
+     "comparable": 6
+    },
+    "premise_boundary": {
+     "agree": 6,
+     "comparable": 6
+    },
+    "step_rule": {
+     "agree": 4,
+     "comparable": 4
+    },
+    "step_conclusion": {
+     "agree": 0,
+     "comparable": 3
+    },
+    "objection_type": {
+     "agree": 4,
+     "comparable": 4
+    },
+    "objection_support": {
+     "agree": 4,
+     "comparable": 4
+    },
+    "rival_attacks": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "matrix_meets": {
+     "agree": 4,
+     "comparable": 4
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "PROVED_WITH_GAPS",
+     "same": true
+    },
+    "proved": {
+     "a": "已证",
+     "b": "已证",
+     "same": true
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "是",
+     "b": "是",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "3+",
+     "b": "3+",
+     "same": true
+    },
+    "necessary_gaps": {
+     "a": "1–2",
+     "b": "1–2",
+     "same": true
+    },
+    "selection_declared": {
+     "a": "未声明",
+     "b": "未声明",
+     "same": true
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "刑罚谴责与其他类型的谴责并不是可替代的手段关系"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "刑法与民法和行政法虽然在内容上有所交叉,但在功能上是平行关系,没有逻辑先后之分,"
+     },
+     {
+      "unit": "O:O5",
+      "label": "刑罚谴责与其他谴责不可替代",
+      "quote": "刑罚谴责与其他类型的谴责并不是可替代的手段关系"
+     }
+    ],
+    "b": [
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "无论是从实在法秩序看,还是从理想应然状态看,刑法并不单向从属于民法和行政法"
+     }
+    ]
+   },
+   "atoms_aligned": 4,
+   "conclusion_all_same": true
+  },
+  {
+   "title": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "citekey_a": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "citekey_b": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "invalid": [],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 3,
+     "a": 8,
+     "b": 10,
+     "p": 0.3,
+     "r": 0.375,
+     "f1": 0.333,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 1,
+     "a": 5,
+     "b": 2,
+     "p": 0.5,
+     "r": 0.2,
+     "f1": 0.286,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 0,
+     "a": 1,
+     "b": 3,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 0,
+     "a": 1,
+     "b": 3,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    },
+    "candidate": {
+     "matched": 0,
+     "a": 0,
+     "b": 4,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    },
+    "criterion": {
+     "matched": 0,
+     "a": 0,
+     "b": 2,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "premise_sort": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "premise_bin": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "premise_boundary": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "step_rule": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "step_conclusion": {
+     "agree": 0,
+     "comparable": 1
+    },
+    "objection_type": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "objection_support": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "rival_attacks": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "matrix_meets": {
+     "agree": 0,
+     "comparable": 0
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "PROVED_WITH_GAPS",
+     "same": true
+    },
+    "proved": {
+     "a": "已证",
+     "b": "已证",
+     "same": true
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "是",
+     "b": "是",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "3+",
+     "b": "3+",
+     "same": true
+    },
+    "necessary_gaps": {
+     "a": "3+",
+     "b": "1–2",
+     "same": false
+    },
+    "selection_declared": {
+     "a": "无矩阵",
+     "b": "未声明",
+     "same": false
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P3",
+      "label": "",
+      "quote": "根据《刑法》第五条规定，罪责刑相适应原则的基本含义是：刑罚的轻重，应当与犯罪分子"
+     },
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "参照标准将两类贪污贿赂犯罪的定罪量刑标准并轨，并非以同一量刑标准涵摄不同性质的犯"
+     },
+     {
+      "unit": "P:P5",
+      "label": "",
+      "quote": "显然，倍数标准过于形式化、确定化，乃至于脱离相对范畴而走向绝对"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "造成不同贪污贿赂犯罪定罪量刑标准呈现出规则武断倾向"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "定罪量刑既要立足于一定的事实，也要综合不同事实进行价值判断，做到事实判断与价值判"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "比例原则为参照标准提供正当化根据，罪责刑相适应原则为参照标准提供公正性保障。"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "不难发现，参照标准较之倍数标准能更好地实现事实判断与价值判断相统一。"
+     },
+     {
+      "unit": "S:S4",
+      "label": "",
+      "quote": "总之，参照标准作为一种实质化评价，能避免倍数标准侧重形式化、形式化评价以及倾向于"
+     },
+     {
+      "unit": "S:S5",
+      "label": "",
+      "quote": "不但不违背罪责刑相适应原则，而且更有利于实现定罪量刑的价值判断与实质正义"
+     },
+     {
+      "unit": "O:O1",
+      "label": "参照标准并非同罪同罚，而是轻重有别",
+      "quote": "参照标准并非意味着同罪同罚，而是在尊重法益差异的基础上，赋予司法以类型化思维以及"
+     },
+     {
+      "unit": "R:R1",
+      "label": "违背罪责刑相适应说",
+      "quote": "一般认为，国家工作人员利用职务实施的贪污贿赂犯罪在社会危害性上，较非国家工作人员"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "在决定是否追究刑事责任和量刑时，应综合考虑犯罪的性质和情节，准确评估社会危害性，"
+     },
+     {
+      "unit": "P:P5",
+      "label": "",
+      "quote": "在这种情形下，数额只是定罪的基础而非决定性的标准。"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "司法者以公职贪污受贿犯罪的数额标准为基础，根据非公职贪污受贿犯罪的不法与责任特点"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "“参照执行”本身就不是“按照执行”，这意味着立法者并未要求量刑追求绝对的数额平等"
+     },
+     {
+      "unit": "P:P8",
+      "label": "",
+      "quote": "“公私财产应受平等保护”不等于“侵害公私财产的犯罪应受同等处罚”。"
+     },
+     {
+      "unit": "P:P9",
+      "label": "",
+      "quote": "“腐败一体惩治论”的问题在于，其所谓“对公私领域之间的腐败成本差异应当予以消除”"
+     },
+     {
+      "unit": "P:P10",
+      "label": "",
+      "quote": "然而，刑法确定的法定最高刑差异，恰恰说明立法者并不认同“定罪量刑标准等同”。"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "参照标准并非意味着同罪同罚，而是在尊重法益差异的基础上，赋予司法以类型化思维以及"
+     },
+     {
+      "unit": "O:O1",
+      "label": "平等保护不等于定罪量刑尺度统一，两类犯罪并非同罪",
+      "quote": "而且，“同等力度保护”与“定罪量刑尺度统一”是两个不同的概念，“公私财产应受平等"
+     },
+     {
+      "unit": "O:O2",
+      "label": "公私领域腐败成本差异客观存在，一体化惩治不等于消除差异",
+      "quote": "“腐败一体惩治论”的问题在于，其所谓“对公私领域之间的腐败成本差异应当予以消除”"
+     },
+     {
+      "unit": "O:O3",
+      "label": "体系协调论循环论证，法定最高刑差异显示立法者不认同标准等同",
+      "quote": "“体系协调论”则有循环论证之嫌。所谓“失衡”，不过是以参照标准为预设前提倒推出来"
+     },
+     {
+      "unit": "R:R1",
+      "label": "平等保护论",
+      "quote": "有学者立足于平等保护论，以宪法的平等保护原则为立论基础，主张公私财产应受到同等力"
+     },
+     {
+      "unit": "R:R2",
+      "label": "腐败一体惩治论",
+      "quote": "另有学者立足于腐败一体惩治论，认为对公私领域之间的腐败成本差异应当予以消除，从而"
+     },
+     {
+      "unit": "R:R3",
+      "label": "体系协调论",
+      "quote": "还有学者从刑法分则体系的协调性出发，认为《贪污贿赂案件解释（二）》推动了刑法分则"
+     }
+    ]
+   },
+   "atoms_aligned": 3,
+   "conclusion_all_same": false
+  },
+  {
+   "title": "蓝学友论法定犯的保护法益2024",
+   "citekey_a": "蓝学友论法定犯的保护法益2024",
+   "citekey_b": "蓝学友论法定犯的保护法益2024",
+   "invalid": [],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 5,
+     "a": 7,
+     "b": 7,
+     "p": 0.714,
+     "r": 0.714,
+     "f1": 0.714,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 3,
+     "a": 4,
+     "b": 4,
+     "p": 0.75,
+     "r": 0.75,
+     "f1": 0.75,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 1,
+     "a": 3,
+     "b": 3,
+     "p": 0.333,
+     "r": 0.333,
+     "f1": 0.333,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 3,
+     "a": 3,
+     "b": 3,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0
+    },
+    "candidate": {
+     "matched": 3,
+     "a": 4,
+     "b": 4,
+     "p": 0.75,
+     "r": 0.75,
+     "f1": 0.75
+    },
+    "criterion": {
+     "matched": 0,
+     "a": 2,
+     "b": 2,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 4,
+     "comparable": 4
+    },
+    "premise_sort": {
+     "agree": 4,
+     "comparable": 5
+    },
+    "premise_bin": {
+     "agree": 5,
+     "comparable": 5
+    },
+    "premise_boundary": {
+     "agree": 3,
+     "comparable": 5
+    },
+    "step_rule": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "step_conclusion": {
+     "agree": 0,
+     "comparable": 3
+    },
+    "objection_type": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "objection_support": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "rival_attacks": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "matrix_meets": {
+     "agree": 0,
+     "comparable": 0
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "PROVED_WITH_GAPS",
+     "same": true
+    },
+    "proved": {
+     "a": "已证",
+     "b": "已证",
+     "same": true
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "M2",
+     "b": "M2",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "1–2",
+     "b": "1–2",
+     "same": true
+    },
+    "necessary_gaps": {
+     "a": "1–2",
+     "b": "1–2",
+     "same": true
+    },
+    "selection_declared": {
+     "a": "未声明",
+     "b": "未声明",
+     "same": true
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "复杂客体观本身又无法澄清这两种法益之间的关系"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "还原论者始终没有提供具体的还原标准"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "而如果把法定犯的保护法益界定为社会诸领域的主体间互动，就不难兼顾法定犯后设性与刑"
+     },
+     {
+      "unit": "O:O1",
+      "label": "复杂客体观无法澄清两种法益的关系",
+      "quote": "此举只是把矛盾转化成了秩序法益与个人法益的关系问题，而复杂客体观本身又无法澄清这"
+     },
+     {
+      "unit": "O:O2",
+      "label": "还原论没有还原标准",
+      "quote": "还原论者始终没有提供具体的还原标准，没有澄清秩序法益究竟是“如何”被还原为个人法"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "复杂客体观虽然发现了法定犯保护“秩序法益+个人法益”的复数客体结构，但没能澄清这"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "个人法益还原论虽然在价值论层面确证了秩序法益“应当”被还原为个人法益，但是在存在"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "这就意味着，主体间互动其实是一个兼具先在性与后设性的过程。"
+     },
+     {
+      "unit": "O:O1",
+      "label": "复杂客体观未能澄清秩序法益与个人法益的关联，无法指导个罪解释和立法批判",
+      "quote": "综上可见，复杂客体观虽然发现了法定犯保护“秩序法益+个人法益”的复数客体结构，但"
+     },
+     {
+      "unit": "O:O2",
+      "label": "个人法益还原论未澄清如何还原，缺少可操作的还原标准",
+      "quote": "综上所述，个人法益还原论虽然在价值论层面确证了秩序法益“应当”被还原为个人法益，"
+     }
+    ]
+   },
+   "atoms_aligned": 4,
+   "conclusion_all_same": true
+  },
+  {
+   "title": "陈璇论受贿罪着手实行的认定标准2026",
+   "citekey_a": "陈璇论受贿罪着手实行的认定标准2026",
+   "citekey_b": "陈璇论受贿罪着手实行的认定标准2026",
+   "invalid": [],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 6,
+     "a": 8,
+     "b": 11,
+     "p": 0.545,
+     "r": 0.75,
+     "f1": 0.632,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 0,
+     "a": 2,
+     "b": 1,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 2,
+     "a": 3,
+     "b": 6,
+     "p": 0.333,
+     "r": 0.667,
+     "f1": 0.444,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 3,
+     "a": 3,
+     "b": 5,
+     "p": 0.6,
+     "r": 1.0,
+     "f1": 0.75
+    },
+    "candidate": {
+     "matched": 0,
+     "a": 0,
+     "b": 4,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    },
+    "criterion": {
+     "matched": 0,
+     "a": 0,
+     "b": 3,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 5,
+     "comparable": 6
+    },
+    "premise_sort": {
+     "agree": 6,
+     "comparable": 6
+    },
+    "premise_bin": {
+     "agree": 6,
+     "comparable": 6
+    },
+    "premise_boundary": {
+     "agree": 5,
+     "comparable": 6
+    },
+    "step_rule": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "step_conclusion": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "objection_type": {
+     "agree": 1,
+     "comparable": 2
+    },
+    "objection_support": {
+     "agree": 2,
+     "comparable": 2
+    },
+    "rival_attacks": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "matrix_meets": {
+     "agree": 0,
+     "comparable": 0
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "PROVED_WITH_GAPS",
+     "same": true
+    },
+    "proved": {
+     "a": "已证",
+     "b": "已证",
+     "same": true
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "是",
+     "b": "是",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "3+",
+     "b": "3+",
+     "same": true
+    },
+    "necessary_gaps": {
+     "a": "1–2",
+     "b": "1–2",
+     "same": true
+    },
+    "selection_declared": {
+     "a": "无矩阵",
+     "b": "已声明",
+     "same": false
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "只能认定行为人完成了为利益输送准备前提条件的阶段"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "假如认为利用职权为请托人谋取利益的行为是受贿罪的实行行为ꎬ那么在行为人既受贿又渎"
+     },
+     {
+      "unit": "S:S1",
+      "label": "",
+      "quote": "所以着手实行点是在与既遂时点相参照、与预备阶段相协调的过程中确定下来的"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "在国家工作人员与请托人仅就创造这种可能性达成了合意的情况下ꎬ只能认定行为人完成了"
+     },
+     {
+      "unit": "O:O1",
+      "label": "数罪并罚的处断方案以两罪构成要件行为分离为前提",
+      "quote": "假如认为利用职权为请托人谋取利益的行为是受贿罪的实行行为ꎬ那么在行为人既受贿又渎"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "在犯罪发展的时间线上ꎬ着手实行前与预备相接ꎬ后以既遂为指向ꎬ所以着手实行点是在与"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "数罪并罚的处断方案ꎬ是以受贿罪与渎职罪的构成要件行为相互分离为前提的ꎮ"
+     },
+     {
+      "unit": "P:P8",
+      "label": "",
+      "quote": "其二ꎬ当行受贿双方超越单纯协议阶段ꎬ开始将协议内容付诸实现ꎬ启动利益输送进程、为"
+     },
+     {
+      "unit": "P:P9",
+      "label": "",
+      "quote": "可是ꎬ造成这种情况的根源并不在于人们将受财行为视作受贿罪构成要件的核心ꎬ而在于对"
+     },
+     {
+      "unit": "P:P11",
+      "label": "",
+      "quote": "交付银行卡、交付房屋给对方使用后ꎬ即便行贿人事后又挂失、转款、将房屋转让或者抵押"
+     },
+     {
+      "unit": "S:S1",
+      "label": "",
+      "quote": "以上文对受贿罪既遂时点的界定为基准ꎬ凡是为利益输送创造先决条件者ꎬ包括订立协议、"
+     },
+     {
+      "unit": "O:O2",
+      "label": "超越协议、开启利益输送进程即可着手，不以实际收受为必要",
+      "quote": "其二ꎬ当行受贿双方超越单纯协议阶段ꎬ开始将协议内容付诸实现ꎬ启动利益输送进程、为"
+     },
+     {
+      "unit": "O:O3",
+      "label": "渎职罪与受贿罪的制度分工否定职务行为中心说",
+      "quote": "可见ꎬ一旦立法者设置了受贿罪ꎬ其不法评价的重点便从职权行为本身转移到了与职权行为"
+     },
+     {
+      "unit": "O:O4",
+      "label": "混淆财产犯罪不是弱化受财行为的充分理由",
+      "quote": "可是ꎬ造成这种情况的根源并不在于人们将受财行为视作受贿罪构成要件的核心ꎬ而在于对"
+     },
+     {
+      "unit": "O:O6",
+      "label": "交付后挂失、转款只是既遂后出现的财产变化",
+      "quote": "交付银行卡、交付房屋给对方使用后ꎬ即便行贿人事后又挂失、转款、将房屋转让或者抵押"
+     },
+     {
+      "unit": "R:R2",
+      "label": "预备说（尚未开始收受财物仅成立预备）",
+      "quote": "后者主张ꎬ当行受贿双方仅就谋利和收受贿赂达成合意时ꎬ只要受贿人尚未开始收受财物ꎬ"
+     },
+     {
+      "unit": "R:R5",
+      "label": "司法推定说（银行卡控制为可推翻之推定）",
+      "quote": "如果行贿人交付银行卡后又进行挂失或者更改密码ꎬ那么上述推断的事实基础便不复存在ꎮ"
+     }
+    ]
+   },
+   "atoms_aligned": 6,
+   "conclusion_all_same": true
+  },
+  {
+   "title": "马寅翔使用性盗窃的可罚性之否定——兼论法益与构成要件解释的关系2015",
+   "citekey_a": "马寅翔使用性盗窃的可罚性之否定——兼论法益与构成要件解释的关系2015",
+   "citekey_b": "马寅翔使用性盗窃的可罚性之否定——兼论法益与构成要件解释的关系2015",
+   "invalid": [],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 10,
+     "a": 11,
+     "b": 11,
+     "p": 0.909,
+     "r": 0.909,
+     "f1": 0.909,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 3,
+     "a": 3,
+     "b": 3,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 8,
+     "a": 8,
+     "b": 8,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 4,
+     "a": 5,
+     "b": 4,
+     "p": 1.0,
+     "r": 0.8,
+     "f1": 0.889
+    },
+    "candidate": {
+     "matched": 4,
+     "a": 6,
+     "b": 5,
+     "p": 0.8,
+     "r": 0.667,
+     "f1": 0.727
+    },
+    "criterion": {
+     "matched": 3,
+     "a": 3,
+     "b": 3,
+     "p": 1.0,
+     "r": 1.0,
+     "f1": 1.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 6,
+     "comparable": 6
+    },
+    "premise_sort": {
+     "agree": 10,
+     "comparable": 10
+    },
+    "premise_bin": {
+     "agree": 10,
+     "comparable": 10
+    },
+    "premise_boundary": {
+     "agree": 10,
+     "comparable": 10
+    },
+    "step_rule": {
+     "agree": 3,
+     "comparable": 3
+    },
+    "step_conclusion": {
+     "agree": 1,
+     "comparable": 3
+    },
+    "objection_type": {
+     "agree": 7,
+     "comparable": 8
+    },
+    "objection_support": {
+     "agree": 8,
+     "comparable": 8
+    },
+    "rival_attacks": {
+     "agree": 4,
+     "comparable": 4
+    },
+    "matrix_meets": {
+     "agree": 6,
+     "comparable": 6
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED",
+     "b": "PROVED",
+     "same": true
+    },
+    "proved": {
+     "a": "已证",
+     "b": "已证",
+     "same": true
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "是",
+     "b": "是",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "1–2",
+     "b": "1–2",
+     "same": true
+    },
+    "necessary_gaps": {
+     "a": "0",
+     "b": "0",
+     "same": true
+    },
+    "selection_declared": {
+     "a": "未声明",
+     "b": "未声明",
+     "same": true
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P12",
+      "label": "",
+      "quote": "因此，这种观点实际上避实就虚，绕过了关于物的价值为何可以单独成为盜窃对象的论证"
+     },
+     {
+      "unit": "R:R5",
+      "label": "价值取得论（肯定说之三）",
+      "quote": "价值取得论同样经历了一个不断修正的过程，但该理论在总体上均承认，财物的价值同样也"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P11",
+      "label": "",
+      "quote": "如果财物的价值不可以单独作为盗窃对象，就没有进一步讨论是否成立盗窃罪的余地"
+     }
+    ]
+   },
+   "atoms_aligned": 7,
+   "conclusion_all_same": true
+  }
+ ],
+ "pooled": {
+  "proved": {
+   "kappa": 1.0,
+   "n": 5,
+   "po": 1.0,
+   "agree": 5,
+   "ci95": [
+    0.566,
+    1.0
+   ]
+  },
+  "undefeated_rivals": {
+   "kappa": 1.0,
+   "n": 5,
+   "po": 1.0,
+   "agree": 5,
+   "ci95": [
+    0.566,
+    1.0
+   ]
+  },
+  "load_bearing_normative": {
+   "kappa": 1.0,
+   "n": 5,
+   "po": 1.0,
+   "agree": 5,
+   "ci95": [
+    0.566,
+    1.0
+   ]
+  },
+  "necessary_gaps": {
+   "kappa": 0.583,
+   "n": 5,
+   "po": 0.8,
+   "agree": 4,
+   "ci95": [
+    0.376,
+    0.964
+   ]
+  }
+ },
+ "all_same": 4,
+ "n_papers": 5,
+ "overall": {
+  "kappa": 0.937,
+  "n": 20,
+  "po": 0.95,
+  "agree": 19,
+  "ci95": [
+   0.764,
+   0.991
+  ]
+ }
+}

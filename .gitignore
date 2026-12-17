@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.mimosa/
+.scratch/
+Obsidian-Vault/
+*.fulltext.md
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,546 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": false,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [],
+  "verified": null,
+  "gaps_used": []
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "由上可知，公职贪污贿赂犯罪与非公职贪污贿赂犯罪的罪质不同，表现在保护法益上便是层级上的差异。",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "比较而言，公职贪污贿赂犯罪性质更严重，社会危害性也更大。",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "standing",
+   "sort": "N",
+   "source_type": "statute",
+   "ref": "《刑法》第5条",
+   "boundary": "formal",
+   "quote": "根据《刑法》第五条规定，罪责刑相适应原则的基本含义是：刑罚的轻重，应当与犯罪分子所犯罪行和承担的刑事责任相适应。",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "参照标准将两类贪污贿赂犯罪的定罪量刑标准并轨，并非以同一量刑标准涵摄不同性质的犯罪，而是在一定标准的基础上，结合不同犯罪的罪质及其社会危害性，采取轻重有别的罪刑适用标准。",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "显然，倍数标准过于形式化、确定化，乃至于脱离相对范畴而走向绝对",
+   "load_bearing": true
+  },
+  {
+   "id": "P6",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "造成不同贪污贿赂犯罪定罪量刑标准呈现出规则武断倾向",
+   "load_bearing": true
+  },
+  {
+   "id": "P7",
+   "bin": "stated",
+   "sort": "N",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "定罪量刑既要立足于一定的事实，也要综合不同事实进行价值判断，做到事实判断与价值判断相统一。",
+   "load_bearing": true
+  },
+  {
+   "id": "P13",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "“参照”具有可操作的弹性空间，允许根据具体情况做出适当调整，既定或者已有的格式、标准、方法等只起参考作用",
+   "load_bearing": true
+  }
+ ],
+ "necessary_gaps": [
+  "G1",
+  "G2",
+  "G3",
+  "G4"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G1",
+   "G2",
+   "G3",
+   "G4"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5",
+  "P6",
+  "P7",
+  "P13"
+ ],
+ "debate": {
+  "grounded": [
+   "O1",
+   "T"
+  ],
+  "preferred": [
+   [
+    "O1",
+    "T"
+   ]
+  ],
+  "cycles": [],
+  "attacks": [
+   [
+    "O1",
+    "R1"
+   ],
+   [
+    "R1",
+    "T"
+   ]
+  ],
+  "author_accepted": true,
+  "undefeated_rivals": [],
+  "unanswered_rivals": [],
+  "asserted_only_rivals": [],
+  "unverified_defeats": [],
+  "strong": {
+   "T": true,
+   "R1": true,
+   "O1": true
+  }
+ },
+ "matrix": null,
+ "top_gaps": [
+  "G2",
+  "G4"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A3",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P1",
+      "P2",
+      "P3"
+     ]
+    ]
+   },
+   {
+    "id": "S2",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G2",
+     "S1",
+     "P4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "~C1",
+    "sort": "N",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G2",
+     [
+      "S1",
+      "P4"
+     ]
+    ]
+   },
+   {
+    "id": "S3",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G3",
+     "P5",
+     "P6",
+     "P13"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A9",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G3",
+     [
+      "P5",
+      "P6",
+      "P13"
+     ]
+    ]
+   },
+   {
+    "id": "S4",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G4",
+     "P7",
+     "S3"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A8",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G4",
+     [
+      "P7",
+      "S3"
+     ]
+    ]
+   },
+   {
+    "id": "S5",
+    "rule": "and_i",
+    "ok": true,
+    "roles": [
+     "S2",
+     "S4"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "~C1 & A8",
+    "sort": "N",
+    "rule_name": "联言合成",
+    "role_map": [
+     "S2",
+     "S4"
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P13"
+   ],
+   "gaps": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "由上可知，公职贪污贿赂犯罪与非公职贪污贿赂犯罪的罪质不同，表现在保护法益上便是层级上的差异。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "比较而言，公职贪污贿赂犯罪性质更严重，社会危害性也更大。"
+   },
+   {
+    "id": "P3",
+    "bin": "standing",
+    "sort": "N",
+    "source_type": "statute",
+    "ref": "《刑法》第5条",
+    "boundary": "formal",
+    "quote": "根据《刑法》第五条规定，罪责刑相适应原则的基本含义是：刑罚的轻重，应当与犯罪分子所犯罪行和承担的刑事责任相适应。"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "参照标准将两类贪污贿赂犯罪的定罪量刑标准并轨，并非以同一量刑标准涵摄不同性质的犯罪，而是在一定标准的基础上，结合不同犯罪的罪质及其社会危害性，采取轻重有别的罪刑适用标准。"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "显然，倍数标准过于形式化、确定化，乃至于脱离相对范畴而走向绝对"
+   },
+   {
+    "id": "P6",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "造成不同贪污贿赂犯罪定罪量刑标准呈现出规则武断倾向"
+   },
+   {
+    "id": "P7",
+    "bin": "stated",
+    "sort": "N",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "定罪量刑既要立足于一定的事实，也要综合不同事实进行价值判断，做到事实判断与价值判断相统一。"
+   },
+   {
+    "id": "P13",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "“参照”具有可操作的弹性空间，允许根据具体情况做出适当调整，既定或者已有的格式、标准、方法等只起参考作用"
+   }
+  ],
+  "objections": [
+   {
+    "id": "O1",
+    "target": "R1",
+    "type": "rebut",
+    "support": "argued",
+    "conclusion": "~C1",
+    "verified": true,
+    "basis": "rule",
+    "cqs_open_hard": false,
+    "cq": {},
+    "premises": [
+     "S2"
+    ],
+    "rule": null
+   }
+  ],
+  "rivals": [
+   {
+    "id": "R1",
+    "label": "违背罪责刑相适应说",
+    "premises": [
+     "D1",
+     "D2"
+    ],
+    "conclusion": "C1",
+    "steel_man": "最强版本：非公职贪污贿赂犯罪的社会危害性明显轻于公职犯罪；参照公职犯罪的数额标准执行，等于以同一基准评价轻重不同的罪行，违反《刑法》第5条罪责刑相适应原则；即使允许个别调整，基准同一本身已经造成量刑偏重。",
+    "kind": "theory",
+    "source": "paper_description"
+   }
+  ],
+  "rejected": [],
+  "secondary_claims": [],
+  "statement_census": {
+   "statements": 12,
+   "distinct": 12,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "and",
+    [
+     "not",
+     [
+      "atom",
+      "C1"
+     ]
+    ],
+    [
+     "atom",
+     "A8"
+    ]
+   ],
+   "sort": "N"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "P6",
+   "P7",
+   "P13",
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "S1",
+   "S2",
+   "S3",
+   "S4",
+   "S5"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 4 处论文未写出的桥接（其中 4 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 8 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 4 处缺口，其中 4 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（2 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "就已编码的 1 个对手而言：1 个被击败（其中 1 个的击败经内核核验、0 个未经核验）。",
+    "evidence": "debate.undefeated_rivals / unverified_defeats / unanswered_rivals / asserted_only_rivals"
+   },
+   {
+    "claim": "独立审计覆盖 22/22 项，0 项判为不忠实。",
+    "evidence": "audits/彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026.json"
+   },
+   {
+    "claim": "引文核验：19/19 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 4 处缺口（4 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 4 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 2 处。"
+   }
+  ]
+ }
+}

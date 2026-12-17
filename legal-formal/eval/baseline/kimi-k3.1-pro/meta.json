@@ -1,0 +1,15 @@
+{
+  "model_slug": "kimi-k3.1-pro",
+  "model_id": "6695602f-4fdb-42ee-bf76-99371b191d7e/kimi-k3.1-pro",
+  "provider": "opencode",
+  "reasoning_level": "default (max)",
+  "date": "2026-12-16",
+  "task": "强模型裸评基线：只读论文全文，直接写论证评审（作者中心主张、前提与推理重建、未写出的桥接、对手回应、主要弱点、可引用判断，逐条引原文定位），不读 legal-formal/ 任何文件、不运行脚本",
+  "model_selection_note": "本机可用模型中按最高版本旗帜选强模型：bigmodel-api/GLM-5.4 与 gemini-4-argon 启动即失败（provider 侧失败，探针空回复）；kimi-k3.1-pro 探针正常，改用之。未做跨强模型横比。",
+  "blind_check": "会话内仅 Read 对应 fulltext.md 并 Write 评审稿；未读 legal-formal/ 下任何文件。",
+  "sessions": {
+    "蓝学友论法定犯的保护法益2024": "sess_c624599c-81a0-4381-be26-66b45b5366a3",
+    "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026": "sess_723daca1-a8e7-49cb-baab-5f4882556f15",
+    "胡雅岚论数据犯罪的刑法分级规制2026": "sess_f636b7f8-5fd9-47f3-8f61-478fc606841f"
+  }
+}

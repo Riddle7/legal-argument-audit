@@ -1,0 +1,272 @@
+{
+  "schema": "lfa/2",
+  "citekey": "张峰铭刑法是后置法吗2023",
+  "title": "刑法是后置法吗?——法域冲突问题之体系反思",
+  "source_file": "Obsidian-Vault/03-Sources/张峰铭刑法是后置法吗2023.fulltext.md",
+  "theorem": {
+    "formula": "A4",
+    "sort": "V",
+    "quote": "无论是从实然的角度看,还是从应然的角度看,刑法都不是民法和行政法的后置法",
+    "section": "六、结论"
+  },
+  "declared_stance": {
+    "label": "平行关系论",
+    "quote": "与刑法后置论相对,本文的观点可以被称为平行关系论",
+    "section": "六、结论"
+  },
+  "atoms": [
+    {
+      "id": "A1",
+      "label": "犯罪并非严重的前置违法行为,而是具有公民不法的独特道德意义",
+      "sort": "V"
+    },
+    {
+      "id": "A2",
+      "label": "刑罚也不仅仅是最严酷的调整手段,更具有报应性公共谴责的独特功能",
+      "sort": "V"
+    },
+    {
+      "id": "A3",
+      "label": "对公民不法施加报应性谴责属于国家强制力的正当行使范围",
+      "sort": "V"
+    },
+    {
+      "id": "A4",
+      "label": "刑法不是民法和行政法的后置法",
+      "sort": "V"
+    },
+    {
+      "id": "A5",
+      "label": "说明性辩护成立",
+      "sort": "V"
+    },
+    {
+      "id": "A6",
+      "label": "道德性辩护成立",
+      "sort": "V"
+    },
+    {
+      "id": "D1",
+      "label": "犯罪是严重的前置违法行为",
+      "sort": "V"
+    },
+    {
+      "id": "D2",
+      "label": "刑罚是最严酷的调整手段",
+      "sort": "V"
+    },
+    {
+      "id": "D3",
+      "label": "国家强制力的正当行使理由只能是保障正义的前置法秩序",
+      "sort": "V"
+    },
+    {
+      "id": "C1",
+      "label": "刑法后置论",
+      "sort": "V"
+    },
+    {
+      "id": "C2",
+      "label": "平行关系论",
+      "sort": "V"
+    }
+  ],
+  "premises": [
+    {
+      "id": "P1",
+      "formula": "A1",
+      "sort": "V",
+      "bin": "stated",
+      "source": {
+        "type": "self",
+        "ref": ""
+      },
+      "quote": "犯罪并非严重的前置违法行为,而是具有公民不法的独特道德意义",
+      "section": "摘要",
+      "boundary": "boundary",
+      "boundary_reason": "x",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P2",
+      "formula": "A2",
+      "sort": "V",
+      "bin": "stated",
+      "source": {
+        "type": "self",
+        "ref": ""
+      },
+      "quote": "刑罚也不仅仅是最严酷的调整手段,更具有报应性公共谴责的独特功能",
+      "section": "摘要",
+      "boundary": "boundary",
+      "boundary_reason": "x",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P3",
+      "formula": "A3",
+      "sort": "V",
+      "bin": "stated",
+      "source": {
+        "type": "self",
+        "ref": ""
+      },
+      "quote": "对公民不法施加报应性谴责本身是国家平等尊重全体公民的政治道德要求,属于国家强制力的正当行使范围",
+      "section": "摘要",
+      "boundary": "boundary",
+      "boundary_reason": "x",
+      "boundary_authority": "学说"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G1",
+      "formula": "(A1 & A2) -> ~A5",
+      "sort": "V",
+      "kind": "rule",
+      "reason": "摘要只给出“因为”,未写出规则"
+    },
+    {
+      "id": "G2",
+      "formula": "A3 -> ~A6",
+      "sort": "V",
+      "kind": "rule",
+      "reason": "摘要只给出“因为”,未写出规则"
+    },
+    {
+      "id": "G3",
+      "formula": "(~A5 & ~A6) -> A4",
+      "sort": "V",
+      "kind": "rule",
+      "reason": "未写出的否证规则"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "rule": "mp",
+      "from": [
+        "G1",
+        "P1",
+        "P2"
+      ],
+      "conclusion": "~A5",
+      "quote": "对刑法后置论的说明性辩护是失败的",
+      "section": "摘要"
+    },
+    {
+      "id": "S2",
+      "rule": "mp",
+      "from": [
+        "G2",
+        "P3"
+      ],
+      "conclusion": "~A6",
+      "quote": "对刑法后置论的道德性辩护也不成功",
+      "section": "摘要"
+    },
+    {
+      "id": "S3",
+      "rule": "mp",
+      "from": [
+        "G3",
+        "S1",
+        "S2"
+      ],
+      "conclusion": "A4",
+      "quote": "从实然(说明性辩护)与应然(道德性辩护)两个层面反驳了刑法后置论",
+      "section": "五"
+    }
+  ],
+  "rivals": [
+    {
+      "id": "R1",
+      "label": "刑法后置论",
+      "conclusion": "C1",
+      "premises": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "attacks": [
+        {
+          "target": "T",
+          "type": "rebut"
+        }
+      ],
+      "steel_man": "最强版本: 刑法在内容上单向从属于民法和行政法,既有说明力又有道德正当性。",
+      "quote": "一些部门法学者逐渐发展出一套将民法和行政法视作前置法、将刑法视作后置法的法体系观"
+    }
+  ],
+  "objections": [
+    {
+      "id": "O1",
+      "label": "犯罪不是严重的前置违法行为",
+      "target": "R1",
+      "type": "undermine",
+      "conclusion": "~D1",
+      "support": "asserted",
+      "quote": "犯罪并非严重的前置违法行为,而是具有公民不法的独特道德意义",
+      "section": "摘要"
+    },
+    {
+      "id": "O2",
+      "label": "刑罚不仅是严酷程度差别",
+      "target": "R1",
+      "type": "undermine",
+      "conclusion": "~D2",
+      "support": "asserted",
+      "quote": "刑罚也不仅仅是最严酷的调整手段,更具有报应性公共谴责的独特功能",
+      "section": "摘要"
+    },
+    {
+      "id": "O3",
+      "label": "谴责公民不法属于正当行使范围",
+      "target": "R1",
+      "type": "undermine",
+      "conclusion": "~D3",
+      "support": "asserted",
+      "quote": "对公民不法施加报应性谴责本身是国家平等尊重全体公民的政治道德要求,属于国家强制力的正当行使范围",
+      "section": "摘要"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "K1",
+      "label": "说明力",
+      "quote": "能够融贯地解释我国法秩序的某些核心特征"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "C1",
+      "label": "刑法后置论",
+      "thesis": "x",
+      "cells": {
+        "K1": {
+          "meets": false,
+          "support": "argued",
+          "quote": "却并非最佳说明方案",
+          "reason": "x"
+        }
+      }
+    },
+    {
+      "id": "C2",
+      "label": "平行关系论",
+      "thesis": "y",
+      "cells": {}
+    }
+  ],
+  "selection": {
+    "winner": "C2",
+    "rule": "x",
+    "quote": "",
+    "declared": false
+  },
+  "not_encoded": [
+    "全部细分论证"
+  ],
+  "confidence": "medium",
+  "notes": "sensitivity probe"
+}

@@ -1,0 +1,16 @@
+{
+  "model_slug": "mimo-v2.6-flash",
+  "model_id": "6695602f-4fdb-42ee-bf76-99371b191d7e/mimo-v2.6-flash",
+  "provider": "opencode",
+  "reasoning_level": "disabled（用 $disabled 变体重试；默认 enabled 的请求在 provider 侧挂起）",
+  "date": "2026-12-16",
+  "session_started_local": "2026-12-16T00:07:00+08:00（重试；首轮 2026-12-15T23:43 默认 enabled 挂起被中断）",
+  "protocol": "lfa/2",
+  "protocol_sha256": "e7e1fcb5b13613573e84cafd7328fb72dd83a3c1390d46cdb737bf646de4a9a5",
+  "skill_sha256": "80bf2c55ce8e34de56d12cb2c3704256123e1302477e99ab4d97bfe750c00d8b",
+  "rules_sha256": "ccafe73f96b5260ea945156cdbc34f930534d9c9a3a2d08589452d7dec6d5e35",
+  "blind": true,
+  "blind_check": "重试会话逐会话核对工具调用日志：三篇只 Read 了 encoding-protocol.md、rule-library.md 与对应 fulltext.md；胡雅岚篇无辅助脚本；彭文华篇写了 .tmp_quote_probe*.py 并在该全文内核对引文（未触碰 legal-formal/）；蓝学友篇于 00:19 第三次启动的会话（仅 3 Read + 1 Write）是交付编码，首次 $disabled 重试（00:07）调用 Skill 工具加载了含 worked example 的 SKILL.md，已丢弃、不进入数据。",
+  "prompt_template": "../PROMPT.md",
+  "notes": "默认 enabled 下 23:45 起三个会话均停在 model.request.started 逾 20 分钟无流式事件，判为 provider 挂起并中断；改用 $disabled 后重试成功（蓝学友因 Skill 污染又重跑一次）。"
+}

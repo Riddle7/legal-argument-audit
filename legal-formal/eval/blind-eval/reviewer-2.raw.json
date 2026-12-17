@@ -1,0 +1,18 @@
+{
+  "_note": "reviewer-2 首轮原始输出（paper-3 的 A/B 标签与 packet 文件对调；已由 reviewer-2.json 的更正版替代；此文件仅留档，不参与统计）。",
+  "paper-1": {
+    "A": {"fact_citation": {"score": 5}, "gap_specificity": {"score": 2}, "unsupported_claims": {"score": 2}, "verifiability": {"score": 3}, "usefulness": {"score": 2}, "quotability": {"score": 1}},
+    "B": {"fact_citation": {"score": 5}, "gap_specificity": {"score": 5}, "unsupported_claims": {"score": 5}, "verifiability": {"score": 5}, "usefulness": {"score": 5}, "quotability": {"score": 5}},
+    "overall_preference": "B"
+  },
+  "paper-2": {
+    "A": {"fact_citation": {"score": 5}, "gap_specificity": {"score": 2}, "unsupported_claims": {"score": 2}, "verifiability": {"score": 3}, "usefulness": {"score": 2}, "quotability": {"score": 1}},
+    "B": {"fact_citation": {"score": 5}, "gap_specificity": {"score": 5}, "unsupported_claims": {"score": 5}, "verifiability": {"score": 5}, "usefulness": {"score": 5}, "quotability": {"score": 5}},
+    "overall_preference": "B"
+  },
+  "paper-3": {
+    "A": {"fact_citation": {"score": 5}, "gap_specificity": {"score": 1}, "unsupported_claims": {"score": 2}, "verifiability": {"score": 2}, "usefulness": {"score": 1}, "quotability": {"score": 1}},
+    "B": {"fact_citation": {"score": 5}, "gap_specificity": {"score": 5}, "unsupported_claims": {"score": 5}, "verifiability": {"score": 5}, "usefulness": {"score": 5}, "quotability": {"score": 5}},
+    "overall_preference": "B"
+  }
+}

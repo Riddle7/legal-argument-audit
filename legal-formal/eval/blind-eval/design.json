@@ -1,0 +1,57 @@
+{
+  "seed": 20261215,
+  "baseline_model": "kimi-k3.1-pro",
+  "papers": {
+    "1": "蓝学友论法定犯的保护法益2024",
+    "2": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+    "3": "胡雅岚论数据犯罪的刑法分级规制2026"
+  },
+  "reviewers": {
+    "reviewer-1": {
+      "paper-1": {
+        "citekey": "蓝学友论法定犯的保护法益2024",
+        "mapping": {
+          "A": "tool",
+          "B": "baseline"
+        }
+      },
+      "paper-2": {
+        "citekey": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+        "mapping": {
+          "B": "tool",
+          "A": "baseline"
+        }
+      },
+      "paper-3": {
+        "citekey": "胡雅岚论数据犯罪的刑法分级规制2026",
+        "mapping": {
+          "A": "tool",
+          "B": "baseline"
+        }
+      }
+    },
+    "reviewer-2": {
+      "paper-1": {
+        "citekey": "蓝学友论法定犯的保护法益2024",
+        "mapping": {
+          "A": "tool",
+          "B": "baseline"
+        }
+      },
+      "paper-2": {
+        "citekey": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+        "mapping": {
+          "A": "tool",
+          "B": "baseline"
+        }
+      },
+      "paper-3": {
+        "citekey": "胡雅岚论数据犯罪的刑法分级规制2026",
+        "mapping": {
+          "B": "tool",
+          "A": "baseline"
+        }
+      }
+    }
+  }
+}

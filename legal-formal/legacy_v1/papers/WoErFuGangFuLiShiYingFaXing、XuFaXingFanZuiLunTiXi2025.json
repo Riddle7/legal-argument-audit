@@ -1,0 +1,210 @@
+{
+  "citekey": "WoErFuGangFuLiShiYingFaXing、XuFaXingFanZuiLunTiXi2025",
+  "title": "应罚性、需罚性和犯罪论体系",
+  "source_file": "Obsidian-Vault/03-Sources/WoErFuGangFuLiShiYingFaXing、XuFaXingFanZuiLunTiXi2025.fulltext.md",
+  "declared_stance": {
+    "label": "功能性犯罪论体系（以应罚性与需罚性为犯罪论体系的规范性基础）",
+    "quote": "传统犯罪论体系及其范畴是应罚性和需罚性的体现",
+    "section": "摘要"
+  },
+  "atoms": [
+    {
+      "id": "A1",
+      "label": "应罚性：行为理应获得刑罚（价值理性）"
+    },
+    {
+      "id": "A2",
+      "label": "刑罚是伴随严重权利侵害的谴责"
+    },
+    {
+      "id": "A3",
+      "label": "应罚性以行为的严重无价值为前提"
+    },
+    {
+      "id": "A4",
+      "label": "需罚性：刑罚作为实现特定目的的手段必要性（目的理性）"
+    },
+    {
+      "id": "A5",
+      "label": "唯一正当的刑罚目的是确认规范效力"
+    },
+    {
+      "id": "A6",
+      "label": "需罚性以确认规范效力且无更温和手段为前提"
+    },
+    {
+      "id": "A7",
+      "label": "应罚性与需罚性具有宪法（比例原则）约束力"
+    },
+    {
+      "id": "A8",
+      "label": "犯罪是应罚且需罚的行为（功能性犯罪一般概念）"
+    },
+    {
+      "id": "A9",
+      "label": "传统犯罪论体系范畴体现应罚性与需罚性"
+    },
+    {
+      "id": "A10",
+      "label": "传统犯罪论体系需补充与修正"
+    }
+  ],
+  "premises": [
+    {
+      "id": "P1",
+      "formula": "A1",
+      "quote": "应罚性  源自价值理性思维的范畴",
+      "section": "二（一）关于概念的内涵",
+      "kind": "定义",
+      "boundary": "boundary",
+      "boundary_reason": "概念界定取决于理论立场",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P2",
+      "formula": "A2",
+      "quote": "由于刑罚是对行为人的严重权利侵害",
+      "section": "二（一）关于概念的内涵",
+      "kind": "定义",
+      "boundary": "mixed",
+      "boundary_reason": "刑罚的严重权利侵害：事实描述+程度评价",
+      "boundary_authority": "立法者/学说"
+    },
+    {
+      "id": "P3",
+      "formula": "A4",
+      "quote": "需罚性  源自目的理性思维的范畴",
+      "section": "二（一）关于概念的内涵",
+      "kind": "定义",
+      "boundary": "boundary",
+      "boundary_reason": "概念界定取决于理论立场",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P4",
+      "formula": "A5",
+      "quote": "唯一合理且正当的刑罚目的是      通过惩罚已发生的犯罪行为",
+      "section": "二（一）关于概念的内涵",
+      "kind": "立场",
+      "boundary": "boundary",
+      "boundary_reason": "理论/价值立场，逻辑与数据不能单独裁定",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "P5",
+      "formula": "A7",
+      "quote": "其作为刑罚正当适用的宪法框架具有约束力",
+      "section": "二（二）关于“应罚性”和“需罚性”的规范基础",
+      "kind": "规范",
+      "boundary": "mixed",
+      "boundary_reason": "规范命题：条文可核，解释有裁量",
+      "boundary_authority": "立法者/法院"
+    },
+    {
+      "id": "P6",
+      "formula": "A9",
+      "quote": "因此  它们可以视为应罚性和需罚性的体现",
+      "section": "五、应罚性和需罚性在传统犯罪论体系中的体现",
+      "kind": "事实",
+      "boundary": "mixed",
+      "boundary_reason": "事实/经验主张可部分核对",
+      "boundary_authority": "实证研究/法院"
+    }
+  ],
+  "steps": [
+    {
+      "id": "S1",
+      "from": [
+        "P1",
+        "P2"
+      ],
+      "conclusion": "A3",
+      "warrant": "演绎",
+      "quote": "本身在相应程度上被认为是不可取的且具有严重无价值            才会被视为应罚行为",
+      "section": "二（一）关于概念的内涵",
+      "warrant_formula": "(A1 & A2) -> A3",
+      "warrant_quote": "本身在相应程度上被认为是不可取的且具有严重无价值",
+      "warrant_declared": false,
+      "camp": "应罚性理论（Strafwürdigkeit）",
+      "boundary": "mixed",
+      "boundary_reason": "规则混合了可核前提与裁量判断",
+      "boundary_authority": "学说/法院"
+    },
+    {
+      "id": "S2",
+      "from": [
+        "P3",
+        "P4"
+      ],
+      "conclusion": "A6",
+      "warrant": "演绎",
+      "quote": "应对规范效力因犯罪行为而面临侵蚀的风险         并且这一需求无法通过刑罚以外更温和的手段",
+      "section": "二（一）关于概念的内涵",
+      "warrant_formula": "(A4 & A5) -> A6",
+      "warrant_quote": "该需求旨在通过谴责与权利侵害来确认规范效力",
+      "warrant_declared": true,
+      "camp": "规范效力确认说（功能主义）",
+      "boundary": "boundary",
+      "boundary_reason": "规则本身是理论/价值判断",
+      "boundary_authority": "学说"
+    },
+    {
+      "id": "S3",
+      "from": [
+        "S1",
+        "S2",
+        "P5"
+      ],
+      "conclusion": "A8",
+      "warrant": "体系",
+      "quote": "作为犯罪具体表现形式基础的普遍性要素         也应当满足应罚性和需罚性的要求",
+      "section": "三（一）基本问题：犯罪作为应罚和需罚的“一般”事实情状——功能性的犯罪一般概念",
+      "warrant_formula": "(A3 & A6 & A7) -> A8",
+      "warrant_quote": "作为犯罪具体表现形式基础的普遍性要素         也应当满足应罚性和需罚性的要求",
+      "warrant_declared": true,
+      "camp": "功能性犯罪论体系",
+      "boundary": "mixed",
+      "boundary_reason": "规则混合了可核前提与裁量判断",
+      "boundary_authority": "学说/法院"
+    },
+    {
+      "id": "S4",
+      "from": [
+        "P6",
+        "S3"
+      ],
+      "conclusion": "A10",
+      "warrant": "学理",
+      "quote": "那么该范畴至少需要补充一项要求       明确构成要件隐含的行为规范之违反",
+      "section": "六（一）构成要件（即符合构成要件的不法）范畴的缺陷",
+      "warrant_formula": "(A8 & A9) -> A10",
+      "warrant_quote": "那么该范畴至少需要补充一项要求       明确构成要件隐含的行为规范之违反",
+      "warrant_declared": false,
+      "camp": "功能性犯罪论体系",
+      "boundary": "mixed",
+      "boundary_reason": "规则混合了可核前提与裁量判断",
+      "boundary_authority": "学说/法院"
+    }
+  ],
+  "conclusion": {
+    "formula": "A8",
+    "quote": "指能够使刑罚的适用正当化并且要求适用刑罚的行为",
+    "section": "三（一）基本问题：犯罪作为应罚和需罚的“一般”事实情状——功能性的犯罪一般概念"
+  },
+  "confidence": "medium",
+  "notes": "本文是德国功能主义犯罪论体系纲领的概念—体系重构：由应罚性（价值理性）与需罚性（目的理性）两个概念及其宪法基础，推出犯罪=应罚且需罚的行为，再说明传统范畴是其体现并需据其补充修正。原文大量使用'只有…才…''可以推论'等准演绎表述，但整体属体系建构而非形式演绎，故按最强可重建版本编码，confidence 记 medium。 非候选比较型，矩阵未编码。理由：本文是应罚性／需罚性的概念澄清与功能性体系建构，开篇虽列举「背景基础」「狭义使用」「弃用」等用法分歧，但未以标准逐一淘汰；罪责抵偿、预防、法益保护三种刑罚目的均为一句话带过（前两者仅注引反对理由），未形成专门的对手论证与选择规则。 debate 设为 null：无候选对手可建论证节点。",
+  "criteria": [],
+  "candidates": [],
+  "selection": {
+    "winner": "",
+    "rule": "",
+    "quote": "",
+    "declared": false
+  },
+  "debate": null,
+  "not_encoded": [
+    "§四 在个案中排除应罚性或需罚性的情形（正当化/免责的具体展开）",
+    "§六（二）违法性与责任范畴的缺陷（编码只收了（一）构成要件范畴）",
+    "与德日功能主义犯罪论体系的文献对话与比较"
+  ]
+}

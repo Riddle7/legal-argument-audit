@@ -1,0 +1,337 @@
+{
+ "status": "PROVED_WITH_GAPS",
+ "ok": true,
+ "machine": {
+  "proved": true,
+  "disproved": false,
+  "disproved_stated": false,
+  "steps": [
+   {
+    "id": "S1000",
+    "rule": "mp",
+    "from": [
+     "G1",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5"
+    ],
+    "conclusion": "A6"
+   }
+  ],
+  "verified": true,
+  "gaps_used": [
+   "G1"
+  ]
+ },
+ "semantic": {
+  "evaluated": true,
+  "entailed": true,
+  "entailed_stated": false,
+  "negation_entailed_stated": false,
+  "consistent": true,
+  "countermodel": null
+ },
+ "countermodel": null,
+ "disproved": false,
+ "axioms": [
+  {
+   "id": "P1",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "在一个高度功能分化的现代社会中,何谓“理性”的立法,只能在特定子系统及其相互关系的层面上予以回答,而不可能再以社会的“整体理性”(Gesamtrationalität)为指引。",
+   "load_bearing": true
+  },
+  {
+   "id": "P2",
+   "bin": "stated",
+   "sort": "E",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "因此,在一个高度功能分化的现代社会中,刑法对经济系统的干预要么徒劳无益,要么可能对经济系统或刑法系统本身产生解体性影响,进而使经济刑法立法陷入“规制三难困境”(regulatorisches Trilemma)。",
+   "load_bearing": true
+  },
+  {
+   "id": "P3",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "立法者从一开始就不可避免地处于不同的“非理性极端”",
+   "load_bearing": true
+  },
+  {
+   "id": "P4",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "须在其中谋求各系统利益的平衡",
+   "load_bearing": true
+  },
+  {
+   "id": "P5",
+   "bin": "stated",
+   "sort": "V",
+   "source_type": "self",
+   "ref": "",
+   "boundary": "boundary",
+   "quote": "而又极难寻找到能为各方所普遍接受的解决方案。",
+   "load_bearing": true
+  }
+ ],
+ "necessary_gaps": [
+  "G1"
+ ],
+ "minimal_gap_sets": [
+  [
+   "G1"
+  ]
+ ],
+ "stability": {
+  "variants": 4,
+  "failed": [],
+  "base_status": "PROVED_WITH_GAPS",
+  "skipped": false
+ },
+ "load_bearing_normative": [
+  "P1",
+  "P3",
+  "P4",
+  "P5"
+ ],
+ "debate": null,
+ "matrix": null,
+ "top_gaps": [
+  "G1"
+ ],
+ "kernel": {
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "status": "PROVED_WITH_GAPS",
+  "goals": [],
+  "steps": [
+   {
+    "id": "S1",
+    "rule": "mp",
+    "ok": true,
+    "roles": [
+     "G1",
+     "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P5"
+    ],
+    "defeasible": false,
+    "cq": {},
+    "load_bearing": true,
+    "conclusion": "A6",
+    "sort": "V",
+    "rule_name": "假言推理",
+    "role_map": [
+     "G1",
+     [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5"
+     ]
+    ]
+   }
+  ],
+  "closure": {
+   "steps": [
+    "S1"
+   ],
+   "premises": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5"
+   ],
+   "gaps": [
+    "G1"
+   ]
+  },
+  "open_cqs": [],
+  "bins": [
+   {
+    "id": "P1",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "在一个高度功能分化的现代社会中,何谓“理性”的立法,只能在特定子系统及其相互关系的层面上予以回答,而不可能再以社会的“整体理性”(Gesamtrationalität)为指引。"
+   },
+   {
+    "id": "P2",
+    "bin": "stated",
+    "sort": "E",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "因此,在一个高度功能分化的现代社会中,刑法对经济系统的干预要么徒劳无益,要么可能对经济系统或刑法系统本身产生解体性影响,进而使经济刑法立法陷入“规制三难困境”(regulatorisches Trilemma)。"
+   },
+   {
+    "id": "P3",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "立法者从一开始就不可避免地处于不同的“非理性极端”"
+   },
+   {
+    "id": "P4",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "须在其中谋求各系统利益的平衡"
+   },
+   {
+    "id": "P5",
+    "bin": "stated",
+    "sort": "V",
+    "source_type": "self",
+    "ref": "",
+    "boundary": "boundary",
+    "quote": "而又极难寻找到能为各方所普遍接受的解决方案。"
+   }
+  ],
+  "objections": [],
+  "rivals": [],
+  "rejected": [],
+  "secondary_claims": [
+   {
+    "label": "不轻易创设超个人法益并推进犯罪前置化",
+    "quote": "不轻易创设超个人法益并推进犯罪前置化",
+    "section": "内容提要"
+   },
+   {
+    "label": "分别分析刑法与前置法两种规制方案的效能",
+    "quote": "理性的立法者应当分别分析刑法与前置法两种规制方案的效能(Leistungsfähigkeit),而非轻率地选择刑法规制方案",
+    "section": "二、实体经济刑法应当如何立法"
+   },
+   {
+    "label": "立法者应对禁止内容确立充分、具体的规范标准",
+    "quote": "立法者应当对实体法上的禁止内容确立充分、具体的规范标准",
+    "section": "二、实体经济刑法应当如何立法"
+   }
+  ],
+  "statement_census": {
+   "statements": 6,
+   "distinct": 6,
+   "duplicate_groups": [],
+   "atom_duplicates": []
+  },
+  "theorem": {
+   "f": [
+    "atom",
+    "A6"
+   ],
+   "sort": "V"
+  },
+  "order": [
+   "P1",
+   "P2",
+   "P3",
+   "P4",
+   "P5",
+   "G1",
+   "S1"
+  ],
+  "encoding_ok": true
+ },
+ "claims": {
+  "allowed": [
+   {
+    "claim": "按本编码，结论在 1 处论文未写出的桥接（其中 1 处必要）被接受时可推出。",
+    "evidence": "status=PROVED_WITH_GAPS；closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "结论压在 4 条规范/价值型承重前提上；这些前提本身的对错不在核验范围内。",
+    "evidence": "axioms[load_bearing].sort ∈ {N,V}"
+   },
+   {
+    "claim": "共 1 处缺口，其中 1 处必要——去掉任一必要缺口，结论就证不出来。",
+    "evidence": "closure.gaps；necessary_gaps"
+   },
+   {
+    "claim": "托着结论的那一步本身就是缺口（1 处）。",
+    "evidence": "top_gaps"
+   },
+   {
+    "claim": "独立审计覆盖 16/16 项，1 项判为不忠实。",
+    "evidence": "audits/汉斯泰勒经济刑法的理性立法关于实体法的示例性思考2026.json"
+   },
+   {
+    "claim": "引文核验：11/11 逐字命中论文全文。",
+    "evidence": "verify_evidence"
+   },
+   {
+    "claim": "编码在 4 种与证明无关的等价改写下，证明状态不变。",
+    "evidence": "stability"
+   },
+   {
+    "claim": "本报告覆盖的是编码后的论证；未编码部分不参与结论的证成（范围见报告开头）。",
+    "evidence": "not_encoded"
+   }
+  ],
+  "forbidden": [
+   {
+    "claim": "该论文的结论已被证明为正确。",
+    "reason": "本工具只核「结论能否由论文自述的前提推出」，不裁判前提真假与结论实体的对错。"
+   },
+   {
+    "claim": "本工具判定了论文的前提是否为真。",
+    "reason": "规范/价值前提的对错须由作者另行论证；内核只核推理结构。"
+   },
+   {
+    "claim": "内核确认了编码对原文的忠实性。",
+    "reason": "内核只核结构与引文命中；编码是否忠实于原文，只能靠独立审计。"
+   },
+   {
+    "claim": "本报告覆盖论文的全部论证。",
+    "reason": "报告只对编码后的论证负责；未编码模块不在内核与报告的范围内。"
+   },
+   {
+    "claim": "缺口越少或状态越好，说明论文质量越高。",
+    "reason": "缺口数随编码粒度变化，不是论文质量的分数。"
+   },
+   {
+    "claim": "论文写出了从前提到结论的全部推理。",
+    "reason": "有 1 处缺口（1 处必要）是论文没有写出来的。"
+   },
+   {
+    "claim": "论文的论证链没有跳跃。",
+    "reason": "结论依赖 1 处论文未写出的桥接。"
+   },
+   {
+    "claim": "通向结论的那一步已由论文写出。",
+    "reason": "托着结论的缺口有 1 处。"
+   },
+   {
+    "claim": "独立审计未发现问题。",
+    "reason": "1 项判为不忠实。"
+   },
+   {
+    "claim": "本报告的编码已可引用为已核。",
+    "reason": "审计发现未修正前不得引用为已核。"
+   }
+  ]
+ }
+}

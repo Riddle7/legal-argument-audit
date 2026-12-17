@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "legal-argument-audit: proof-carrying legal argument verification (lfa/2)"
+version: "0.1.0"
+date-released: "2026-12-17"
+authors:
+  - family-names: "Riddle7"
+    given-names: ""
+    alias: "Riddle7"
+repository-code: "https://github.com/Riddle7/legal-argument-audit"
+url: "https://github.com/Riddle7/legal-argument-audit"
+abstract: >-
+  A proof-carrying verification layer for legal doctrinal arguments (lfa/2):
+  proof terms, a trusted kernel, a 58-rule defeasible rule library, audited
+  gold encodings, independent audit records, negative controls, and pilot
+  model-swap/baseline evaluation data. The kernel checks internal inference
+  only; encoding fidelity is audited separately and substantive truth is out
+  of scope.
+keywords:
+  - legal argumentation
+  - legal reasoning
+  - formal verification
+  - AI and law
+  - proof-carrying argument
+  - Chinese legal scholarship
+license: MIT

@@ -1,0 +1,907 @@
+{
+ "papers": [
+  {
+   "title": "蓝学友论法定犯的保护法益2024",
+   "citekey_a": "蓝学友论法定犯的保护法益2024",
+   "citekey_b": "蓝学友论法定犯的保护法益2024",
+   "invalid": [
+    "b"
+   ],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 2,
+     "a": 7,
+     "b": 12,
+     "p": 0.167,
+     "r": 0.286,
+     "f1": 0.211,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 1,
+     "a": 4,
+     "b": 5,
+     "p": 0.2,
+     "r": 0.25,
+     "f1": 0.222,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 1,
+     "a": 3,
+     "b": 3,
+     "p": 0.333,
+     "r": 0.333,
+     "f1": 0.333,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 2,
+     "a": 3,
+     "b": 2,
+     "p": 1.0,
+     "r": 0.667,
+     "f1": 0.8
+    },
+    "candidate": {
+     "matched": 2,
+     "a": 4,
+     "b": 3,
+     "p": 0.667,
+     "r": 0.5,
+     "f1": 0.571
+    },
+    "criterion": {
+     "matched": 0,
+     "a": 2,
+     "b": 2,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 2,
+     "comparable": 2
+    },
+    "premise_sort": {
+     "agree": 2,
+     "comparable": 2
+    },
+    "premise_bin": {
+     "agree": 2,
+     "comparable": 2
+    },
+    "premise_boundary": {
+     "agree": 1,
+     "comparable": 2
+    },
+    "step_rule": {
+     "agree": 0,
+     "comparable": 1
+    },
+    "step_conclusion": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "objection_type": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "objection_support": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "rival_attacks": {
+     "agree": 2,
+     "comparable": 2
+    },
+    "matrix_meets": {
+     "agree": 0,
+     "comparable": 0
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "INVALID",
+     "same": false
+    },
+    "proved": {
+     "a": "已证",
+     "b": "未证",
+     "same": false
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "否",
+     "b": "是",
+     "same": false
+    },
+    "undefeated_rivals": {
+     "a": "仅甲·法益阙如说",
+     "b": "无",
+     "same": false
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "1–2",
+     "b": "0",
+     "same": false
+    },
+    "necessary_gaps": {
+     "a": "1–2",
+     "b": "0",
+     "same": false
+    },
+    "selection_declared": {
+     "a": "未声明",
+     "b": "未声明",
+     "same": true
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P1",
+      "label": "",
+      "quote": "而要发动刑罚，就必须解释处罚正当性。"
+     },
+     {
+      "unit": "P:P2",
+      "label": "",
+      "quote": "如果说发动刑罚的正当性基础是保护某种法益，那么我们就需要为法定犯找到同时满足以下"
+     },
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "由于主体间互动兼具地方性与普世性"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "复杂客体观本身又无法澄清这两种法益之间的关系"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "还原论者始终没有提供具体的还原标准"
+     },
+     {
+      "unit": "S:S1",
+      "label": "",
+      "quote": "那么我们就需要为法定犯找到同时满足以下两项条件的法益内容"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "由于主体间互动兼具地方性与普世性，所以仅凭“主体间性秩序法益”这一项就可以同时解"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "而如果把法定犯的保护法益界定为社会诸领域的主体间互动，就不难兼顾法定犯后设性与刑"
+     },
+     {
+      "unit": "O:O2",
+      "label": "还原论没有还原标准",
+      "quote": "还原论者始终没有提供具体的还原标准，没有澄清秩序法益究竟是“如何”被还原为个人法"
+     },
+     {
+      "unit": "O:O3",
+      "label": "法益阙如说只是重述问题",
+      "quote": "法益阙如说只不过是以一种更加激进的方式重新表述法定犯的处罚正当性问题罢了。"
+     },
+     {
+      "unit": "R:R3",
+      "label": "法益阙如说",
+      "quote": "有论者干脆放弃寻找法定犯的保护法益，转而主张法定犯没有保护法益（即法益阙如说）"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P1",
+      "label": "",
+      "quote": "社会并不是由一群孤立的、原子化的个人所组成，社会秩序并不直接源于个人，而是源于人"
+     },
+     {
+      "unit": "P:P2",
+      "label": "",
+      "quote": "所谓社会秩序，就是以语言为媒介、持续展开的主体间互动过程。"
+     },
+     {
+      "unit": "P:P3",
+      "label": "",
+      "quote": "在充满双重偶联性的互动世界里，可持续展开的主体间互动本身就是一种秩序现象。"
+     },
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "而该环节恰恰兼具地方性与普世性、后设性与先在性。"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "其一，就个罪解释而言，法定犯的保护法益要有助于化解法定犯地方性与刑罚普世性之间的"
+     },
+     {
+      "unit": "P:P8",
+      "label": "",
+      "quote": "其二，就立法批判而言，法定犯的保护法益应当兼顾法定犯后设性与刑罚谦抑性，既要为法"
+     },
+     {
+      "unit": "P:P9",
+      "label": "",
+      "quote": "无论是“主要客体/次要客体”，还是“直接客体/间接客体”“必然客体/偶然客体”，"
+     },
+     {
+      "unit": "P:P10",
+      "label": "",
+      "quote": "如果只是在“复数”客体的意义上把握法定犯所保护的“复杂”客体，而不澄清复数客体之"
+     },
+     {
+      "unit": "P:P11",
+      "label": "",
+      "quote": "无论是从认识论还是从价值论的角度看，大规模的主体间互动都是解释者（包括立法活动参"
+     },
+     {
+      "unit": "P:P13",
+      "label": "",
+      "quote": "在“能否还原”以及“如何还原”的问题上，个人法益还原论始终没有提供明确的判断标准"
+     },
+     {
+      "unit": "S:S1",
+      "label": "",
+      "quote": "“主体性法益/主体间性法益”之区分要比“个人法益/秩序法益”之区分更加贴近社会秩"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "如果把法定犯的保护法益界定为社会诸领域的主体间互动，那么法定犯地方性与刑罚普世性"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "如果把法定犯的保护法益界定为社会诸领域可持续展开的主体间互动，那么主体间互动的先"
+     },
+     {
+      "unit": "S:S5",
+      "label": "",
+      "quote": "将法定犯所保护的秩序法益具体化为社会诸领域可持续展开的主体间互动，不仅符合社会秩"
+     },
+     {
+      "unit": "O:O2",
+      "label": "主体间互动是解释者无法逾越的鸿沟，径直还原不切实际",
+      "quote": "在这道鸿沟面前，任何将秩序法益径直还原为个人法益的主张，都注定是不切实际的口号。"
+     },
+     {
+      "unit": "O:O3",
+      "label": "还原论缺少统一还原标准、无法回答「如何还原」，不能妥当界定",
+      "quote": "总之，个人法益还原论只是证明了秩序法益“应当”还原为个人法益，并没有说明秩序法益"
+     }
+    ]
+   },
+   "atoms_aligned": 2,
+   "conclusion_all_same": false
+  },
+  {
+   "title": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "citekey_a": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "citekey_b": "彭文华《贪污贿赂案件解释（二）》的意料之外与情理之中—以新司法解释第八条规定的参照标准为切入点2026",
+   "invalid": [
+    "b"
+   ],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 5,
+     "a": 8,
+     "b": 11,
+     "p": 0.455,
+     "r": 0.625,
+     "f1": 0.526,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 2,
+     "a": 5,
+     "b": 4,
+     "p": 0.5,
+     "r": 0.4,
+     "f1": 0.444,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 0,
+     "a": 1,
+     "b": 4,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0,
+     "noquote": [
+      0,
+      2
+     ]
+    },
+    "rival": {
+     "matched": 1,
+     "a": 1,
+     "b": 4,
+     "p": 0.25,
+     "r": 1.0,
+     "f1": 0.4
+    },
+    "candidate": {
+     "matched": 0,
+     "a": 0,
+     "b": 5,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    },
+    "criterion": {
+     "matched": 0,
+     "a": 0,
+     "b": 2,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 5,
+     "comparable": 5
+    },
+    "premise_sort": {
+     "agree": 4,
+     "comparable": 5
+    },
+    "premise_bin": {
+     "agree": 4,
+     "comparable": 5
+    },
+    "premise_boundary": {
+     "agree": 4,
+     "comparable": 5
+    },
+    "step_rule": {
+     "agree": 0,
+     "comparable": 2
+    },
+    "step_conclusion": {
+     "agree": 0,
+     "comparable": 1
+    },
+    "objection_type": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "objection_support": {
+     "agree": 0,
+     "comparable": 0
+    },
+    "rival_attacks": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "matrix_meets": {
+     "agree": 0,
+     "comparable": 0
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "INVALID",
+     "same": false
+    },
+    "proved": {
+     "a": "已证",
+     "b": "未证",
+     "same": false
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "是",
+     "b": "是",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "3+",
+     "b": "0",
+     "same": false
+    },
+    "necessary_gaps": {
+     "a": "3+",
+     "b": "0",
+     "same": false
+    },
+    "selection_declared": {
+     "a": "无矩阵",
+     "b": "未声明",
+     "same": false
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "参照标准将两类贪污贿赂犯罪的定罪量刑标准并轨，并非以同一量刑标准涵摄不同性质的犯"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "造成不同贪污贿赂犯罪定罪量刑标准呈现出规则武断倾向"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "定罪量刑既要立足于一定的事实，也要综合不同事实进行价值判断，做到事实判断与价值判"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "比例原则为参照标准提供正当化根据，罪责刑相适应原则为参照标准提供公正性保障。"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "不难发现，参照标准较之倍数标准能更好地实现事实判断与价值判断相统一。"
+     },
+     {
+      "unit": "S:S4",
+      "label": "",
+      "quote": "总之，参照标准作为一种实质化评价，能避免倍数标准侧重形式化、形式化评价以及倾向于"
+     },
+     {
+      "unit": "O:O1",
+      "label": "参照标准并非同罪同罚，而是轻重有别",
+      "quote": "参照标准并非意味着同罪同罚，而是在尊重法益差异的基础上，赋予司法以类型化思维以及"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "在决定是否追究刑事责任和量刑时，应综合考虑犯罪的性质和情节，准确评估社会危害性，"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "非国家工作人员受贿罪、对非国家工作人员行贿罪、职务侵占罪、挪用资金罪的定罪量刑标"
+     },
+     {
+      "unit": "P:P8",
+      "label": "",
+      "quote": "总之，参照标准作为一种实质化评价，能避免倍数标准侧重形式化、形式化评价以及倾向于"
+     },
+     {
+      "unit": "P:P9",
+      "label": "",
+      "quote": "更何况，非公职贪污贿赂犯罪与公职贪污贿赂犯罪本来就不是“同罪”，又何来“同罚”呢"
+     },
+     {
+      "unit": "P:P10",
+      "label": "",
+      "quote": "“腐败一体惩治论”的问题在于，其所谓“对公私领域之间的腐败成本差异应当予以消除”"
+     },
+     {
+      "unit": "P:P11",
+      "label": "",
+      "quote": "然而，刑法确定的法定最高刑差异，恰恰说明立法者并不认同“定罪量刑标准等同”。"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "如前所述，“参照执行”本身就不是“按照执行”，这意味着立法者并未要求量刑追求绝对"
+     },
+     {
+      "unit": "S:S4",
+      "label": "",
+      "quote": "参照标准并非意味着同罪同罚，而是在尊重法益差异的基础上，赋予司法以类型化思维以及"
+     },
+     {
+      "unit": "O:O1",
+      "label": "平等保护不等于尺度统一，两类犯罪本非同罪",
+      "quote": "“同等力度保护”与“定罪量刑尺度统一”是两个不同的概念，“公私财产应受平等保护”"
+     },
+     {
+      "unit": "O:O2",
+      "label": "腐败成本差异客观存在，一体化强调体系化协调而非消除差异",
+      "quote": "腐败一体化惩治强调的是腐败犯罪在惩罚上的体系化、协调化，而非消除惩罚上的差异。"
+     },
+     {
+      "unit": "O:O3",
+      "label": "“标准应当等同”是倒推的预设，立法者并不认同等同",
+      "quote": "所谓“失衡”，不过是以参照标准为预设前提倒推出来的结论。只有先假定“标准应当等同"
+     },
+     {
+      "unit": "O:O4",
+      "label": "参照执行并非按照执行，量刑不求绝对数额平等",
+      "quote": "公职与非公职的贪污贿赂犯罪的量刑均衡，首先应正视不同犯罪类型在罪质评价上的差异，"
+     },
+     {
+      "unit": "R:R1",
+      "label": "平等保护论",
+      "quote": "有学者立足于平等保护论，以宪法的平等保护原则为立论基础，主张公私财产应受到同等力"
+     },
+     {
+      "unit": "R:R2",
+      "label": "腐败一体惩治论",
+      "quote": "另有学者立足于腐败一体惩治论，认为对公私领域之间的腐败成本差异应当予以消除，从而"
+     },
+     {
+      "unit": "R:R3",
+      "label": "体系协调论",
+      "quote": "还有学者从刑法分则体系的协调性出发，认为《贪污贿赂案件解释（二）》推动了刑法分则"
+     }
+    ]
+   },
+   "atoms_aligned": 5,
+   "conclusion_all_same": false
+  },
+  {
+   "title": "胡雅岚论数据犯罪的刑法分级规制2026",
+   "citekey_a": "胡雅岚论数据犯罪的刑法分级规制2026",
+   "citekey_b": "胡雅岚论数据犯罪的刑法分级规制2026",
+   "invalid": [
+    "b"
+   ],
+   "no_source": [],
+   "units": {
+    "premise": {
+     "matched": 1,
+     "a": 5,
+     "b": 12,
+     "p": 0.083,
+     "r": 0.2,
+     "f1": 0.118,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "step": {
+     "matched": 1,
+     "a": 1,
+     "b": 4,
+     "p": 0.25,
+     "r": 1.0,
+     "f1": 0.4,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "objection": {
+     "matched": 1,
+     "a": 1,
+     "b": 2,
+     "p": 0.5,
+     "r": 1.0,
+     "f1": 0.667,
+     "noquote": [
+      0,
+      0
+     ]
+    },
+    "rival": {
+     "matched": 1,
+     "a": 1,
+     "b": 2,
+     "p": 0.5,
+     "r": 1.0,
+     "f1": 0.667
+    },
+    "candidate": {
+     "matched": 1,
+     "a": 2,
+     "b": 3,
+     "p": 0.333,
+     "r": 0.5,
+     "f1": 0.4
+    },
+    "criterion": {
+     "matched": 0,
+     "a": 2,
+     "b": 4,
+     "p": 0.0,
+     "r": 0.0,
+     "f1": 0.0
+    }
+   },
+   "attrs": {
+    "premise_formula": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "premise_sort": {
+     "agree": 0,
+     "comparable": 1
+    },
+    "premise_bin": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "premise_boundary": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "step_rule": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "step_conclusion": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "objection_type": {
+     "agree": 0,
+     "comparable": 1
+    },
+    "objection_support": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "rival_attacks": {
+     "agree": 1,
+     "comparable": 1
+    },
+    "matrix_meets": {
+     "agree": 0,
+     "comparable": 0
+    }
+   },
+   "conclusion": {
+    "status": {
+     "a": "PROVED_WITH_GAPS",
+     "b": "INVALID",
+     "same": false
+    },
+    "proved": {
+     "a": "已证",
+     "b": "未证",
+     "same": false
+    },
+    "disproved": {
+     "a": "否",
+     "b": "否",
+     "same": true
+    },
+    "author_accepted": {
+     "a": "是",
+     "b": "是",
+     "same": true
+    },
+    "undefeated_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "unanswered_rivals": {
+     "a": "无",
+     "b": "无",
+     "same": true
+    },
+    "load_bearing_normative": {
+     "a": "3+",
+     "b": "0",
+     "same": false
+    },
+    "necessary_gaps": {
+     "a": "1–2",
+     "b": "0",
+     "same": false
+    },
+    "selection_declared": {
+     "a": "未声明",
+     "b": "未声明",
+     "same": true
+    }
+   },
+   "unmatched": {
+    "a": [
+     {
+      "unit": "P:P2",
+      "label": "",
+      "quote": "简言之，数据安全分级保护理念所蕴含的法益识别功能，能够帮助刑法进行法益定位，为确"
+     },
+     {
+      "unit": "P:P3",
+      "label": "",
+      "quote": "另一方面，在《刑法》中采取与《数据安全法》相同的分级体系，是法秩序统一的要求。"
+     },
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "对此，以数据安全分级保护理念为切入点，既能够跳出当前数据安全治理思维中单一法益的"
+     },
+     {
+      "unit": "P:P5",
+      "label": "",
+      "quote": "概括保护的缺陷在于其既容易导致刑法过度介入数据安全治理，也无法从根本上解决前述提"
+     }
+    ],
+    "b": [
+     {
+      "unit": "P:P2",
+      "label": "",
+      "quote": "为了促进数据资源的流动，刑法也不能过度介入数据爬取行为"
+     },
+     {
+      "unit": "P:P3",
+      "label": "",
+      "quote": "数据本身的载体性质也决定了数据安全与国家安全、公共安全、公民个人隐私高度关联"
+     },
+     {
+      "unit": "P:P4",
+      "label": "",
+      "quote": "保护数据安全是促进数据流动的前提，数据流动也是保护数据安全的意义所在"
+     },
+     {
+      "unit": "P:P5",
+      "label": "",
+      "quote": "因此，《刑法》应当严格贯彻法秩序统一性原则，遵循《数据安全法》对于数据保护的理念"
+     },
+     {
+      "unit": "P:P6",
+      "label": "",
+      "quote": "数据分级要遵循结果导向原则，即重点关注数据受到破坏后可能造成的影响而非数据本身的"
+     },
+     {
+      "unit": "P:P7",
+      "label": "",
+      "quote": "数据分级理论通过对数据内容进行识别，并依据数据与国家安全、经济运行、社会稳定、公"
+     },
+     {
+      "unit": "P:P8",
+      "label": "",
+      "quote": "本文认为，《刑法》中的数据安全分级，应当采用《数据安全法》中的数据安全分级方法，"
+     },
+     {
+      "unit": "P:P9",
+      "label": "",
+      "quote": "刑法要介入数据安全保护，需要借助一把判断数据重要性的“标尺”作为前提。"
+     },
+     {
+      "unit": "P:P10",
+      "label": "",
+      "quote": "将所有数据不加区分地贸然纳入刑法规制范围，则难免违背刑法的谦抑性原则。"
+     },
+     {
+      "unit": "P:P11",
+      "label": "",
+      "quote": "贸然将没有严重损害个人权益、组织权益的数据危害行为纳入刑法的处罚范围，是对刑法谦"
+     },
+     {
+      "unit": "P:P12",
+      "label": "",
+      "quote": "基于上述两点，难以将由ＲFID系统传输的数据解释为“计算机信息系统中存储、处理和"
+     },
+     {
+      "unit": "S:S1",
+      "label": "",
+      "quote": "简言之，数据安全分级保护理念所蕴含的法益识别功能，能够帮助刑法进行法益定位，为确"
+     },
+     {
+      "unit": "S:S2",
+      "label": "",
+      "quote": "为了有效控制数据安全风险，同时避免“一管就死”，防止刑法压缩数据共享空间，应当建"
+     },
+     {
+      "unit": "S:S3",
+      "label": "",
+      "quote": "以数据分级理念为抓手，考量破坏数据安全所带来的后果和影响，并以此为依据形成社会危"
+     },
+     {
+      "unit": "O:O2",
+      "label": "混同保护的外延漏洞",
+      "quote": "在缺乏计算机信息系统这个载体后，破坏网络数据的行为存在规制漏洞"
+     },
+     {
+      "unit": "R:R2",
+      "label": "现行计算机信息系统混同保护模式",
+      "quote": "司法实践早已通过解释的方式实现了数据安全的独立保护。"
+     }
+    ]
+   },
+   "atoms_aligned": 2,
+   "conclusion_all_same": false
+  }
+ ],
+ "pooled": {
+  "proved": {
+   "kappa": 0.0,
+   "n": 3,
+   "po": 0.0,
+   "agree": 0,
+   "ci95": [
+    0.0,
+    0.562
+   ]
+  },
+  "undefeated_rivals": {
+   "kappa": 0.0,
+   "n": 3,
+   "po": 0.667,
+   "agree": 2,
+   "ci95": [
+    0.208,
+    0.939
+   ]
+  },
+  "load_bearing_normative": {
+   "kappa": 0.0,
+   "n": 3,
+   "po": 0.0,
+   "agree": 0,
+   "ci95": [
+    0.0,
+    0.562
+   ]
+  },
+  "necessary_gaps": {
+   "kappa": 0.0,
+   "n": 3,
+   "po": 0.0,
+   "agree": 0,
+   "ci95": [
+    0.0,
+    0.562
+   ]
+  }
+ },
+ "all_same": 0,
+ "n_papers": 3,
+ "overall": {
+  "kappa": 0.13,
+  "n": 12,
+  "po": 0.167,
+  "agree": 2,
+  "ci95": [
+   0.047,
+   0.448
+  ]
+ }
+}
